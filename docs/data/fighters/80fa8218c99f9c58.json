@@ -2,8 +2,8 @@
   "id": "80fa8218c99f9c58",
   "name": "Amanda Nunes",
   "slug": "amanda-nunes",
-  "last_fight_date": "2023-06-10",
-  "active_current_mode": false,
+  "last_fight_date": "2026-11-14",
+  "active_current_mode": true,
   "divisions": [
     "wbw",
     "wfw"
@@ -16,17 +16,17 @@
     "p4p": [
       {
         "date": "2013-08-01",
-        "rank": 205,
+        "rank": 206,
         "elo": 1018.94
       },
       {
         "date": "2013-09-01",
-        "rank": 206,
+        "rank": 207,
         "elo": 1018.94
       },
       {
         "date": "2013-10-01",
-        "rank": 206,
+        "rank": 207,
         "elo": 1018.94
       },
       {
@@ -788,6 +788,31 @@
         "date": "2026-06-01",
         "rank": 9,
         "elo": 1155.64
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 9,
+        "elo": 1155.64
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 9,
+        "elo": 1155.64
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 9,
+        "elo": 1155.64
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 10,
+        "elo": 1155.64
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 35,
+        "elo": 1116.08
       }
     ],
     "wbw": [
@@ -1565,6 +1590,31 @@
         "date": "2026-06-01",
         "rank": 1,
         "elo": 1123.59
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1,
+        "elo": 1123.59
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1,
+        "elo": 1123.59
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1,
+        "elo": 1123.59
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1,
+        "elo": 1123.59
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2,
+        "elo": 1086.82
       }
     ],
     "wfw": [
@@ -2022,10 +2072,50 @@
         "date": "2026-06-01",
         "rank": 1,
         "elo": 1066.22
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1,
+        "elo": 1066.22
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1,
+        "elo": 1066.22
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1,
+        "elo": 1066.22
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1,
+        "elo": 1066.22
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1,
+        "elo": 1066.22
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "1af1170ed937cba7",
+      "opponent_name": "Kayla Harrison",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 1155.64,
+      "p4p_after": 1116.08,
+      "p4p_delta": -39.56,
+      "div_before": 1123.59,
+      "div_after": 1086.82,
+      "div_delta": -36.77
+    },
     {
       "date": "2023-06-10",
       "weight_class": "wbw",

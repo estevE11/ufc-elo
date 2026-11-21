@@ -1,0 +1,46 @@
+{
+  "id": "7d4d7583df7eebf9",
+  "name": "Carlos Calderon",
+  "slug": "carlos-calderon",
+  "last_fight_date": "2026-11-07",
+  "active_current_mode": true,
+  "divisions": [
+    "fw"
+  ],
+  "division_names": {
+    "fw": "Featherweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-11-01",
+        "rank": 1444,
+        "elo": 966.7
+      }
+    ],
+    "fw": [
+      {
+        "date": "2026-11-01",
+        "rank": 274,
+        "elo": 966.42
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "d3f89fa685bd8420",
+      "opponent_name": "Austin Bashi",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 966.7,
+      "p4p_delta": -33.3,
+      "div_before": 1000.0,
+      "div_after": 966.42,
+      "div_delta": -33.58
+    }
+  ]
+}

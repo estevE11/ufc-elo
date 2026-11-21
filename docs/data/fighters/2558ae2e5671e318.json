@@ -2,7 +2,7 @@
   "id": "2558ae2e5671e318",
   "name": "Khaos Williams",
   "slug": "khaos-williams",
-  "last_fight_date": "2026-05-16",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -349,8 +349,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 473,
+        "rank": 476,
         "elo": 1012.72
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 481,
+        "elo": 1012.72
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 492,
+        "elo": 1012.72
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 494,
+        "elo": 1012.72
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 769,
+        "elo": 987.85
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 769,
+        "elo": 987.85
       }
     ],
     "ww": [
@@ -691,12 +716,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 92,
+        "rank": 95,
         "elo": 1014.5
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 97,
+        "elo": 1014.5
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 100,
+        "elo": 1014.5
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 101,
+        "elo": 1014.5
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 166,
+        "elo": 989.5
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 165,
+        "elo": 989.5
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "5a229cbd9cdd28ca",
+      "opponent_name": "Roberto Soldic",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1012.72,
+      "p4p_after": 987.85,
+      "p4p_delta": -24.87,
+      "div_before": 1014.5,
+      "div_after": 989.5,
+      "div_delta": -25.0
+    },
     {
       "date": "2026-05-16",
       "weight_class": "ww",

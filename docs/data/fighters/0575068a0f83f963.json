@@ -1,0 +1,46 @@
+{
+  "id": "0575068a0f83f963",
+  "name": "Marcos Degli",
+  "slug": "marcos-degli",
+  "last_fight_date": "2026-11-07",
+  "active_current_mode": true,
+  "divisions": [
+    "flw"
+  ],
+  "division_names": {
+    "flw": "Flyweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-11-01",
+        "rank": 1065,
+        "elo": 975.58
+      }
+    ],
+    "flw": [
+      {
+        "date": "2026-11-01",
+        "rank": 70,
+        "elo": 975.7
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "0be6776db31d98ec",
+      "opponent_name": "Mitch Raposo",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 975.58,
+      "p4p_delta": -24.42,
+      "div_before": 1000.0,
+      "div_after": 975.7,
+      "div_delta": -24.3
+    }
+  ]
+}

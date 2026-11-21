@@ -2,7 +2,7 @@
   "id": "193b9d1858bc4df3",
   "name": "Dan Hooker",
   "slug": "dan-hooker",
-  "last_fight_date": "2026-09-05",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "fw",
@@ -16,17 +16,17 @@
     "p4p": [
       {
         "date": "2014-06-01",
-        "rank": 220,
+        "rank": 219,
         "elo": 1020.8
       },
       {
         "date": "2014-07-01",
-        "rank": 224,
+        "rank": 223,
         "elo": 1020.8
       },
       {
         "date": "2014-08-01",
-        "rank": 228,
+        "rank": 227,
         "elo": 1020.8
       },
       {
@@ -751,8 +751,18 @@
       },
       {
         "date": "2026-09-01",
-        "rank": 1674,
+        "rank": 1678,
         "elo": 956.04
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1686,
+        "elo": 956.04
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1063,
+        "elo": 975.62
       }
     ],
     "fw": [
@@ -1493,7 +1503,17 @@
       },
       {
         "date": "2026-09-01",
-        "rank": 288,
+        "rank": 290,
+        "elo": 962.22
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 292,
+        "elo": 962.22
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 293,
         "elo": 962.22
       }
     ],
@@ -2055,12 +2075,37 @@
       },
       {
         "date": "2026-09-01",
-        "rank": 230,
+        "rank": 232,
         "elo": 977.12
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 236,
+        "elo": 977.12
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 159,
+        "elo": 994.17
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "def8166ff24bd237",
+      "opponent_name": "Brian Ortega",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 956.04,
+      "p4p_after": 975.62,
+      "p4p_delta": 19.58,
+      "div_before": 977.12,
+      "div_after": 994.17,
+      "div_delta": 17.05
+    },
     {
       "date": "2026-09-05",
       "weight_class": "lw",

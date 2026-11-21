@@ -2,7 +2,7 @@
   "id": "bb2c3c3a466224af",
   "name": "Lone'er Kavanagh",
   "slug": "lone-er-kavanagh",
-  "last_fight_date": "2026-07-11",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "flw"
@@ -114,8 +114,28 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 876,
+        "rank": 881,
         "elo": 980.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 893,
+        "elo": 980.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 899,
+        "elo": 980.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 548,
+        "elo": 1005.93
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 542,
+        "elo": 1005.93
       }
     ],
     "flw": [
@@ -221,12 +241,47 @@
       },
       {
         "date": "2026-07-01",
+        "rank": 58,
+        "elo": 981.67
+      },
+      {
+        "date": "2026-08-01",
         "rank": 59,
         "elo": 981.67
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 60,
+        "elo": 981.67
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 39,
+        "elo": 1006.73
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 39,
+        "elo": 1006.73
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "7d0a1968b38ca439",
+      "opponent_name": "Ramazan Temirov",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 980.8,
+      "p4p_after": 1005.93,
+      "p4p_delta": 25.13,
+      "div_before": 981.67,
+      "div_after": 1006.73,
+      "div_delta": 25.06
+    },
     {
       "date": "2026-07-11",
       "weight_class": "flw",

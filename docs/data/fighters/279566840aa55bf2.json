@@ -2,7 +2,7 @@
   "id": "279566840aa55bf2",
   "name": "Alexander Volkov",
   "slug": "alexander-volkov",
-  "last_fight_date": "2026-05-09",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -474,27 +474,27 @@
       },
       {
         "date": "2024-07-01",
-        "rank": 42,
-        "elo": 1106.93
-      },
-      {
-        "date": "2024-08-01",
-        "rank": 42,
-        "elo": 1106.93
-      },
-      {
-        "date": "2024-09-01",
         "rank": 43,
         "elo": 1106.93
       },
       {
+        "date": "2024-08-01",
+        "rank": 43,
+        "elo": 1106.93
+      },
+      {
+        "date": "2024-09-01",
+        "rank": 44,
+        "elo": 1106.93
+      },
+      {
         "date": "2024-10-01",
-        "rank": 42,
+        "rank": 43,
         "elo": 1106.93
       },
       {
         "date": "2024-11-01",
-        "rank": 41,
+        "rank": 42,
         "elo": 1106.93
       },
       {
@@ -591,6 +591,31 @@
         "date": "2026-06-01",
         "rank": 35,
         "elo": 1118.31
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 36,
+        "elo": 1118.31
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 35,
+        "elo": 1118.31
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 35,
+        "elo": 1118.31
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 25,
+        "elo": 1130.27
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 24,
+        "elo": 1130.27
       }
     ],
     "hw": [
@@ -1173,10 +1198,50 @@
         "date": "2026-06-01",
         "rank": 5,
         "elo": 1117.27
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 5,
+        "elo": 1117.27
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 5,
+        "elo": 1117.27
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 5,
+        "elo": 1117.27
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 3,
+        "elo": 1129.22
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 4,
+        "elo": 1129.22
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "739fd4fbb5d862f4",
+      "opponent_name": "Rizvan Kuniev",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1118.31,
+      "p4p_after": 1130.27,
+      "p4p_delta": 11.96,
+      "div_before": 1117.27,
+      "div_after": 1129.22,
+      "div_delta": 11.95
+    },
     {
       "date": "2026-05-09",
       "weight_class": "hw",

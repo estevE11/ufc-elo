@@ -2,7 +2,7 @@
   "id": "aa72b0f831d0bfe5",
   "name": "Deiveson Figueiredo",
   "slug": "deiveson-figueiredo",
-  "last_fight_date": "2026-05-30",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "bw",
@@ -556,8 +556,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 446,
+        "rank": 448,
         "elo": 1015.18
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 453,
+        "elo": 1015.18
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 463,
+        "elo": 1015.18
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 464,
+        "elo": 1015.18
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 761,
+        "elo": 988.26
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 761,
+        "elo": 988.26
       }
     ],
     "bw": [
@@ -713,8 +738,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 166,
+        "rank": 165,
         "elo": 972.27
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 167,
+        "elo": 972.27
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 170,
+        "elo": 972.27
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 173,
+        "elo": 972.27
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 265,
+        "elo": 948.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 265,
+        "elo": 948.8
       }
     ],
     "flw": [
@@ -1260,12 +1310,52 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 11,
+        "elo": 1060.13
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 11,
+        "elo": 1060.13
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 11,
+        "elo": 1060.13
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 11,
+        "elo": 1060.13
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 11,
+        "elo": 1060.13
+      },
+      {
+        "date": "2026-11-01",
         "rank": 10,
         "elo": 1060.13
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "6e743a33d56bdaa4",
+      "opponent_name": "Payton Talbott",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1015.18,
+      "p4p_after": 988.26,
+      "p4p_delta": -26.92,
+      "div_before": 972.27,
+      "div_after": 948.8,
+      "div_delta": -23.47
+    },
     {
       "date": "2026-05-30",
       "weight_class": "bw",

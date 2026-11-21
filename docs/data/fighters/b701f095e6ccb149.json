@@ -2,7 +2,7 @@
   "id": "b701f095e6ccb149",
   "name": "Ollie Schmid",
   "slug": "ollie-schmid",
-  "last_fight_date": "2026-05-02",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "fw"
@@ -19,8 +19,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 1149,
+        "rank": 1151,
         "elo": 970.51
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1156,
+        "elo": 970.51
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1173,
+        "elo": 970.51
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1182,
+        "elo": 970.51
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1191,
+        "elo": 970.51
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 756,
+        "elo": 988.81
       }
     ],
     "fw": [
@@ -31,12 +56,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 219,
+        "rank": 222,
         "elo": 970.67
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 224,
+        "elo": 970.67
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 224,
+        "elo": 970.67
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 226,
+        "elo": 970.67
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 227,
+        "elo": 970.67
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 135,
+        "elo": 988.96
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "3618e0632ecdba9c",
+      "opponent_name": "Keiichiro Nakamura",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 970.51,
+      "p4p_after": 988.81,
+      "p4p_delta": 18.3,
+      "div_before": 970.67,
+      "div_after": 988.96,
+      "div_delta": 18.29
+    },
     {
       "date": "2026-05-02",
       "weight_class": "fw",

@@ -2,7 +2,7 @@
   "id": "e047d3b541afd4a7",
   "name": "Tahir Abdullayev",
   "slug": "tahir-abdullayev",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -14,8 +14,33 @@
     "p4p": [
       {
         "date": "2026-06-01",
-        "rank": 389,
+        "rank": 388,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 392,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 399,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 401,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 399,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 247,
+        "elo": 1037.44
       }
     ],
     "ww": [
@@ -23,10 +48,50 @@
         "date": "2026-06-01",
         "rank": 75,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 76,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 77,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 77,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 76,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 45,
+        "elo": 1037.67
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "a845f0735bc67405",
+      "opponent_name": "Jake Matthews",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1020.8,
+      "p4p_after": 1037.44,
+      "p4p_delta": 16.64,
+      "div_before": 1020.8,
+      "div_after": 1037.67,
+      "div_delta": 16.87
+    },
     {
       "date": "2026-06-27",
       "weight_class": "ww",

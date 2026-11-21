@@ -1,0 +1,46 @@
+{
+  "id": "ccf25f81fcdaecb4",
+  "name": "John Mitchell",
+  "slug": "john-mitchell",
+  "last_fight_date": "2026-11-21",
+  "active_current_mode": true,
+  "divisions": [
+    "lw"
+  ],
+  "division_names": {
+    "lw": "Lightweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-11-01",
+        "rank": 396,
+        "elo": 1020.8
+      }
+    ],
+    "lw": [
+      {
+        "date": "2026-11-01",
+        "rank": 88,
+        "elo": 1020.8
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "5f183a54b8875e61",
+      "opponent_name": "Shoaib Yousaf",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1000.0,
+      "p4p_after": 1020.8,
+      "p4p_delta": 20.8,
+      "div_before": 1000.0,
+      "div_after": 1020.8,
+      "div_delta": 20.8
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "009341ed974bad72",
   "name": "Jiri Prochazka",
   "slug": "jiri-prochazka",
-  "last_fight_date": "2026-04-11",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "lhw"
@@ -239,12 +239,12 @@
       },
       {
         "date": "2024-04-01",
-        "rank": 120,
+        "rank": 121,
         "elo": 1062.72
       },
       {
         "date": "2024-05-01",
-        "rank": 122,
+        "rank": 123,
         "elo": 1062.72
       },
       {
@@ -369,8 +369,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 185,
+        "rank": 187,
         "elo": 1049.6
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 190,
+        "elo": 1049.6
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 195,
+        "elo": 1049.6
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 194,
+        "elo": 1049.6
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 191,
+        "elo": 1049.6
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 356,
+        "elo": 1022.48
       }
     ],
     "lhw": [
@@ -611,22 +636,22 @@
       },
       {
         "date": "2024-06-01",
-        "rank": 28,
+        "rank": 29,
         "elo": 1026.19
       },
       {
         "date": "2024-07-01",
-        "rank": 28,
+        "rank": 29,
         "elo": 1026.19
       },
       {
         "date": "2024-08-01",
-        "rank": 27,
+        "rank": 28,
         "elo": 1026.19
       },
       {
         "date": "2024-09-01",
-        "rank": 28,
+        "rank": 29,
         "elo": 1026.19
       },
       {
@@ -731,12 +756,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 25,
+        "rank": 26,
         "elo": 1041.21
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 24,
+        "elo": 1041.21
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 23,
+        "elo": 1041.21
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 22,
+        "elo": 1041.21
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 22,
+        "elo": 1041.21
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 62,
+        "elo": 1014.8
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "b4b496ec2197ee3e",
+      "opponent_name": "Navajo Stirling",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1049.6,
+      "p4p_after": 1022.48,
+      "p4p_delta": -27.12,
+      "div_before": 1041.21,
+      "div_after": 1014.8,
+      "div_delta": -26.41
+    },
     {
       "date": "2026-04-11",
       "weight_class": "lhw",

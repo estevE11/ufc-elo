@@ -2,13 +2,15 @@
   "id": "2c5f5749569eef66",
   "name": "Tainara Lisboa",
   "slug": "tainara-lisboa",
-  "last_fight_date": "2025-10-18",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
-    "wbw"
+    "wbw",
+    "wflw"
   ],
   "division_names": {
-    "wbw": "Women's Bantamweight"
+    "wbw": "Women's Bantamweight",
+    "wflw": "Women's Flyweight"
   },
   "rank_history": {
     "p4p": [
@@ -199,8 +201,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 1189,
+        "rank": 1190,
         "elo": 969.0
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1196,
+        "elo": 969.0
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1215,
+        "elo": 969.0
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1224,
+        "elo": 969.0
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2095,
+        "elo": 940.57
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2101,
+        "elo": 940.57
       }
     ],
     "wbw": [
@@ -391,12 +418,64 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 57,
+        "elo": 968.63
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 57,
+        "elo": 968.63
+      },
+      {
+        "date": "2026-08-01",
         "rank": 58,
         "elo": 968.63
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 58,
+        "elo": 968.63
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 57,
+        "elo": 968.63
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 57,
+        "elo": 968.63
+      }
+    ],
+    "wflw": [
+      {
+        "date": "2026-10-01",
+        "rank": 78,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 77,
+        "elo": 968.8
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "wflw",
+      "weight_class_name": "Women's Flyweight",
+      "opponent_id": "184f6ec4ee712e9f",
+      "opponent_name": "Lucia Szabova",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 969.0,
+      "p4p_after": 940.57,
+      "p4p_delta": -28.43,
+      "div_before": 1000.0,
+      "div_after": 968.8,
+      "div_delta": -31.2
+    },
     {
       "date": "2025-10-18",
       "weight_class": "wbw",

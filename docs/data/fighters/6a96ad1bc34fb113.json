@@ -2,7 +2,7 @@
   "id": "6a96ad1bc34fb113",
   "name": "Ismail Naurdiev",
   "slug": "ismail-naurdiev",
-  "last_fight_date": "2025-11-22",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "mw",
@@ -16,7 +16,7 @@
     "p4p": [
       {
         "date": "2019-02-01",
-        "rank": 294,
+        "rank": 295,
         "elo": 1020.44
       },
       {
@@ -458,6 +458,31 @@
         "date": "2026-06-01",
         "rank": 361,
         "elo": 1021.14
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 365,
+        "elo": 1021.14
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 368,
+        "elo": 1021.14
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 369,
+        "elo": 1021.14
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 266,
+        "elo": 1035.24
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 267,
+        "elo": 1035.24
       }
     ],
     "mw": [
@@ -565,6 +590,31 @@
         "date": "2026-06-01",
         "rank": 103,
         "elo": 1011.42
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 102,
+        "elo": 1011.42
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 100,
+        "elo": 1011.42
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 101,
+        "elo": 1011.42
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 49,
+        "elo": 1025.59
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 49,
+        "elo": 1025.59
       }
     ],
     "ww": [
@@ -1010,12 +1060,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 110,
+        "rank": 113,
+        "elo": 1007.3
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 115,
+        "elo": 1007.3
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 118,
+        "elo": 1007.3
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 119,
+        "elo": 1007.3
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 117,
+        "elo": 1007.3
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 116,
         "elo": 1007.3
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "7acbb0972e75281a",
+      "opponent_name": "Marvin Vettori",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1021.14,
+      "p4p_after": 1035.24,
+      "p4p_delta": 14.1,
+      "div_before": 1011.42,
+      "div_after": 1025.59,
+      "div_delta": 14.17
+    },
     {
       "date": "2025-11-22",
       "weight_class": "mw",

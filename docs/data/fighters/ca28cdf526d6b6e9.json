@@ -2,7 +2,7 @@
   "id": "ca28cdf526d6b6e9",
   "name": "Nurullo Aliev",
   "slug": "nurullo-aliev",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "lw"
@@ -221,6 +221,26 @@
         "date": "2026-07-01",
         "rank": 156,
         "elo": 1057.97
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 157,
+        "elo": 1057.97
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 159,
+        "elo": 1057.97
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 255,
+        "elo": 1036.75
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 255,
+        "elo": 1036.75
       }
     ],
     "lw": [
@@ -433,10 +453,45 @@
         "date": "2026-07-01",
         "rank": 32,
         "elo": 1057.76
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 31,
+        "elo": 1057.76
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 30,
+        "elo": 1057.76
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 52,
+        "elo": 1034.66
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 52,
+        "elo": 1034.66
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "99bd51917728c25d",
+      "opponent_name": "Grant Dawson",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1057.97,
+      "p4p_after": 1036.75,
+      "p4p_delta": -21.22,
+      "div_before": 1057.76,
+      "div_after": 1034.66,
+      "div_delta": -23.1
+    },
     {
       "date": "2026-07-25",
       "weight_class": "lw",

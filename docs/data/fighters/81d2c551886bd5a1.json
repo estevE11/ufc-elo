@@ -2,7 +2,7 @@
   "id": "81d2c551886bd5a1",
   "name": "Alice Pereira",
   "slug": "alice-pereira",
-  "last_fight_date": "2026-04-04",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "wbw"
@@ -19,7 +19,7 @@
       },
       {
         "date": "2025-10-01",
-        "rank": 832,
+        "rank": 833,
         "elo": 982.57
       },
       {
@@ -54,13 +54,38 @@
       },
       {
         "date": "2026-05-01",
-        "rank": 575,
+        "rank": 576,
         "elo": 1001.35
       },
       {
         "date": "2026-06-01",
-        "rank": 574,
+        "rank": 580,
         "elo": 1001.35
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 584,
+        "elo": 1001.35
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 594,
+        "elo": 1001.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 595,
+        "elo": 1001.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 400,
+        "elo": 1020.74
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 397,
+        "elo": 1020.74
       }
     ],
     "wbw": [
@@ -111,12 +136,52 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 29,
+        "elo": 1001.35
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 29,
+        "elo": 1001.35
+      },
+      {
+        "date": "2026-08-01",
         "rank": 30,
         "elo": 1001.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 30,
+        "elo": 1001.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 16,
+        "elo": 1020.87
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 17,
+        "elo": 1020.87
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "07047eb7d17fb0a2",
+      "opponent_name": "Daria Zhelezniakova",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1001.35,
+      "p4p_after": 1020.74,
+      "p4p_delta": 19.39,
+      "div_before": 1001.35,
+      "div_after": 1020.87,
+      "div_delta": 19.52
+    },
     {
       "date": "2026-04-04",
       "weight_class": "wbw",

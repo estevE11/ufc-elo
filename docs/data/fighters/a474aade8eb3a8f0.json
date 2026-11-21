@@ -2,7 +2,7 @@
   "id": "a474aade8eb3a8f0",
   "name": "SuYoung You",
   "slug": "suyoung-you",
-  "last_fight_date": "2026-03-14",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -14,22 +14,22 @@
     "p4p": [
       {
         "date": "2024-11-01",
-        "rank": 418,
+        "rank": 419,
         "elo": 1016.0
       },
       {
         "date": "2024-12-01",
-        "rank": 413,
+        "rank": 415,
         "elo": 1016.0
       },
       {
         "date": "2025-01-01",
-        "rank": 420,
+        "rank": 421,
         "elo": 1016.0
       },
       {
         "date": "2025-02-01",
-        "rank": 425,
+        "rank": 427,
         "elo": 1016.0
       },
       {
@@ -109,29 +109,54 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 480,
+        "rank": 483,
         "elo": 1012.18
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 488,
+        "elo": 1012.18
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 499,
+        "elo": 1012.18
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 500,
+        "elo": 1012.18
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 288,
+        "elo": 1032.25
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 289,
+        "elo": 1032.25
       }
     ],
     "bw": [
       {
         "date": "2024-11-01",
-        "rank": 62,
+        "rank": 63,
         "elo": 1016.0
       },
       {
         "date": "2024-12-01",
-        "rank": 62,
+        "rank": 63,
         "elo": 1016.0
       },
       {
         "date": "2025-01-01",
-        "rank": 62,
+        "rank": 63,
         "elo": 1016.0
       },
       {
         "date": "2025-02-01",
-        "rank": 61,
+        "rank": 62,
         "elo": 1016.0
       },
       {
@@ -213,10 +238,50 @@
         "date": "2026-06-01",
         "rank": 72,
         "elo": 1013.46
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 73,
+        "elo": 1013.46
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 76,
+        "elo": 1013.46
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 76,
+        "elo": 1013.46
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 39,
+        "elo": 1033.45
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 40,
+        "elo": 1033.45
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "3c4320a1b6106611",
+      "opponent_name": "Cody Chovancek",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1012.18,
+      "p4p_after": 1032.25,
+      "p4p_delta": 20.07,
+      "div_before": 1013.46,
+      "div_after": 1033.45,
+      "div_delta": 19.99
+    },
     {
       "date": "2026-03-14",
       "weight_class": "bw",

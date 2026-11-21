@@ -2,7 +2,7 @@
   "id": "6747ccd6d1acd266",
   "name": "Shamil Gaziev",
   "slug": "shamil-gaziev",
-  "last_fight_date": "2026-08-22",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -176,6 +176,21 @@
         "date": "2026-08-01",
         "rank": 700,
         "elo": 992.49
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 701,
+        "elo": 992.49
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 700,
+        "elo": 992.49
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1421,
+        "elo": 967.43
       }
     ],
     "hw": [
@@ -343,10 +358,40 @@
         "date": "2026-08-01",
         "rank": 98,
         "elo": 993.57
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 96,
+        "elo": 993.57
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 99,
+        "elo": 993.57
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 209,
+        "elo": 968.42
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "17923f676f100e16",
+      "opponent_name": "Tallison Teixeira",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 992.49,
+      "p4p_after": 967.43,
+      "p4p_delta": -25.06,
+      "div_before": 993.57,
+      "div_after": 968.42,
+      "div_delta": -25.15
+    },
     {
       "date": "2026-08-22",
       "weight_class": "hw",

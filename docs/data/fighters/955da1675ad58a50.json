@@ -2,7 +2,7 @@
   "id": "955da1675ad58a50",
   "name": "Josh Hokit",
   "slug": "josh-hokit",
-  "last_fight_date": "2026-06-14",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -14,12 +14,12 @@
     "p4p": [
       {
         "date": "2025-11-01",
-        "rank": 364,
+        "rank": 379,
         "elo": 1020.8
       },
       {
         "date": "2025-12-01",
-        "rank": 360,
+        "rank": 374,
         "elo": 1020.8
       },
       {
@@ -51,17 +51,42 @@
         "date": "2026-06-01",
         "rank": 105,
         "elo": 1076.98
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 103,
+        "elo": 1076.98
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 103,
+        "elo": 1076.98
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 103,
+        "elo": 1076.98
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 105,
+        "elo": 1076.98
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 160,
+        "elo": 1057.78
       }
     ],
     "hw": [
       {
         "date": "2025-11-01",
-        "rank": 48,
+        "rank": 54,
         "elo": 1020.8
       },
       {
         "date": "2025-12-01",
-        "rank": 43,
+        "rank": 54,
         "elo": 1020.8
       },
       {
@@ -93,10 +118,50 @@
         "date": "2026-06-01",
         "rank": 10,
         "elo": 1076.67
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 10,
+        "elo": 1076.67
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 10,
+        "elo": 1076.67
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 9,
+        "elo": 1076.67
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 9,
+        "elo": 1076.67
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 16,
+        "elo": 1056.25
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "787bb1f087ccff8a",
+      "opponent_name": "Ciryl Gane",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1076.98,
+      "p4p_after": 1057.77,
+      "p4p_delta": -19.21,
+      "div_before": 1076.67,
+      "div_after": 1056.25,
+      "div_delta": -20.42
+    },
     {
       "date": "2026-06-14",
       "weight_class": "hw",

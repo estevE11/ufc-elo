@@ -2,13 +2,15 @@
   "id": "583ee11abddfc581",
   "name": "Nate Landwehr",
   "slug": "nate-landwehr",
-  "last_fight_date": "2026-04-11",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
-    "fw"
+    "fw",
+    "lw"
   ],
   "division_names": {
-    "fw": "Featherweight"
+    "fw": "Featherweight",
+    "lw": "Lightweight"
   },
   "rank_history": {
     "p4p": [
@@ -369,7 +371,7 @@
       },
       {
         "date": "2026-04-01",
-        "rank": 2091,
+        "rank": 2092,
         "elo": 938.97
       },
       {
@@ -379,8 +381,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 2101,
+        "rank": 2111,
         "elo": 938.97
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 2122,
+        "elo": 938.97
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 2141,
+        "elo": 938.97
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2153,
+        "elo": 938.97
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2597,
+        "elo": 909.98
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2604,
+        "elo": 909.98
       }
     ],
     "fw": [
@@ -751,12 +778,64 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 344,
+        "rank": 350,
         "elo": 940.83
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 352,
+        "elo": 940.83
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 353,
+        "elo": 940.83
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 357,
+        "elo": 940.83
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 360,
+        "elo": 940.83
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 361,
+        "elo": 940.83
+      }
+    ],
+    "lw": [
+      {
+        "date": "2026-10-01",
+        "rank": 371,
+        "elo": 965.54
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 374,
+        "elo": 965.54
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "8f4528c10bd34fab",
+      "opponent_name": "Mandel Nallo",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 938.97,
+      "p4p_after": 909.98,
+      "p4p_delta": -28.99,
+      "div_before": 1000.0,
+      "div_after": 965.54,
+      "div_delta": -34.46
+    },
     {
       "date": "2026-04-11",
       "weight_class": "fw",

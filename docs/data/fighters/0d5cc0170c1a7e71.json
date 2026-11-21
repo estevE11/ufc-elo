@@ -2,7 +2,7 @@
   "id": "0d5cc0170c1a7e71",
   "name": "Mick Parkin",
   "slug": "mick-parkin",
-  "last_fight_date": "2025-03-22",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -189,8 +189,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 259,
+        "rank": 257,
         "elo": 1036.38
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 263,
+        "elo": 1036.38
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 265,
+        "elo": 1036.38
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 260,
+        "elo": 1036.38
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 603,
+        "elo": 1000.6
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 598,
+        "elo": 1000.6
       }
     ],
     "hw": [
@@ -373,10 +398,50 @@
         "date": "2026-06-01",
         "rank": 26,
         "elo": 1036.44
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 26,
+        "elo": 1036.44
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 26,
+        "elo": 1036.44
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 26,
+        "elo": 1036.44
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 86,
+        "elo": 1001.98
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 86,
+        "elo": 1001.98
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "c21f26bbde777573",
+      "opponent_name": "Johnny Walker",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1036.38,
+      "p4p_after": 1000.6,
+      "p4p_delta": -35.78,
+      "div_before": 1036.44,
+      "div_after": 1001.98,
+      "div_delta": -34.46
+    },
     {
       "date": "2025-03-22",
       "weight_class": "hw",

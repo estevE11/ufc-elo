@@ -1,0 +1,56 @@
+{
+  "id": "91cd52cb92dfdd52",
+  "name": "Louis Jourdain",
+  "slug": "louis-jourdain",
+  "last_fight_date": "2026-10-17",
+  "active_current_mode": true,
+  "divisions": [
+    "bw"
+  ],
+  "division_names": {
+    "bw": "Bantamweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-10-01",
+        "rank": 1482,
+        "elo": 965.69
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1487,
+        "elo": 965.69
+      }
+    ],
+    "bw": [
+      {
+        "date": "2026-10-01",
+        "rank": 215,
+        "elo": 967.3
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 215,
+        "elo": 967.3
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "0e46690e55a8df75",
+      "opponent_name": "Timmy Cuamba",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 965.69,
+      "p4p_delta": -34.31,
+      "div_before": 1000.0,
+      "div_after": 967.3,
+      "div_delta": -32.7
+    }
+  ]
+}

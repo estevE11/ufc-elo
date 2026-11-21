@@ -2,7 +2,7 @@
   "id": "1897b7b913736a7c",
   "name": "Alatengheili",
   "slug": "alatengheili",
-  "last_fight_date": "2026-09-26",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -14,12 +14,12 @@
     "p4p": [
       {
         "date": "2019-08-01",
-        "rank": 337,
+        "rank": 336,
         "elo": 1016.0
       },
       {
         "date": "2019-09-01",
-        "rank": 338,
+        "rank": 337,
         "elo": 1016.0
       },
       {
@@ -74,12 +74,12 @@
       },
       {
         "date": "2020-08-01",
-        "rank": 363,
+        "rank": 362,
         "elo": 1016.0
       },
       {
         "date": "2020-09-01",
-        "rank": 360,
+        "rank": 359,
         "elo": 1016.0
       },
       {
@@ -441,6 +441,16 @@
         "date": "2026-09-01",
         "rank": 538,
         "elo": 1007.23
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 540,
+        "elo": 1007.23
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 842,
+        "elo": 984.21
       }
     ],
     "bw": [
@@ -873,10 +883,35 @@
         "date": "2026-09-01",
         "rank": 83,
         "elo": 1007.51
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 85,
+        "elo": 1007.51
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 128,
+        "elo": 984.58
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "74939a16c7b56f33",
+      "opponent_name": "Juan Diaz",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1007.23,
+      "p4p_after": 984.21,
+      "p4p_delta": -23.02,
+      "div_before": 1007.51,
+      "div_after": 984.58,
+      "div_delta": -22.93
+    },
     {
       "date": "2026-09-26",
       "weight_class": "bw",

@@ -2,7 +2,7 @@
   "id": "739fd4fbb5d862f4",
   "name": "Rizvan Kuniev",
   "slug": "rizvan-kuniev",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -81,6 +81,26 @@
         "date": "2026-07-01",
         "rank": 309,
         "elo": 1028.46
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 312,
+        "elo": 1028.46
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 312,
+        "elo": 1028.46
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 512,
+        "elo": 1010.53
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 506,
+        "elo": 1010.53
       }
     ],
     "hw": [
@@ -153,10 +173,45 @@
         "date": "2026-07-01",
         "rank": 35,
         "elo": 1027.37
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 35,
+        "elo": 1027.37
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 35,
+        "elo": 1027.37
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 76,
+        "elo": 1009.45
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 76,
+        "elo": 1009.45
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "279566840aa55bf2",
+      "opponent_name": "Alexander Volkov",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1028.46,
+      "p4p_after": 1010.53,
+      "p4p_delta": -17.93,
+      "div_before": 1027.37,
+      "div_after": 1009.45,
+      "div_delta": -17.92
+    },
     {
       "date": "2026-07-25",
       "weight_class": "hw",

@@ -2,7 +2,7 @@
   "id": "a93f94c923c3a9cb",
   "name": "Christian Leroy Duncan",
   "slug": "christian-leroy-duncan",
-  "last_fight_date": "2026-07-18",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -216,6 +216,26 @@
         "date": "2026-07-01",
         "rank": 77,
         "elo": 1090.11
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 79,
+        "elo": 1090.11
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 78,
+        "elo": 1090.11
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 150,
+        "elo": 1061.25
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 149,
+        "elo": 1061.25
       }
     ],
     "mw": [
@@ -423,10 +443,45 @@
         "date": "2026-07-01",
         "rank": 9,
         "elo": 1089.42
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 9,
+        "elo": 1089.42
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 9,
+        "elo": 1089.42
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 20,
+        "elo": 1061.3
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 19,
+        "elo": 1061.3
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "2f181c0467965b98",
+      "opponent_name": "Brendan Allen",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 1090.11,
+      "p4p_after": 1061.25,
+      "p4p_delta": -28.86,
+      "div_before": 1089.42,
+      "div_after": 1061.3,
+      "div_delta": -28.12
+    },
     {
       "date": "2026-07-18",
       "weight_class": "mw",

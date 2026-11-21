@@ -2,7 +2,7 @@
   "id": "51e2f44a8dbf6984",
   "name": "Melissa Croden",
   "slug": "melissa-croden",
-  "last_fight_date": "2026-04-18",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "wbw"
@@ -54,8 +54,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 451,
+        "rank": 454,
         "elo": 1014.54
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 459,
+        "elo": 1014.54
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 469,
+        "elo": 1014.54
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 471,
+        "elo": 1014.54
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 931,
+        "elo": 979.38
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 933,
+        "elo": 979.38
       }
     ],
     "wbw": [
@@ -101,12 +126,52 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 25,
+        "elo": 1014.15
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 25,
+        "elo": 1014.15
+      },
+      {
+        "date": "2026-08-01",
         "rank": 26,
         "elo": 1014.15
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 25,
+        "elo": 1014.15
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 37,
+        "elo": 979.68
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 37,
+        "elo": 979.68
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "af9efbfd63d39734",
+      "opponent_name": "Chelsea Chandler",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 1014.54,
+      "p4p_after": 979.38,
+      "p4p_delta": -35.16,
+      "div_before": 1014.15,
+      "div_after": 979.68,
+      "div_delta": -34.47
+    },
     {
       "date": "2026-04-18",
       "weight_class": "wbw",

@@ -2,7 +2,7 @@
   "id": "1af1170ed937cba7",
   "name": "Kayla Harrison",
   "slug": "kayla-harrison",
-  "last_fight_date": "2025-06-07",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "wbw"
@@ -144,8 +144,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 142,
+        "rank": 145,
         "elo": 1060.25
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 146,
+        "elo": 1060.25
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 147,
+        "elo": 1060.25
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 149,
+        "elo": 1060.25
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 152,
+        "elo": 1060.25
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 85,
+        "elo": 1086.63
       }
     ],
     "wbw": [
@@ -281,12 +306,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 4,
+        "rank": 5,
         "elo": 1060.93
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 5,
+        "elo": 1060.93
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 5,
+        "elo": 1060.93
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 5,
+        "elo": 1060.93
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 5,
+        "elo": 1060.93
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 3,
+        "elo": 1085.44
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "80fa8218c99f9c58",
+      "opponent_name": "Amanda Nunes",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1060.25,
+      "p4p_after": 1086.63,
+      "p4p_delta": 26.38,
+      "div_before": 1060.93,
+      "div_after": 1085.44,
+      "div_delta": 24.51
+    },
     {
       "date": "2025-06-07",
       "weight_class": "wbw",

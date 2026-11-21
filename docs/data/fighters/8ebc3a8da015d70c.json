@@ -2,7 +2,7 @@
   "id": "8ebc3a8da015d70c",
   "name": "Cam Rowston",
   "slug": "cam-rowston",
-  "last_fight_date": "2026-05-02",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -59,8 +59,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 171,
+        "rank": 174,
         "elo": 1052.65
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 177,
+        "elo": 1052.65
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 180,
+        "elo": 1052.65
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 183,
+        "elo": 1052.65
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 417,
+        "elo": 1018.72
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 413,
+        "elo": 1018.72
       }
     ],
     "mw": [
@@ -111,12 +136,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 25,
+        "rank": 26,
         "elo": 1053.7
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 26,
+        "elo": 1053.7
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 26,
+        "elo": 1053.7
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 28,
+        "elo": 1053.7
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 78,
+        "elo": 1019.43
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 78,
+        "elo": 1019.43
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "36b8f265bcd1b7a4",
+      "opponent_name": "Abus Magomedov",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 1052.65,
+      "p4p_after": 1018.72,
+      "p4p_delta": -33.93,
+      "div_before": 1053.7,
+      "div_after": 1019.43,
+      "div_delta": -34.27
+    },
     {
       "date": "2026-05-02",
       "weight_class": "mw",

@@ -2,7 +2,7 @@
   "id": "0be6776db31d98ec",
   "name": "Mitch Raposo",
   "slug": "mitch-raposo",
-  "last_fight_date": "2026-06-20",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "flw"
@@ -134,8 +134,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 666,
+        "rank": 668,
         "elo": 993.9
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 669,
+        "elo": 993.9
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 681,
+        "elo": 993.9
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 682,
+        "elo": 993.9
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 680,
+        "elo": 993.9
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 509,
+        "elo": 1010.18
       }
     ],
     "flw": [
@@ -261,12 +286,52 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 45,
+        "elo": 995.68
+      },
+      {
+        "date": "2026-07-01",
         "rank": 46,
         "elo": 995.68
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 48,
+        "elo": 995.68
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 49,
+        "elo": 995.68
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 50,
+        "elo": 995.68
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 33,
+        "elo": 1011.88
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "0575068a0f83f963",
+      "opponent_name": "Marcos Degli",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 993.9,
+      "p4p_after": 1010.18,
+      "p4p_delta": 16.28,
+      "div_before": 995.68,
+      "div_after": 1011.88,
+      "div_delta": 16.2
+    },
     {
       "date": "2026-06-20",
       "weight_class": "flw",

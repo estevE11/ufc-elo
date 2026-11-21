@@ -2,7 +2,7 @@
   "id": "22e07d3da1aa3475",
   "name": "Andrey Pulyaev",
   "slug": "andrey-pulyaev",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -91,6 +91,31 @@
         "date": "2026-06-01",
         "rank": 1738,
         "elo": 952.03
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1746,
+        "elo": 952.03
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1763,
+        "elo": 952.03
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1773,
+        "elo": 952.03
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2369,
+        "elo": 928.63
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2376,
+        "elo": 928.63
       }
     ],
     "mw": [
@@ -173,10 +198,50 @@
         "date": "2026-06-01",
         "rank": 356,
         "elo": 953.88
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 355,
+        "elo": 953.88
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 356,
+        "elo": 953.88
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 355,
+        "elo": 953.88
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 427,
+        "elo": 930.34
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 427,
+        "elo": 930.34
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "fdd22e895a70e4a8",
+      "opponent_name": "Damian Pinas",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 952.03,
+      "p4p_after": 928.63,
+      "p4p_delta": -23.4,
+      "div_before": 953.88,
+      "div_after": 930.34,
+      "div_delta": -23.54
+    },
     {
       "date": "2026-06-27",
       "weight_class": "mw",

@@ -2,7 +2,7 @@
   "id": "e03187ec8b5b6abc",
   "name": "RJ Harris",
   "slug": "rj-harris",
-  "last_fight_date": "2026-07-18",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -16,17 +16,72 @@
         "date": "2026-07-01",
         "rank": 400,
         "elo": 1019.37
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 407,
+        "elo": 1019.37
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 410,
+        "elo": 1019.37
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 836,
+        "elo": 984.29
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 839,
+        "elo": 984.29
       }
     ],
     "hw": [
       {
         "date": "2026-07-01",
-        "rank": 56,
+        "rank": 57,
         "elo": 1019.37
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 59,
+        "elo": 1019.37
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 59,
+        "elo": 1019.37
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 118,
+        "elo": 984.29
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 118,
+        "elo": 984.29
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "73a78713bd899f4c",
+      "opponent_name": "Allen Frye Jr.",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1019.37,
+      "p4p_after": 984.29,
+      "p4p_delta": -35.08,
+      "div_before": 1019.37,
+      "div_after": 984.29,
+      "div_delta": -35.08
+    },
     {
       "date": "2026-07-18",
       "weight_class": "hw",

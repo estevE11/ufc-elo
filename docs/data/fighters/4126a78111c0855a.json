@@ -2,7 +2,7 @@
   "id": "4126a78111c0855a",
   "name": "Caio Borralho",
   "slug": "caio-borralho",
-  "last_fight_date": "2026-03-07",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -14,32 +14,32 @@
     "p4p": [
       {
         "date": "2022-04-01",
-        "rank": 374,
+        "rank": 379,
         "elo": 1016.0
       },
       {
         "date": "2022-05-01",
-        "rank": 373,
+        "rank": 379,
         "elo": 1016.0
       },
       {
         "date": "2022-06-01",
-        "rank": 380,
+        "rank": 381,
         "elo": 1016.0
       },
       {
         "date": "2022-07-01",
-        "rank": 241,
+        "rank": 242,
         "elo": 1031.83
       },
       {
         "date": "2022-08-01",
-        "rank": 244,
+        "rank": 245,
         "elo": 1031.83
       },
       {
         "date": "2022-09-01",
-        "rank": 243,
+        "rank": 244,
         "elo": 1031.83
       },
       {
@@ -266,22 +266,47 @@
         "date": "2026-06-01",
         "rank": 55,
         "elo": 1098.67
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 59,
+        "elo": 1098.67
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 61,
+        "elo": 1098.67
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 59,
+        "elo": 1098.67
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 60,
+        "elo": 1098.67
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 40,
+        "elo": 1112.98
       }
     ],
     "mw": [
       {
         "date": "2022-04-01",
-        "rank": 79,
+        "rank": 87,
         "elo": 1016.0
       },
       {
         "date": "2022-05-01",
-        "rank": 82,
+        "rank": 86,
         "elo": 1016.0
       },
       {
         "date": "2022-06-01",
-        "rank": 82,
+        "rank": 86,
         "elo": 1016.0
       },
       {
@@ -523,10 +548,50 @@
         "date": "2026-06-01",
         "rank": 5,
         "elo": 1101.5
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 5,
+        "elo": 1101.5
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 6,
+        "elo": 1101.5
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 6,
+        "elo": 1101.5
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 6,
+        "elo": 1101.5
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 5,
+        "elo": 1115.68
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "7674b836ce0698a0",
+      "opponent_name": "Yousri Belgaroui",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1098.67,
+      "p4p_after": 1112.98,
+      "p4p_delta": 14.31,
+      "div_before": 1101.5,
+      "div_after": 1115.68,
+      "div_delta": 14.18
+    },
     {
       "date": "2026-03-07",
       "weight_class": "mw",

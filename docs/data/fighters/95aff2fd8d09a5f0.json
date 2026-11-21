@@ -2,7 +2,7 @@
   "id": "95aff2fd8d09a5f0",
   "name": "Abdul Rakhman Yakhyaev",
   "slug": "abdul-rakhman-yakhyaev",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "lhw"
@@ -51,6 +51,31 @@
         "date": "2026-06-01",
         "rank": 189,
         "elo": 1049.05
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 192,
+        "elo": 1049.05
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 197,
+        "elo": 1049.05
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 196,
+        "elo": 1049.05
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 134,
+        "elo": 1065.45
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 135,
+        "elo": 1065.45
       }
     ],
     "lhw": [
@@ -93,10 +118,50 @@
         "date": "2026-06-01",
         "rank": 20,
         "elo": 1049.28
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 18,
+        "elo": 1049.28
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 18,
+        "elo": 1049.28
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 17,
+        "elo": 1049.28
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 13,
+        "elo": 1064.59
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 13,
+        "elo": 1064.59
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "1091d4d957141094",
+      "opponent_name": "Nikita Krylov",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1049.05,
+      "p4p_after": 1065.45,
+      "p4p_delta": 16.4,
+      "div_before": 1049.28,
+      "div_after": 1064.59,
+      "div_delta": 15.31
+    },
     {
       "date": "2026-06-27",
       "weight_class": "lhw",

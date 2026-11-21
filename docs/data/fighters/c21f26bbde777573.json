@@ -2,12 +2,14 @@
   "id": "c21f26bbde777573",
   "name": "Johnny Walker",
   "slug": "johnny-walker",
-  "last_fight_date": "2026-04-11",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
+    "hw",
     "lhw"
   ],
   "division_names": {
+    "hw": "Heavyweight",
     "lhw": "Light Heavyweight"
   },
   "rank_history": {
@@ -244,7 +246,7 @@
       },
       {
         "date": "2022-09-01",
-        "rank": 600,
+        "rank": 601,
         "elo": 992.88
       },
       {
@@ -259,12 +261,12 @@
       },
       {
         "date": "2022-12-01",
-        "rank": 606,
+        "rank": 607,
         "elo": 992.88
       },
       {
         "date": "2023-01-01",
-        "rank": 397,
+        "rank": 398,
         "elo": 1015.4
       },
       {
@@ -469,8 +471,45 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 808,
+        "rank": 812,
         "elo": 984.95
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 812,
+        "elo": 984.95
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 822,
+        "elo": 984.95
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 824,
+        "elo": 984.95
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 530,
+        "elo": 1008.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 288,
+        "elo": 1032.27
+      }
+    ],
+    "hw": [
+      {
+        "date": "2026-10-01",
+        "rank": 37,
+        "elo": 1022.97
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 22,
+        "elo": 1045.66
       }
     ],
     "lhw": [
@@ -933,10 +972,65 @@
         "date": "2026-06-01",
         "rank": 101,
         "elo": 983.13
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 104,
+        "elo": 983.13
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 107,
+        "elo": 983.13
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 108,
+        "elo": 983.13
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 107,
+        "elo": 983.13
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 108,
+        "elo": 983.13
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "fc08099550072fe4",
+      "opponent_name": "Waldo Cortes Acosta",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1008.8,
+      "p4p_after": 1032.27,
+      "p4p_delta": 23.47,
+      "div_before": 1022.97,
+      "div_after": 1045.66,
+      "div_delta": 22.69
+    },
+    {
+      "date": "2026-10-03",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "0d5cc0170c1a7e71",
+      "opponent_name": "Mick Parkin",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 984.94,
+      "p4p_after": 1008.8,
+      "p4p_delta": 23.86,
+      "div_before": 1000.0,
+      "div_after": 1022.97,
+      "div_delta": 22.97
+    },
     {
       "date": "2026-04-11",
       "weight_class": "lhw",
@@ -946,8 +1040,8 @@
       "result": "sd",
       "outcome": "L",
       "p4p_before": 1000.2,
-      "p4p_after": 984.95,
-      "p4p_delta": -15.25,
+      "p4p_after": 984.94,
+      "p4p_delta": -15.26,
       "div_before": 998.38,
       "div_after": 983.13,
       "div_delta": -15.25
@@ -1050,9 +1144,9 @@
       "opponent_name": "Jamahal Hill",
       "result": "ko/tko",
       "outcome": "L",
-      "p4p_before": 1003.25,
+      "p4p_before": 1003.24,
       "p4p_after": 972.72,
-      "p4p_delta": -30.53,
+      "p4p_delta": -30.52,
       "div_before": 1000.12,
       "div_after": 969.94,
       "div_delta": -30.18
@@ -1066,8 +1160,8 @@
       "result": "ud",
       "outcome": "L",
       "p4p_before": 1026.69,
-      "p4p_after": 1003.25,
-      "p4p_delta": -23.44,
+      "p4p_after": 1003.24,
+      "p4p_delta": -23.45,
       "div_before": 1025.49,
       "div_after": 1000.12,
       "div_delta": -25.37

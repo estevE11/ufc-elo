@@ -2,7 +2,7 @@
   "id": "4c88a1db5a46c6a4",
   "name": "Jai Herbert",
   "slug": "jai-herbert",
-  "last_fight_date": "2026-04-18",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "lw"
@@ -369,8 +369,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 1411,
+        "rank": 1413,
         "elo": 966.24
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1420,
+        "elo": 966.24
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1439,
+        "elo": 966.24
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1451,
+        "elo": 966.24
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 845,
+        "elo": 983.97
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 849,
+        "elo": 983.97
       }
     ],
     "lw": [
@@ -733,10 +758,50 @@
         "date": "2026-06-01",
         "rank": 358,
         "elo": 965.5
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 360,
+        "elo": 965.5
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 366,
+        "elo": 965.5
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 368,
+        "elo": 965.5
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 194,
+        "elo": 983.41
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 196,
+        "elo": 983.41
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "72f890c5d421e705",
+      "opponent_name": "Matheus Camilo",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 966.24,
+      "p4p_after": 983.97,
+      "p4p_delta": 17.73,
+      "div_before": 965.5,
+      "div_after": 983.41,
+      "div_delta": 17.91
+    },
     {
       "date": "2026-04-18",
       "weight_class": "lw",

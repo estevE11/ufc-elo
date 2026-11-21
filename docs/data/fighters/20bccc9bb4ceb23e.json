@@ -2,7 +2,7 @@
   "id": "20bccc9bb4ceb23e",
   "name": "Melquizael Costa",
   "slug": "melquizael-costa",
-  "last_fight_date": "2026-05-16",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "fw",
@@ -221,8 +221,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 205,
+        "rank": 206,
         "elo": 1046.31
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 208,
+        "elo": 1046.31
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 211,
+        "elo": 1046.31
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 209,
+        "elo": 1046.31
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 206,
+        "elo": 1046.31
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 158,
+        "elo": 1058.02
       }
     ],
     "fw": [
@@ -404,6 +429,31 @@
       {
         "date": "2026-06-01",
         "rank": 10,
+        "elo": 1083.27
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 10,
+        "elo": 1083.27
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 10,
+        "elo": 1083.27
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 12,
+        "elo": 1083.27
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 12,
+        "elo": 1083.27
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 13,
         "elo": 1083.27
       }
     ],
@@ -617,10 +667,50 @@
         "date": "2026-06-01",
         "rank": 502,
         "elo": 938.82
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 502,
+        "elo": 938.82
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 506,
+        "elo": 938.82
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 508,
+        "elo": 938.82
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 510,
+        "elo": 938.82
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 429,
+        "elo": 953.97
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "7026eca45f65377b",
+      "opponent_name": "Jared Gordon",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1046.31,
+      "p4p_after": 1058.02,
+      "p4p_delta": 11.71,
+      "div_before": 938.82,
+      "div_after": 953.97,
+      "div_delta": 15.15
+    },
     {
       "date": "2026-05-16",
       "weight_class": "fw",

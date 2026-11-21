@@ -2,7 +2,7 @@
   "id": "faf317c665546a36",
   "name": "Santiago Luna",
   "slug": "santiago-luna",
-  "last_fight_date": "2026-06-06",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -59,8 +59,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 554,
+        "rank": 559,
         "elo": 1002.64
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 564,
+        "elo": 1002.64
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 575,
+        "elo": 1002.64
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 576,
+        "elo": 1002.64
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 576,
+        "elo": 1002.64
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 463,
+        "elo": 1014.76
       }
     ],
     "bw": [
@@ -113,10 +138,50 @@
         "date": "2026-06-01",
         "rank": 95,
         "elo": 1000.49
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 95,
+        "elo": 1000.49
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 97,
+        "elo": 1000.49
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 97,
+        "elo": 1000.49
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 98,
+        "elo": 1000.49
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 79,
+        "elo": 1012.68
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "4a6dff1b260bcf61",
+      "opponent_name": "Aleksandre Topuria",
+      "result": "sd",
+      "outcome": "W",
+      "p4p_before": 1002.64,
+      "p4p_after": 1014.76,
+      "p4p_delta": 12.12,
+      "div_before": 1000.49,
+      "div_after": 1012.68,
+      "div_delta": 12.19
+    },
     {
       "date": "2026-06-06",
       "weight_class": "bw",

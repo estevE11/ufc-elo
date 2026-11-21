@@ -2,7 +2,7 @@
   "id": "d4270315cbcf2569",
   "name": "Jacob Malkoun",
   "slug": "jacob-malkoun",
-  "last_fight_date": "2026-05-02",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -14,32 +14,32 @@
     "p4p": [
       {
         "date": "2020-10-01",
-        "rank": 1061,
+        "rank": 1123,
         "elo": 968.8
       },
       {
         "date": "2020-11-01",
-        "rank": 1067,
+        "rank": 1129,
         "elo": 968.8
       },
       {
         "date": "2020-12-01",
-        "rank": 1068,
+        "rank": 1130,
         "elo": 968.8
       },
       {
         "date": "2021-01-01",
-        "rank": 1072,
+        "rank": 1135,
         "elo": 968.8
       },
       {
         "date": "2021-02-01",
-        "rank": 1075,
+        "rank": 1138,
         "elo": 968.8
       },
       {
         "date": "2021-03-01",
-        "rank": 1079,
+        "rank": 1143,
         "elo": 968.8
       },
       {
@@ -356,37 +356,62 @@
         "date": "2026-06-01",
         "rank": 355,
         "elo": 1021.63
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 358,
+        "elo": 1021.63
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 360,
+        "elo": 1021.63
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 361,
+        "elo": 1021.63
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 644,
+        "elo": 997.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 641,
+        "elo": 997.19
       }
     ],
     "mw": [
       {
         "date": "2020-10-01",
-        "rank": 225,
+        "rank": 253,
         "elo": 968.8
       },
       {
         "date": "2020-11-01",
-        "rank": 227,
+        "rank": 255,
         "elo": 968.8
       },
       {
         "date": "2020-12-01",
-        "rank": 229,
+        "rank": 257,
         "elo": 968.8
       },
       {
         "date": "2021-01-01",
-        "rank": 230,
+        "rank": 258,
         "elo": 968.8
       },
       {
         "date": "2021-02-01",
-        "rank": 230,
+        "rank": 259,
         "elo": 968.8
       },
       {
         "date": "2021-03-01",
-        "rank": 233,
+        "rank": 261,
         "elo": 968.8
       },
       {
@@ -541,7 +566,7 @@
       },
       {
         "date": "2023-10-01",
-        "rank": 235,
+        "rank": 236,
         "elo": 969.35
       },
       {
@@ -703,10 +728,50 @@
         "date": "2026-06-01",
         "rank": 51,
         "elo": 1022.2
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 52,
+        "elo": 1022.2
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 52,
+        "elo": 1022.2
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 52,
+        "elo": 1022.2
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 133,
+        "elo": 996.66
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 131,
+        "elo": 996.66
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "f7adc1fd115f8fdd",
+      "opponent_name": "Abubakar Vagaev",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1021.63,
+      "p4p_after": 997.19,
+      "p4p_delta": -24.44,
+      "div_before": 1022.2,
+      "div_after": 996.66,
+      "div_delta": -25.54
+    },
     {
       "date": "2026-05-02",
       "weight_class": "mw",

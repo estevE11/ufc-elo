@@ -2,8 +2,8 @@
   "id": "2975297f505e9447",
   "name": "Jonny Parsons",
   "slug": "jonny-parsons",
-  "last_fight_date": "2023-07-22",
-  "active_current_mode": false,
+  "last_fight_date": "2026-11-07",
+  "active_current_mode": true,
   "divisions": [
     "ww"
   ],
@@ -184,13 +184,38 @@
       },
       {
         "date": "2026-05-01",
-        "rank": 410,
+        "rank": 409,
         "elo": 1017.99
       },
       {
         "date": "2026-06-01",
-        "rank": 408,
+        "rank": 411,
         "elo": 1017.99
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 415,
+        "elo": 1017.99
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 422,
+        "elo": 1017.99
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 424,
+        "elo": 1017.99
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 425,
+        "elo": 1017.99
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 811,
+        "elo": 986.18
       }
     ],
     "ww": [
@@ -371,12 +396,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 80,
+        "rank": 82,
         "elo": 1017.61
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 83,
+        "elo": 1017.61
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 84,
+        "elo": 1017.61
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 84,
+        "elo": 1017.61
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 83,
+        "elo": 1017.61
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 192,
+        "elo": 985.83
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "20a0e4cc5227c117",
+      "opponent_name": "Jose Souza",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1017.99,
+      "p4p_after": 986.18,
+      "p4p_delta": -31.81,
+      "div_before": 1017.61,
+      "div_after": 985.83,
+      "div_delta": -31.78
+    },
     {
       "date": "2023-07-22",
       "weight_class": "ww",

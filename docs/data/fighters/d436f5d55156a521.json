@@ -2,7 +2,7 @@
   "id": "d436f5d55156a521",
   "name": "Murtazali Magomedov",
   "slug": "murtazali-magomedov",
-  "last_fight_date": "2026-06-20",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "fw"
@@ -14,8 +14,33 @@
     "p4p": [
       {
         "date": "2026-06-01",
-        "rank": 390,
+        "rank": 391,
         "elo": 1020.19
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 394,
+        "elo": 1020.19
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 401,
+        "elo": 1020.19
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 404,
+        "elo": 1020.19
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 403,
+        "elo": 1020.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 262,
+        "elo": 1035.95
       }
     ],
     "fw": [
@@ -23,10 +48,50 @@
         "date": "2026-06-01",
         "rank": 58,
         "elo": 1020.11
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 58,
+        "elo": 1020.11
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 61,
+        "elo": 1020.11
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 60,
+        "elo": 1020.11
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 61,
+        "elo": 1020.11
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 34,
+        "elo": 1035.87
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "d7c4956d61ae76a9",
+      "opponent_name": "Jose Delano",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1020.19,
+      "p4p_after": 1035.95,
+      "p4p_delta": 15.76,
+      "div_before": 1020.11,
+      "div_after": 1035.87,
+      "div_delta": 15.76
+    },
     {
       "date": "2026-06-20",
       "weight_class": "fw",

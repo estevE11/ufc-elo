@@ -2,12 +2,14 @@
   "id": "64d47ef881a437a4",
   "name": "Cesar Almeida",
   "slug": "cesar-almeida",
-  "last_fight_date": "2026-07-11",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
+    "catch",
     "mw"
   ],
   "division_names": {
+    "catch": "Catch",
     "mw": "Middleweight"
   },
   "rank_history": {
@@ -149,8 +151,35 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 934,
+        "rank": 939,
         "elo": 977.46
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 952,
+        "elo": 977.46
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 958,
+        "elo": 977.46
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 965,
+        "elo": 977.46
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 579,
+        "elo": 1002.16
+      }
+    ],
+    "catch": [
+      {
+        "date": "2026-11-01",
+        "rank": 36,
+        "elo": 1020.8
       }
     ],
     "mw": [
@@ -293,10 +322,45 @@
         "date": "2026-07-01",
         "rank": 175,
         "elo": 979.56
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 175,
+        "elo": 979.56
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 175,
+        "elo": 979.56
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 178,
+        "elo": 979.56
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 177,
+        "elo": 979.56
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "catch",
+      "weight_class_name": "Catch",
+      "opponent_id": "ad5cb64af10fc946",
+      "opponent_name": "Donte Johnson",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 977.46,
+      "p4p_after": 1002.16,
+      "p4p_delta": 24.7,
+      "div_before": 1000.0,
+      "div_after": 1020.8,
+      "div_delta": 20.8
+    },
     {
       "date": "2026-07-11",
       "weight_class": "mw",

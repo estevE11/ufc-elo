@@ -2,7 +2,7 @@
   "id": "4a07b1988477502c",
   "name": "Seokhyeon Ko",
   "slug": "seokhyeon-ko",
-  "last_fight_date": "2026-07-18",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -79,8 +79,28 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 517,
+        "rank": 523,
         "elo": 1008.45
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 532,
+        "elo": 1008.45
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 532,
+        "elo": 1008.45
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 535,
+        "elo": 1008.45
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 402,
+        "elo": 1019.71
       }
     ],
     "ww": [
@@ -151,12 +171,47 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 112,
+        "rank": 113,
         "elo": 1008.49
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 116,
+        "elo": 1008.49
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 117,
+        "elo": 1008.49
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 115,
+        "elo": 1008.49
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 70,
+        "elo": 1021.51
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "4dcfb28c011c11b2",
+      "opponent_name": "Wellington Turman",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1008.45,
+      "p4p_after": 1019.71,
+      "p4p_delta": 11.26,
+      "div_before": 1008.49,
+      "div_after": 1021.51,
+      "div_delta": 13.02
+    },
     {
       "date": "2026-07-18",
       "weight_class": "ww",

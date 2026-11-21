@@ -2,7 +2,7 @@
   "id": "9eed2bcc9e0b92af",
   "name": "Leon Shahbazyan",
   "slug": "leon-shahbazyan",
-  "last_fight_date": "2026-06-20",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -14,19 +14,84 @@
     "p4p": [
       {
         "date": "2026-06-01",
-        "rank": 1315,
+        "rank": 1314,
         "elo": 968.8
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1320,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1343,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1355,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2370,
+        "elo": 928.57
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2377,
+        "elo": 928.57
       }
     ],
     "ww": [
       {
         "date": "2026-06-01",
-        "rank": 341,
+        "rank": 345,
         "elo": 968.8
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 345,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 343,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 344,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 528,
+        "elo": 928.71
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 527,
+        "elo": 928.71
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "d8da10db80131bec",
+      "opponent_name": "Niko Price",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 968.8,
+      "p4p_after": 928.57,
+      "p4p_delta": -40.23,
+      "div_before": 968.8,
+      "div_after": 928.71,
+      "div_delta": -40.09
+    },
     {
       "date": "2026-06-20",
       "weight_class": "ww",

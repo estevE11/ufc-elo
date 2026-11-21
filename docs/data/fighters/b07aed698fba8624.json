@@ -2,7 +2,7 @@
   "id": "b07aed698fba8624",
   "name": "Ikram Aliskerov",
   "slug": "ikram-aliskerov",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -201,6 +201,31 @@
         "date": "2026-06-01",
         "rank": 125,
         "elo": 1067.51
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 123,
+        "elo": 1067.51
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 121,
+        "elo": 1067.51
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 125,
+        "elo": 1067.51
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 127,
+        "elo": 1067.51
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 102,
+        "elo": 1080.16
       }
     ],
     "mw": [
@@ -393,10 +418,50 @@
         "date": "2026-06-01",
         "rank": 18,
         "elo": 1069.28
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 18,
+        "elo": 1069.28
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 17,
+        "elo": 1069.28
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 16,
+        "elo": 1069.28
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 14,
+        "elo": 1069.28
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 10,
+        "elo": 1082.72
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "13a0275fa13c4d26",
+      "opponent_name": "Jared Cannonier",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1067.51,
+      "p4p_after": 1080.15,
+      "p4p_delta": 12.64,
+      "div_before": 1069.28,
+      "div_after": 1082.72,
+      "div_delta": 13.44
+    },
     {
       "date": "2026-06-27",
       "weight_class": "mw",

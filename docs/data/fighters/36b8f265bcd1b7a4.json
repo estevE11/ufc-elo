@@ -2,7 +2,7 @@
   "id": "36b8f265bcd1b7a4",
   "name": "Abus Magomedov",
   "slug": "abus-magomedov",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -199,7 +199,7 @@
       },
       {
         "date": "2025-10-01",
-        "rank": 560,
+        "rank": 561,
         "elo": 1000.86
       },
       {
@@ -241,6 +241,31 @@
         "date": "2026-06-01",
         "rank": 350,
         "elo": 1022.18
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 353,
+        "elo": 1022.18
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 355,
+        "elo": 1022.18
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 355,
+        "elo": 1022.18
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 212,
+        "elo": 1044.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 210,
+        "elo": 1044.8
       }
     ],
     "mw": [
@@ -473,10 +498,50 @@
         "date": "2026-06-01",
         "rank": 78,
         "elo": 1019.34
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 78,
+        "elo": 1019.34
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 77,
+        "elo": 1019.34
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 77,
+        "elo": 1019.34
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 34,
+        "elo": 1042.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 33,
+        "elo": 1042.19
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "8ebc3a8da015d70c",
+      "opponent_name": "Cam Rowston",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1022.18,
+      "p4p_after": 1044.8,
+      "p4p_delta": 22.62,
+      "div_before": 1019.34,
+      "div_after": 1042.19,
+      "div_delta": 22.85
+    },
     {
       "date": "2026-06-27",
       "weight_class": "mw",

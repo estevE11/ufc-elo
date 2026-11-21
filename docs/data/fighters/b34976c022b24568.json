@@ -2,7 +2,7 @@
   "id": "b34976c022b24568",
   "name": "Anthony Wint",
   "slug": "anthony-wint",
-  "last_fight_date": "2026-08-22",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -14,8 +14,23 @@
     "p4p": [
       {
         "date": "2026-08-01",
-        "rank": 399,
+        "rank": 398,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 400,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 233,
+        "elo": 1040.36
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 232,
+        "elo": 1040.36
       }
     ],
     "hw": [
@@ -23,10 +38,40 @@
         "date": "2026-08-01",
         "rank": 57,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 57,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 26,
+        "elo": 1040.36
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 26,
+        "elo": 1040.36
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "20e04625a5395a06",
+      "opponent_name": "Lucas Armand",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1020.8,
+      "p4p_after": 1040.36,
+      "p4p_delta": 19.56,
+      "div_before": 1020.8,
+      "div_after": 1040.36,
+      "div_delta": 19.56
+    },
     {
       "date": "2026-08-22",
       "weight_class": "hw",

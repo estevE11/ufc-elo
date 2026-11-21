@@ -2,7 +2,7 @@
   "id": "fc08099550072fe4",
   "name": "Waldo Cortes Acosta",
   "slug": "waldo-cortes-acosta",
-  "last_fight_date": "2026-09-12",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -251,6 +251,16 @@
         "date": "2026-09-01",
         "rank": 177,
         "elo": 1053.54
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 176,
+        "elo": 1053.54
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 420,
+        "elo": 1018.35
       }
     ],
     "hw": [
@@ -493,10 +503,35 @@
         "date": "2026-09-01",
         "rank": 18,
         "elo": 1054.53
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 18,
+        "elo": 1054.53
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 57,
+        "elo": 1020.5
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "c21f26bbde777573",
+      "opponent_name": "Johnny Walker",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1053.54,
+      "p4p_after": 1018.35,
+      "p4p_delta": -35.19,
+      "div_before": 1054.53,
+      "div_after": 1020.5,
+      "div_delta": -34.03
+    },
     {
       "date": "2026-09-12",
       "weight_class": "hw",

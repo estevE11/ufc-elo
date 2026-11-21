@@ -2,7 +2,7 @@
   "id": "2f815ed5f8278ba6",
   "name": "Ateba Gautier",
   "slug": "ateba-gautier",
-  "last_fight_date": "2026-05-09",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -91,6 +91,31 @@
         "date": "2026-06-01",
         "rank": 90,
         "elo": 1084.29
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 89,
+        "elo": 1084.29
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 88,
+        "elo": 1084.29
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 88,
+        "elo": 1084.29
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 208,
+        "elo": 1045.91
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 206,
+        "elo": 1045.91
       }
     ],
     "mw": [
@@ -173,10 +198,50 @@
         "date": "2026-06-01",
         "rank": 10,
         "elo": 1085.91
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 11,
+        "elo": 1085.91
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 11,
+        "elo": 1085.91
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 11,
+        "elo": 1085.91
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 29,
+        "elo": 1047.63
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 28,
+        "elo": 1047.63
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "9d83f6da776ff7d6",
+      "opponent_name": "Roman Kopylov",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1084.29,
+      "p4p_after": 1045.91,
+      "p4p_delta": -38.38,
+      "div_before": 1085.91,
+      "div_after": 1047.63,
+      "div_delta": -38.28
+    },
     {
       "date": "2026-05-09",
       "weight_class": "mw",

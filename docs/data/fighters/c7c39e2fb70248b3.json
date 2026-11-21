@@ -2,7 +2,7 @@
   "id": "c7c39e2fb70248b3",
   "name": "Chad Anheliger",
   "slug": "chad-anheliger",
-  "last_fight_date": "2024-11-02",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -274,8 +274,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 1757,
+        "rank": 1762,
         "elo": 950.87
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1770,
+        "elo": 950.87
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1788,
+        "elo": 950.87
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1798,
+        "elo": 950.87
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2473,
+        "elo": 921.28
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2481,
+        "elo": 921.28
       }
     ],
     "bw": [
@@ -543,10 +568,50 @@
         "date": "2026-06-01",
         "rank": 248,
         "elo": 951.36
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 250,
+        "elo": 951.36
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 252,
+        "elo": 951.36
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 255,
+        "elo": 951.36
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 329,
+        "elo": 921.73
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 329,
+        "elo": 921.73
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "84512339473dd300",
+      "opponent_name": "Steven Koslow",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 950.87,
+      "p4p_after": 921.28,
+      "p4p_delta": -29.59,
+      "div_before": 951.36,
+      "div_after": 921.73,
+      "div_delta": -29.63
+    },
     {
       "date": "2024-11-02",
       "weight_class": "bw",

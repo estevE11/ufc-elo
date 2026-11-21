@@ -2,7 +2,7 @@
   "id": "887961364be5ceb3",
   "name": "King Green",
   "slug": "king-green",
-  "last_fight_date": "2026-07-11",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "catch",
@@ -823,6 +823,26 @@
         "date": "2026-07-01",
         "rank": 351,
         "elo": 1022.43
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 353,
+        "elo": 1022.43
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 353,
+        "elo": 1022.43
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 726,
+        "elo": 990.59
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 726,
+        "elo": 990.59
       }
     ],
     "catch": [
@@ -1094,6 +1114,26 @@
       {
         "date": "2026-07-01",
         "rank": 73,
+        "elo": 983.43
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 74,
+        "elo": 983.43
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 75,
+        "elo": 983.43
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 75,
+        "elo": 983.43
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 76,
         "elo": 983.43
       }
     ],
@@ -1907,10 +1947,45 @@
         "date": "2026-07-01",
         "rank": 72,
         "elo": 1020.85
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 73,
+        "elo": 1020.85
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 73,
+        "elo": 1020.85
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 166,
+        "elo": 989.15
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 169,
+        "elo": 989.15
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "323d4ca260dfa0ba",
+      "opponent_name": "Esteban Ribovics",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1022.43,
+      "p4p_after": 990.59,
+      "p4p_delta": -31.84,
+      "div_before": 1020.85,
+      "div_after": 989.15,
+      "div_delta": -31.7
+    },
     {
       "date": "2026-07-11",
       "weight_class": "lw",

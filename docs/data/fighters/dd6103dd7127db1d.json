@@ -2,7 +2,7 @@
   "id": "dd6103dd7127db1d",
   "name": "Mike Malott",
   "slug": "mike-malott",
-  "last_fight_date": "2026-04-18",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -266,6 +266,31 @@
         "date": "2026-06-01",
         "rank": 84,
         "elo": 1086.36
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 85,
+        "elo": 1086.36
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 85,
+        "elo": 1086.36
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 84,
+        "elo": 1086.36
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 51,
+        "elo": 1105.31
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 53,
+        "elo": 1105.31
       }
     ],
     "ww": [
@@ -523,10 +548,50 @@
         "date": "2026-06-01",
         "rank": 14,
         "elo": 1086.66
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 14,
+        "elo": 1086.66
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 14,
+        "elo": 1086.66
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 14,
+        "elo": 1086.66
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 7,
+        "elo": 1106.47
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 7,
+        "elo": 1106.47
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "b9437600497350f3",
+      "opponent_name": "Joaquin Buckley",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1086.36,
+      "p4p_after": 1105.31,
+      "p4p_delta": 18.95,
+      "div_before": 1086.66,
+      "div_after": 1106.47,
+      "div_delta": 19.81
+    },
     {
       "date": "2026-04-18",
       "weight_class": "ww",

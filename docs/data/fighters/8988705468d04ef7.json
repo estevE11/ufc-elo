@@ -1,0 +1,56 @@
+{
+  "id": "8988705468d04ef7",
+  "name": "Nick Galanti",
+  "slug": "nick-galanti",
+  "last_fight_date": "2026-10-17",
+  "active_current_mode": true,
+  "divisions": [
+    "mw"
+  ],
+  "division_names": {
+    "mw": "Middleweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-10-01",
+        "rank": 419,
+        "elo": 1018.56
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 415,
+        "elo": 1018.56
+      }
+    ],
+    "mw": [
+      {
+        "date": "2026-10-01",
+        "rank": 80,
+        "elo": 1018.56
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 80,
+        "elo": 1018.56
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "cd0dfd9846bd03b9",
+      "opponent_name": "Julien Leblanc",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1000.0,
+      "p4p_after": 1018.56,
+      "p4p_delta": 18.56,
+      "div_before": 1000.0,
+      "div_after": 1018.56,
+      "div_delta": 18.56
+    }
+  ]
+}

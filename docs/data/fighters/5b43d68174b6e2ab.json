@@ -2,7 +2,7 @@
   "id": "5b43d68174b6e2ab",
   "name": "Losene Keita",
   "slug": "losene-keita",
-  "last_fight_date": "2026-09-05",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "fw"
@@ -44,8 +44,18 @@
       },
       {
         "date": "2026-09-01",
-        "rank": 519,
+        "rank": 515,
         "elo": 1010.23
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 960,
+        "elo": 977.76
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 962,
+        "elo": 977.76
       }
     ],
     "fw": [
@@ -81,12 +91,37 @@
       },
       {
         "date": "2026-09-01",
-        "rank": 94,
+        "rank": 93,
         "elo": 1007.78
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 201,
+        "elo": 975.53
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 203,
+        "elo": 975.53
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "5537efc6e496dd84",
+      "opponent_name": "Aaron Pico",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1010.23,
+      "p4p_after": 977.76,
+      "p4p_delta": -32.47,
+      "div_before": 1007.78,
+      "div_after": 975.53,
+      "div_delta": -32.25
+    },
     {
       "date": "2026-09-05",
       "weight_class": "fw",

@@ -2,7 +2,7 @@
   "id": "eff9074bc066f0f2",
   "name": "Bia Mesquita",
   "slug": "bia-mesquita",
-  "last_fight_date": "2026-06-20",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "wbw"
@@ -54,8 +54,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 156,
+        "rank": 158,
         "elo": 1056.02
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 160,
+        "elo": 1056.02
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 162,
+        "elo": 1056.02
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 164,
+        "elo": 1056.02
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 166,
+        "elo": 1056.02
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 118,
+        "elo": 1071.21
       }
     ],
     "wbw": [
@@ -103,10 +128,50 @@
         "date": "2026-06-01",
         "rank": 6,
         "elo": 1055.97
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 6,
+        "elo": 1055.97
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 6,
+        "elo": 1055.97
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 6,
+        "elo": 1055.97
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 6,
+        "elo": 1055.97
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 5,
+        "elo": 1074.24
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "9cdd2da1a9104a0b",
+      "opponent_name": "Macy Chiasson",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1056.02,
+      "p4p_after": 1071.21,
+      "p4p_delta": 15.19,
+      "div_before": 1055.97,
+      "div_after": 1074.24,
+      "div_delta": 18.27
+    },
     {
       "date": "2026-06-20",
       "weight_class": "wbw",

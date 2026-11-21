@@ -2,7 +2,7 @@
   "id": "17923f676f100e16",
   "name": "Tallison Teixeira",
   "slug": "tallison-teixeira",
-  "last_fight_date": "2026-05-30",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -94,8 +94,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 943,
+        "rank": 945,
         "elo": 977.17
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 948,
+        "elo": 977.17
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 962,
+        "elo": 977.17
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 968,
+        "elo": 977.17
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 976,
+        "elo": 977.17
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 678,
+        "elo": 993.88
       }
     ],
     "hw": [
@@ -183,10 +208,50 @@
         "date": "2026-06-01",
         "rank": 129,
         "elo": 976.78
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 131,
+        "elo": 976.78
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 134,
+        "elo": 976.78
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 134,
+        "elo": 976.78
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 137,
+        "elo": 976.78
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 99,
+        "elo": 993.55
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "6747ccd6d1acd266",
+      "opponent_name": "Shamil Gaziev",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 977.17,
+      "p4p_after": 993.88,
+      "p4p_delta": 16.71,
+      "div_before": 976.78,
+      "div_after": 993.55,
+      "div_delta": 16.77
+    },
     {
       "date": "2026-05-30",
       "weight_class": "hw",

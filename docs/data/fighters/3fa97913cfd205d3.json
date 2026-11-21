@@ -2,7 +2,7 @@
   "id": "3fa97913cfd205d3",
   "name": "Alessandro Costa",
   "slug": "alessandro-costa",
-  "last_fight_date": "2026-07-11",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "catch",
@@ -231,19 +231,59 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 445,
+        "rank": 447,
         "elo": 1015.53
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 455,
+        "elo": 1015.53
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 456,
+        "elo": 1015.53
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 460,
+        "elo": 1015.53
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 813,
+        "elo": 985.98
       }
     ],
     "catch": [
       {
         "date": "2026-06-01",
-        "rank": 38,
+        "rank": 35,
         "elo": 1020.8
       },
       {
         "date": "2026-07-01",
-        "rank": 38,
+        "rank": 35,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 35,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 35,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 35,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 35,
         "elo": 1020.8
       }
     ],
@@ -467,10 +507,45 @@
         "date": "2026-07-01",
         "rank": 43,
         "elo": 997.52
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 45,
+        "elo": 997.52
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 46,
+        "elo": 997.52
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 47,
+        "elo": 997.52
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 93,
+        "elo": 968.21
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "6d35bf94f7d30241",
+      "opponent_name": "Amir Albazi",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 1015.53,
+      "p4p_after": 985.98,
+      "p4p_delta": -29.55,
+      "div_before": 997.52,
+      "div_after": 968.21,
+      "div_delta": -29.31
+    },
     {
       "date": "2026-07-11",
       "weight_class": "flw",

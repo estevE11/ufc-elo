@@ -2,7 +2,7 @@
   "id": "7674b836ce0698a0",
   "name": "Yousri Belgaroui",
   "slug": "yousri-belgaroui",
-  "last_fight_date": "2026-09-12",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -71,6 +71,16 @@
         "date": "2026-09-01",
         "rank": 142,
         "elo": 1061.82
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 144,
+        "elo": 1061.82
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 231,
+        "elo": 1040.36
       }
     ],
     "mw": [
@@ -133,10 +143,35 @@
         "date": "2026-09-01",
         "rank": 20,
         "elo": 1061.93
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 18,
+        "elo": 1061.93
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 37,
+        "elo": 1040.65
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "4126a78111c0855a",
+      "opponent_name": "Caio Borralho",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1061.82,
+      "p4p_after": 1040.36,
+      "p4p_delta": -21.46,
+      "div_before": 1061.93,
+      "div_after": 1040.65,
+      "div_delta": -21.28
+    },
     {
       "date": "2026-09-12",
       "weight_class": "mw",

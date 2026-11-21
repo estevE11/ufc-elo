@@ -2,7 +2,7 @@
   "id": "530af2900b5a1693",
   "name": "Dom Mar Fan",
   "slug": "dom-mar-fan",
-  "last_fight_date": "2026-05-02",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "lw"
@@ -14,7 +14,7 @@
     "p4p": [
       {
         "date": "2026-01-01",
-        "rank": 427,
+        "rank": 429,
         "elo": 1016.0
       },
       {
@@ -24,44 +24,69 @@
       },
       {
         "date": "2026-03-01",
-        "rank": 434,
+        "rank": 436,
         "elo": 1016.0
       },
       {
         "date": "2026-04-01",
-        "rank": 431,
+        "rank": 435,
         "elo": 1016.0
       },
       {
         "date": "2026-05-01",
-        "rank": 873,
+        "rank": 874,
         "elo": 980.86
       },
       {
         "date": "2026-06-01",
-        "rank": 872,
+        "rank": 876,
         "elo": 980.86
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 877,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 889,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 895,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 904,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 647,
+        "elo": 996.5
       }
     ],
     "lw": [
       {
         "date": "2026-01-01",
-        "rank": 107,
+        "rank": 108,
         "elo": 1016.0
       },
       {
         "date": "2026-02-01",
-        "rank": 107,
+        "rank": 108,
         "elo": 1016.0
       },
       {
         "date": "2026-03-01",
-        "rank": 109,
+        "rank": 110,
         "elo": 1016.0
       },
       {
         "date": "2026-04-01",
-        "rank": 110,
+        "rank": 111,
         "elo": 1016.0
       },
       {
@@ -73,10 +98,50 @@
         "date": "2026-06-01",
         "rank": 207,
         "elo": 980.86
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 208,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 209,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 210,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 213,
+        "elo": 980.86
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 155,
+        "elo": 996.51
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "37f560436d745c18",
+      "opponent_name": "Nikolas Motta",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 980.86,
+      "p4p_after": 996.5,
+      "p4p_delta": 15.64,
+      "div_before": 980.86,
+      "div_after": 996.51,
+      "div_delta": 15.65
+    },
     {
       "date": "2026-05-02",
       "weight_class": "lw",

@@ -2,7 +2,7 @@
   "id": "b9437600497350f3",
   "name": "Joaquin Buckley",
   "slug": "joaquin-buckley",
-  "last_fight_date": "2026-05-09",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "mw",
@@ -366,8 +366,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 159,
+        "rank": 161,
         "elo": 1055.35
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 163,
+        "elo": 1055.35
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 166,
+        "elo": 1055.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 169,
+        "elo": 1055.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 326,
+        "elo": 1026.93
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 326,
+        "elo": 1026.93
       }
     ],
     "mw": [
@@ -723,7 +748,32 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 182,
+        "rank": 180,
+        "elo": 977.02
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 180,
+        "elo": 977.02
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 181,
+        "elo": 977.02
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 181,
+        "elo": 977.02
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 184,
+        "elo": 977.02
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 183,
         "elo": 977.02
       }
     ],
@@ -917,10 +967,50 @@
         "date": "2026-06-01",
         "rank": 18,
         "elo": 1070.03
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 18,
+        "elo": 1070.03
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 18,
+        "elo": 1070.03
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 19,
+        "elo": 1070.03
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 42,
+        "elo": 1040.32
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 42,
+        "elo": 1040.32
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "dd6103dd7127db1d",
+      "opponent_name": "Mike Malott",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1055.35,
+      "p4p_after": 1026.93,
+      "p4p_delta": -28.42,
+      "div_before": 1070.03,
+      "div_after": 1040.32,
+      "div_delta": -29.71
+    },
     {
       "date": "2026-05-09",
       "weight_class": "ww",

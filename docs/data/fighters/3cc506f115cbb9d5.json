@@ -2,7 +2,7 @@
   "id": "3cc506f115cbb9d5",
   "name": "Mantas Kondratavicius",
   "slug": "mantas-kondratavicius",
-  "last_fight_date": "2026-03-21",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -29,8 +29,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 479,
+        "rank": 482,
         "elo": 1012.22
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 487,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 498,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 499,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 498,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1066,
+        "elo": 975.58
       }
     ],
     "mw": [
@@ -53,10 +78,50 @@
         "date": "2026-06-01",
         "rank": 100,
         "elo": 1012.22
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 99,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 97,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 98,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 102,
+        "elo": 1012.22
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 211,
+        "elo": 975.55
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "5f61780fe5e9b6d0",
+      "opponent_name": "Andre Petroski",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1012.22,
+      "p4p_after": 975.58,
+      "p4p_delta": -36.64,
+      "div_before": 1012.22,
+      "div_after": 975.55,
+      "div_delta": -36.67
+    },
     {
       "date": "2026-03-21",
       "weight_class": "mw",

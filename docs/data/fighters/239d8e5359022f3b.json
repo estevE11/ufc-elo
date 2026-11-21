@@ -2,7 +2,7 @@
   "id": "239d8e5359022f3b",
   "name": "Kevin Vallejos",
   "slug": "kevin-vallejos",
-  "last_fight_date": "2026-03-14",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "fw"
@@ -89,8 +89,33 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 117,
+        "elo": 1071.53
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 115,
+        "elo": 1071.53
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 112,
+        "elo": 1071.53
+      },
+      {
+        "date": "2026-09-01",
         "rank": 114,
         "elo": 1071.53
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 117,
+        "elo": 1071.53
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 75,
+        "elo": 1091.02
       }
     ],
     "fw": [
@@ -173,10 +198,50 @@
         "date": "2026-06-01",
         "rank": 12,
         "elo": 1071.19
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 12,
+        "elo": 1071.19
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 12,
+        "elo": 1071.19
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 14,
+        "elo": 1071.19
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 14,
+        "elo": 1071.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 10,
+        "elo": 1085.37
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "cb696ebfb6598724",
+      "opponent_name": "Aljamain Sterling",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1071.53,
+      "p4p_after": 1091.02,
+      "p4p_delta": 19.49,
+      "div_before": 1071.19,
+      "div_after": 1085.37,
+      "div_delta": 14.18
+    },
     {
       "date": "2026-03-14",
       "weight_class": "fw",

@@ -2,7 +2,7 @@
   "id": "323d4ca260dfa0ba",
   "name": "Esteban Ribovics",
   "slug": "esteban-ribovics",
-  "last_fight_date": "2026-08-15",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "lw"
@@ -14,7 +14,7 @@
     "p4p": [
       {
         "date": "2023-03-01",
-        "rank": 929,
+        "rank": 928,
         "elo": 976.0
       },
       {
@@ -219,8 +219,23 @@
       },
       {
         "date": "2026-08-01",
-        "rank": 457,
+        "rank": 459,
         "elo": 1015.32
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 461,
+        "elo": 1015.32
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 257,
+        "elo": 1036.54
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 258,
+        "elo": 1036.54
       }
     ],
     "lw": [
@@ -431,12 +446,42 @@
       },
       {
         "date": "2026-08-01",
-        "rank": 116,
+        "rank": 115,
         "elo": 1015.23
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 115,
+        "elo": 1015.23
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 48,
+        "elo": 1036.37
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 48,
+        "elo": 1036.37
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "887961364be5ceb3",
+      "opponent_name": "King Green",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1015.32,
+      "p4p_after": 1036.54,
+      "p4p_delta": 21.22,
+      "div_before": 1015.23,
+      "div_after": 1036.37,
+      "div_delta": 21.14
+    },
     {
       "date": "2026-08-15",
       "weight_class": "lw",

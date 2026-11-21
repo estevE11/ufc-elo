@@ -2,7 +2,7 @@
   "id": "3143bf892608139a",
   "name": "Yana Santos",
   "slug": "yana-santos",
-  "last_fight_date": "2025-10-04",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
     "wbw",
@@ -511,8 +511,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 648,
+        "rank": 654,
         "elo": 994.77
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 654,
+        "elo": 994.77
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 667,
+        "elo": 994.77
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 668,
+        "elo": 994.77
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1001,
+        "elo": 976.01
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1000,
+        "elo": 976.01
       }
     ],
     "wbw": [
@@ -980,6 +1005,31 @@
         "date": "2026-06-01",
         "rank": 14,
         "elo": 1027.32
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 14,
+        "elo": 1027.32
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 14,
+        "elo": 1027.32
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 13,
+        "elo": 1027.32
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 29,
+        "elo": 1005.96
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 28,
+        "elo": 1005.96
       }
     ],
     "wfw": [
@@ -1482,10 +1532,50 @@
         "date": "2026-06-01",
         "rank": 24,
         "elo": 955.38
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 24,
+        "elo": 955.38
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 24,
+        "elo": 955.38
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 24,
+        "elo": 955.38
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 24,
+        "elo": 955.38
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 24,
+        "elo": 955.38
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "5078e1dacf9d25f4",
+      "opponent_name": "Luana Santos",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 994.77,
+      "p4p_after": 976.01,
+      "p4p_delta": -18.76,
+      "div_before": 1027.32,
+      "div_after": 1005.96,
+      "div_delta": -21.36
+    },
     {
       "date": "2025-10-04",
       "weight_class": "wbw",

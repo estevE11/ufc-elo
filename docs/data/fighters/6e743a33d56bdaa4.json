@@ -2,7 +2,7 @@
   "id": "6e743a33d56bdaa4",
   "name": "Payton Talbott",
   "slug": "payton-talbott",
-  "last_fight_date": "2025-12-06",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -169,29 +169,54 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 132,
+        "rank": 137,
         "elo": 1063.08
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 137,
+        "elo": 1063.08
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 134,
+        "elo": 1063.08
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 137,
+        "elo": 1063.08
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 97,
+        "elo": 1081.03
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 100,
+        "elo": 1081.03
       }
     ],
     "bw": [
       {
         "date": "2023-11-01",
-        "rank": 50,
+        "rank": 52,
         "elo": 1020.8
       },
       {
         "date": "2023-12-01",
-        "rank": 50,
+        "rank": 51,
         "elo": 1020.8
       },
       {
         "date": "2024-01-01",
-        "rank": 50,
+        "rank": 51,
         "elo": 1020.8
       },
       {
         "date": "2024-02-01",
-        "rank": 50,
+        "rank": 51,
         "elo": 1020.8
       },
       {
@@ -333,10 +358,50 @@
         "date": "2026-06-01",
         "rank": 14,
         "elo": 1060.25
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 14,
+        "elo": 1060.25
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 13,
+        "elo": 1060.25
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 16,
+        "elo": 1060.25
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 10,
+        "elo": 1075.89
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 10,
+        "elo": 1075.89
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "aa72b0f831d0bfe5",
+      "opponent_name": "Deiveson Figueiredo",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1063.08,
+      "p4p_after": 1081.03,
+      "p4p_delta": 17.95,
+      "div_before": 1060.25,
+      "div_after": 1075.89,
+      "div_delta": 15.64
+    },
     {
       "date": "2025-12-06",
       "weight_class": "bw",

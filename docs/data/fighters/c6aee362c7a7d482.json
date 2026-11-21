@@ -2,7 +2,7 @@
   "id": "c6aee362c7a7d482",
   "name": "Randy Brown",
   "slug": "randy-brown",
-  "last_fight_date": "2026-04-11",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -639,8 +639,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 342,
+        "rank": 341,
         "elo": 1023.34
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 343,
+        "elo": 1023.34
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 345,
+        "elo": 1023.34
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 347,
+        "elo": 1023.34
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 577,
+        "elo": 1002.62
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 571,
+        "elo": 1002.62
       }
     ],
     "ww": [
@@ -1273,10 +1298,50 @@
         "date": "2026-06-01",
         "rank": 67,
         "elo": 1022.53
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 67,
+        "elo": 1022.53
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 67,
+        "elo": 1022.53
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 67,
+        "elo": 1022.53
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 128,
+        "elo": 1001.86
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 127,
+        "elo": 1001.86
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "85497ffd934ecf7e",
+      "opponent_name": "Jacobe Smith",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1023.34,
+      "p4p_after": 1002.62,
+      "p4p_delta": -20.72,
+      "div_before": 1022.53,
+      "div_after": 1001.86,
+      "div_delta": -20.67
+    },
     {
       "date": "2026-04-11",
       "weight_class": "ww",

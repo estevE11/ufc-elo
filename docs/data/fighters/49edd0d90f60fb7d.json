@@ -2,7 +2,7 @@
   "id": "49edd0d90f60fb7d",
   "name": "Brendson Ribeiro",
   "slug": "brendson-ribeiro",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "lhw"
@@ -14,22 +14,22 @@
     "p4p": [
       {
         "date": "2024-02-01",
-        "rank": 1223,
+        "rank": 1222,
         "elo": 968.8
       },
       {
         "date": "2024-03-01",
-        "rank": 1238,
+        "rank": 1237,
         "elo": 968.8
       },
       {
         "date": "2024-04-01",
-        "rank": 1242,
+        "rank": 1241,
         "elo": 968.8
       },
       {
         "date": "2024-05-01",
-        "rank": 1239,
+        "rank": 1238,
         "elo": 968.8
       },
       {
@@ -161,6 +161,26 @@
         "date": "2026-07-01",
         "rank": 2642,
         "elo": 892.98
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 2668,
+        "elo": 892.98
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2681,
+        "elo": 892.98
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2486,
+        "elo": 920.04
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2494,
+        "elo": 920.04
       }
     ],
     "lhw": [
@@ -313,10 +333,45 @@
         "date": "2026-07-01",
         "rank": 292,
         "elo": 894.18
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 295,
+        "elo": 894.18
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 298,
+        "elo": 894.18
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 285,
+        "elo": 922.24
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 286,
+        "elo": 922.24
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "e564146b9cf6dbef",
+      "opponent_name": "Felipe Franco",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 892.98,
+      "p4p_after": 920.04,
+      "p4p_delta": 27.06,
+      "div_before": 894.18,
+      "div_after": 922.24,
+      "div_delta": 28.06
+    },
     {
       "date": "2026-07-25",
       "weight_class": "lhw",

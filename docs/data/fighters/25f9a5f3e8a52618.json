@@ -2,7 +2,7 @@
   "id": "25f9a5f3e8a52618",
   "name": "Jhonata Diniz",
   "slug": "jhonata-diniz",
-  "last_fight_date": "2025-10-11",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -84,12 +84,12 @@
       },
       {
         "date": "2025-06-01",
-        "rank": 418,
+        "rank": 419,
         "elo": 1016.61
       },
       {
         "date": "2025-07-01",
-        "rank": 420,
+        "rank": 421,
         "elo": 1016.61
       },
       {
@@ -99,7 +99,7 @@
       },
       {
         "date": "2025-09-01",
-        "rank": 421,
+        "rank": 422,
         "elo": 1016.61
       },
       {
@@ -144,8 +144,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 795,
+        "rank": 798,
         "elo": 985.56
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 798,
+        "elo": 985.56
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 808,
+        "elo": 985.56
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 810,
+        "elo": 985.56
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1795,
+        "elo": 951.18
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1801,
+        "elo": 951.18
       }
     ],
     "hw": [
@@ -186,17 +211,17 @@
       },
       {
         "date": "2024-11-01",
-        "rank": 81,
+        "rank": 82,
         "elo": 1000.65
       },
       {
         "date": "2024-12-01",
-        "rank": 81,
+        "rank": 82,
         "elo": 1000.65
       },
       {
         "date": "2025-01-01",
-        "rank": 81,
+        "rank": 82,
         "elo": 1000.65
       },
       {
@@ -283,10 +308,50 @@
         "date": "2026-06-01",
         "rank": 110,
         "elo": 985.57
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 111,
+        "elo": 985.57
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 114,
+        "elo": 985.57
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 112,
+        "elo": 985.57
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 244,
+        "elo": 953.18
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 246,
+        "elo": 953.18
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "04c8b08b16a5b99e",
+      "opponent_name": "Tanner Boser",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 985.56,
+      "p4p_after": 951.18,
+      "p4p_delta": -34.38,
+      "div_before": 985.57,
+      "div_after": 953.18,
+      "div_delta": -32.39
+    },
     {
       "date": "2025-10-11",
       "weight_class": "hw",

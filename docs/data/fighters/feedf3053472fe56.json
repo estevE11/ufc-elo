@@ -2,7 +2,7 @@
   "id": "feedf3053472fe56",
   "name": "Charles Radtke",
   "slug": "charles-radtke",
-  "last_fight_date": "2026-04-11",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -29,12 +29,12 @@
       },
       {
         "date": "2023-12-01",
-        "rank": 437,
+        "rank": 438,
         "elo": 1013.56
       },
       {
         "date": "2024-01-01",
-        "rank": 440,
+        "rank": 441,
         "elo": 1013.56
       },
       {
@@ -144,7 +144,7 @@
       },
       {
         "date": "2025-11-01",
-        "rank": 497,
+        "rank": 498,
         "elo": 1008.48
       },
       {
@@ -181,6 +181,31 @@
         "date": "2026-06-01",
         "rank": 358,
         "elo": 1021.2
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 362,
+        "elo": 1021.2
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 365,
+        "elo": 1021.2
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 367,
+        "elo": 1021.2
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 367,
+        "elo": 1021.2
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 786,
+        "elo": 987.16
       }
     ],
     "ww": [
@@ -353,10 +378,50 @@
         "date": "2026-06-01",
         "rank": 64,
         "elo": 1023.6
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 64,
+        "elo": 1023.6
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 64,
+        "elo": 1023.6
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 64,
+        "elo": 1023.6
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 64,
+        "elo": 1023.6
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 167,
+        "elo": 989.31
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "4a28cb716c19157a",
+      "opponent_name": "Stephen Thompson",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1021.2,
+      "p4p_after": 987.16,
+      "p4p_delta": -34.04,
+      "div_before": 1023.6,
+      "div_after": 989.31,
+      "div_delta": -34.29
+    },
     {
       "date": "2026-04-11",
       "weight_class": "ww",

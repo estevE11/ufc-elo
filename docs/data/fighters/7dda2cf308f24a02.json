@@ -2,7 +2,7 @@
   "id": "7dda2cf308f24a02",
   "name": "Virna Jandiroba",
   "slug": "virna-jandiroba",
-  "last_fight_date": "2026-04-04",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "wsw"
@@ -184,17 +184,17 @@
       },
       {
         "date": "2022-02-01",
-        "rank": 561,
+        "rank": 562,
         "elo": 994.76
       },
       {
         "date": "2022-03-01",
-        "rank": 557,
+        "rank": 558,
         "elo": 994.76
       },
       {
         "date": "2022-04-01",
-        "rank": 565,
+        "rank": 566,
         "elo": 994.76
       },
       {
@@ -444,8 +444,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 129,
+        "rank": 133,
         "elo": 1064.73
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 133,
+        "elo": 1064.73
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 131,
+        "elo": 1064.73
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 134,
+        "elo": 1064.73
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 136,
+        "elo": 1064.73
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 212,
+        "elo": 1044.69
       }
     ],
     "wsw": [
@@ -883,10 +908,50 @@
         "date": "2026-06-01",
         "rank": 5,
         "elo": 1067.62
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 5,
+        "elo": 1067.62
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 5,
+        "elo": 1067.62
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 5,
+        "elo": 1067.62
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 5,
+        "elo": 1067.62
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 10,
+        "elo": 1046.79
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "wsw",
+      "weight_class_name": "Women's Strawweight",
+      "opponent_id": "b08012bbe542592a",
+      "opponent_name": "Tatiana Suarez",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1064.73,
+      "p4p_after": 1044.69,
+      "p4p_delta": -20.04,
+      "div_before": 1067.62,
+      "div_after": 1046.79,
+      "div_delta": -20.83
+    },
     {
       "date": "2026-04-04",
       "weight_class": "wsw",

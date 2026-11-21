@@ -1,0 +1,46 @@
+{
+  "id": "5f183a54b8875e61",
+  "name": "Shoaib Yousaf",
+  "slug": "shoaib-yousaf",
+  "last_fight_date": "2026-11-21",
+  "active_current_mode": true,
+  "divisions": [
+    "lw"
+  ],
+  "division_names": {
+    "lw": "Lightweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-11-01",
+        "rank": 1365,
+        "elo": 968.8
+      }
+    ],
+    "lw": [
+      {
+        "date": "2026-11-01",
+        "rank": 343,
+        "elo": 968.8
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "ccf25f81fcdaecb4",
+      "opponent_name": "John Mitchell",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 968.8,
+      "p4p_delta": -31.2,
+      "div_before": 1000.0,
+      "div_after": 968.8,
+      "div_delta": -31.2
+    }
+  ]
+}

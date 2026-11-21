@@ -2,7 +2,7 @@
   "id": "d661ce4da776fc20",
   "name": "Petr Yan",
   "slug": "petr-yan",
-  "last_fight_date": "2025-12-06",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -496,6 +496,31 @@
         "date": "2026-06-01",
         "rank": 41,
         "elo": 1113.97
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 41,
+        "elo": 1113.97
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 39,
+        "elo": 1113.97
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 39,
+        "elo": 1113.97
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 24,
+        "elo": 1131.21
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 23,
+        "elo": 1131.21
       }
     ],
     "bw": [
@@ -983,10 +1008,50 @@
         "date": "2026-06-01",
         "rank": 5,
         "elo": 1104.02
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 5,
+        "elo": 1104.02
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 5,
+        "elo": 1104.02
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 5,
+        "elo": 1104.02
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 3,
+        "elo": 1120.9
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 3,
+        "elo": 1120.9
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "c03520b5c88ed6b4",
+      "opponent_name": "Merab Dvalishvili",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1113.97,
+      "p4p_after": 1131.21,
+      "p4p_delta": 17.24,
+      "div_before": 1104.02,
+      "div_after": 1120.9,
+      "div_delta": 16.88
+    },
     {
       "date": "2025-12-06",
       "weight_class": "bw",

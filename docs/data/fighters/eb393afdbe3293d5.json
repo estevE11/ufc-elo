@@ -2,7 +2,7 @@
   "id": "eb393afdbe3293d5",
   "name": "Ismael Bonfim",
   "slug": "ismael-bonfim",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "lw"
@@ -226,6 +226,26 @@
         "date": "2026-07-01",
         "rank": 2343,
         "elo": 926.88
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 2367,
+        "elo": 926.88
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2380,
+        "elo": 926.88
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2679,
+        "elo": 894.81
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2685,
+        "elo": 894.81
       }
     ],
     "lw": [
@@ -443,10 +463,45 @@
         "date": "2026-07-01",
         "rank": 535,
         "elo": 926.89
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 540,
+        "elo": 926.89
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 542,
+        "elo": 926.89
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 578,
+        "elo": 899.88
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 581,
+        "elo": 899.88
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "3920d0cc288f9b0d",
+      "opponent_name": "Francisco Prado",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 926.88,
+      "p4p_after": 894.81,
+      "p4p_delta": -32.07,
+      "div_before": 926.89,
+      "div_after": 899.88,
+      "div_delta": -27.01
+    },
     {
       "date": "2026-07-25",
       "weight_class": "lw",

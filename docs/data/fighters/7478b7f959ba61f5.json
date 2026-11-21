@@ -2,7 +2,7 @@
   "id": "7478b7f959ba61f5",
   "name": "Elijah Smith",
   "slug": "elijah-smith",
-  "last_fight_date": "2026-03-14",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -94,8 +94,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 177,
+        "rank": 179,
         "elo": 1051.85
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 183,
+        "elo": 1051.85
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 188,
+        "elo": 1051.85
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 190,
+        "elo": 1051.85
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 187,
+        "elo": 1051.85
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 121,
+        "elo": 1069.58
       }
     ],
     "bw": [
@@ -183,10 +208,50 @@
         "date": "2026-06-01",
         "rank": 23,
         "elo": 1052.81
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 22,
+        "elo": 1052.81
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 22,
+        "elo": 1052.81
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 22,
+        "elo": 1052.81
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 22,
+        "elo": 1052.81
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 13,
+        "elo": 1070.86
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "113df4fde64735c6",
+      "opponent_name": "Davey Grant",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1051.85,
+      "p4p_after": 1069.58,
+      "p4p_delta": 17.73,
+      "div_before": 1052.81,
+      "div_after": 1070.86,
+      "div_delta": 18.05
+    },
     {
       "date": "2026-03-14",
       "weight_class": "bw",

@@ -2,7 +2,7 @@
   "id": "4a6dff1b260bcf61",
   "name": "Aleksandre Topuria",
   "slug": "aleksandre-topuria",
-  "last_fight_date": "2025-11-22",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -14,22 +14,22 @@
     "p4p": [
       {
         "date": "2025-02-01",
-        "rank": 422,
+        "rank": 426,
         "elo": 1016.0
       },
       {
         "date": "2025-03-01",
-        "rank": 425,
+        "rank": 429,
         "elo": 1016.0
       },
       {
         "date": "2025-04-01",
-        "rank": 427,
+        "rank": 429,
         "elo": 1016.0
       },
       {
         "date": "2025-05-01",
-        "rank": 427,
+        "rank": 429,
         "elo": 1016.0
       },
       {
@@ -49,7 +49,7 @@
       },
       {
         "date": "2025-09-01",
-        "rank": 431,
+        "rank": 435,
         "elo": 1016.0
       },
       {
@@ -94,54 +94,79 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 292,
+        "elo": 1031.3
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 293,
+        "elo": 1031.3
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 296,
+        "elo": 1031.3
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 293,
+        "elo": 1031.3
+      },
+      {
+        "date": "2026-10-01",
         "rank": 295,
         "elo": 1031.3
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 486,
+        "elo": 1013.12
       }
     ],
     "bw": [
       {
         "date": "2025-02-01",
-        "rank": 60,
+        "rank": 61,
         "elo": 1016.0
       },
       {
         "date": "2025-03-01",
-        "rank": 62,
+        "rank": 63,
         "elo": 1016.0
       },
       {
         "date": "2025-04-01",
-        "rank": 64,
+        "rank": 65,
         "elo": 1016.0
       },
       {
         "date": "2025-05-01",
-        "rank": 62,
+        "rank": 63,
         "elo": 1016.0
       },
       {
         "date": "2025-06-01",
-        "rank": 64,
+        "rank": 65,
         "elo": 1016.0
       },
       {
         "date": "2025-07-01",
-        "rank": 64,
+        "rank": 65,
         "elo": 1016.0
       },
       {
         "date": "2025-08-01",
-        "rank": 66,
-        "elo": 1016.0
-      },
-      {
-        "date": "2025-09-01",
         "rank": 67,
         "elo": 1016.0
       },
       {
+        "date": "2025-09-01",
+        "rank": 68,
+        "elo": 1016.0
+      },
+      {
         "date": "2025-10-01",
-        "rank": 66,
+        "rank": 67,
         "elo": 1016.0
       },
       {
@@ -181,12 +206,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 40,
+        "rank": 41,
         "elo": 1031.23
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 42,
+        "elo": 1031.23
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 43,
+        "elo": 1031.23
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 41,
+        "elo": 1031.23
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 42,
+        "elo": 1031.23
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 78,
+        "elo": 1012.94
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "faf317c665546a36",
+      "opponent_name": "Santiago Luna",
+      "result": "sd",
+      "outcome": "L",
+      "p4p_before": 1031.3,
+      "p4p_after": 1013.12,
+      "p4p_delta": -18.18,
+      "div_before": 1031.23,
+      "div_after": 1012.94,
+      "div_delta": -18.29
+    },
     {
       "date": "2025-11-22",
       "weight_class": "bw",

@@ -2,12 +2,14 @@
   "id": "f7adc1fd115f8fdd",
   "name": "Abubakar Vagaev",
   "slug": "abubakar-vagaev",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
+    "mw",
     "ww"
   ],
   "division_names": {
+    "mw": "Middleweight",
     "ww": "Welterweight"
   },
   "rank_history": {
@@ -16,6 +18,38 @@
         "date": "2026-07-01",
         "rank": 451,
         "elo": 1015.23
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 461,
+        "elo": 1015.23
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 463,
+        "elo": 1015.23
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 293,
+        "elo": 1031.53
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 294,
+        "elo": 1031.53
+      }
+    ],
+    "mw": [
+      {
+        "date": "2026-10-01",
+        "rank": 88,
+        "elo": 1017.02
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 88,
+        "elo": 1017.02
       }
     ],
     "ww": [
@@ -23,10 +57,45 @@
         "date": "2026-07-01",
         "rank": 96,
         "elo": 1015.23
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 99,
+        "elo": 1015.23
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 100,
+        "elo": 1015.23
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 99,
+        "elo": 1015.23
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 98,
+        "elo": 1015.23
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "d4270315cbcf2569",
+      "opponent_name": "Jacob Malkoun",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1015.23,
+      "p4p_after": 1031.53,
+      "p4p_delta": 16.3,
+      "div_before": 1000.0,
+      "div_after": 1017.02,
+      "div_delta": 17.02
+    },
     {
       "date": "2026-07-25",
       "weight_class": "ww",

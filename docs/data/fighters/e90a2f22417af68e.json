@@ -2,7 +2,7 @@
   "id": "e90a2f22417af68e",
   "name": "Azamat Murzakanov",
   "slug": "azamat-murzakanov",
-  "last_fight_date": "2026-04-11",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "lhw"
@@ -79,7 +79,7 @@
       },
       {
         "date": "2023-04-01",
-        "rank": 144,
+        "rank": 145,
         "elo": 1053.63
       },
       {
@@ -269,8 +269,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 120,
+        "rank": 123,
         "elo": 1067.7
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 121,
+        "elo": 1067.7
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 119,
+        "elo": 1067.7
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 123,
+        "elo": 1067.7
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 276,
+        "elo": 1034.23
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 276,
+        "elo": 1034.23
       }
     ],
     "lhw": [
@@ -531,12 +556,52 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 14,
+        "elo": 1064.08
+      },
+      {
+        "date": "2026-07-01",
         "rank": 13,
         "elo": 1064.08
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 13,
+        "elo": 1064.08
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 13,
+        "elo": 1064.08
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 26,
+        "elo": 1030.79
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 26,
+        "elo": 1030.79
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "2e19380f34871c6a",
+      "opponent_name": "Dominick Reyes",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1067.7,
+      "p4p_after": 1034.23,
+      "p4p_delta": -33.47,
+      "div_before": 1064.08,
+      "div_after": 1030.79,
+      "div_delta": -33.29
+    },
     {
       "date": "2026-04-11",
       "weight_class": "lhw",
@@ -605,9 +670,9 @@
       "opponent_name": "Dustin Jacoby",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1037.63,
+      "p4p_before": 1037.62,
       "p4p_after": 1053.63,
-      "p4p_delta": 16.0,
+      "p4p_delta": 16.01,
       "div_before": 1037.5,
       "div_after": 1055.21,
       "div_delta": 17.71
@@ -621,8 +686,8 @@
       "result": "ko/tko",
       "outcome": "W",
       "p4p_before": 1021.33,
-      "p4p_after": 1037.63,
-      "p4p_delta": 16.3,
+      "p4p_after": 1037.62,
+      "p4p_delta": 16.29,
       "div_before": 1021.63,
       "div_after": 1037.5,
       "div_delta": 15.87

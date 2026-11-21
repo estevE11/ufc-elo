@@ -2,7 +2,7 @@
   "id": "eabece0edc2d62ca",
   "name": "Nina Milosevic",
   "slug": "nina-milosevic",
-  "last_fight_date": "2026-08-01",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "wbw"
@@ -14,8 +14,23 @@
     "p4p": [
       {
         "date": "2026-08-01",
-        "rank": 438,
+        "rank": 442,
         "elo": 1016.12
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 441,
+        "elo": 1016.12
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 446,
+        "elo": 1016.12
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 316,
+        "elo": 1028.34
       }
     ],
     "wbw": [
@@ -23,10 +38,40 @@
         "date": "2026-08-01",
         "rank": 24,
         "elo": 1016.12
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 23,
+        "elo": 1016.12
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 23,
+        "elo": 1016.12
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 11,
+        "elo": 1031.38
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "b1e5bcaad32a3cac",
+      "opponent_name": "Priscila Cachoeira",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1016.12,
+      "p4p_after": 1028.34,
+      "p4p_delta": 12.22,
+      "div_before": 1016.12,
+      "div_after": 1031.38,
+      "div_delta": 15.26
+    },
     {
       "date": "2026-08-01",
       "weight_class": "wbw",

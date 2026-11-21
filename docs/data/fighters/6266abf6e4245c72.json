@@ -2,7 +2,7 @@
   "id": "6266abf6e4245c72",
   "name": "Noah Gugnon",
   "slug": "noah-gugnon",
-  "last_fight_date": "2026-08-01",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "lw"
@@ -14,19 +14,64 @@
     "p4p": [
       {
         "date": "2026-08-01",
-        "rank": 392,
+        "rank": 397,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 399,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 784,
+        "elo": 987.31
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 784,
+        "elo": 987.31
       }
     ],
     "lw": [
       {
         "date": "2026-08-01",
-        "rank": 91,
+        "rank": 90,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 89,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 175,
+        "elo": 987.32
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 178,
+        "elo": 987.32
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "aebaa8cec15b083d",
+      "opponent_name": "Kody Steele",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1020.8,
+      "p4p_after": 987.31,
+      "p4p_delta": -33.49,
+      "div_before": 1020.8,
+      "div_after": 987.32,
+      "div_delta": -33.48
+    },
     {
       "date": "2026-08-01",
       "weight_class": "lw",

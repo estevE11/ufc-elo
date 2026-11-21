@@ -2,7 +2,7 @@
   "id": "d008d785f6347dc2",
   "name": "JeongYeong Lee",
   "slug": "jeongyeong-lee",
-  "last_fight_date": "2025-05-10",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
     "fw"
@@ -64,7 +64,7 @@
       },
       {
         "date": "2023-12-01",
-        "rank": 458,
+        "rank": 457,
         "elo": 1011.2
       },
       {
@@ -214,8 +214,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 1123,
+        "rank": 1124,
         "elo": 971.35
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1129,
+        "elo": 971.35
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1146,
+        "elo": 971.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1154,
+        "elo": 971.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2187,
+        "elo": 938.08
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2192,
+        "elo": 938.08
       }
     ],
     "fw": [
@@ -226,27 +251,27 @@
       },
       {
         "date": "2023-03-01",
-        "rank": 76,
+        "rank": 77,
         "elo": 1011.2
       },
       {
         "date": "2023-04-01",
-        "rank": 74,
-        "elo": 1011.2
-      },
-      {
-        "date": "2023-05-01",
         "rank": 75,
         "elo": 1011.2
       },
       {
+        "date": "2023-05-01",
+        "rank": 76,
+        "elo": 1011.2
+      },
+      {
         "date": "2023-06-01",
-        "rank": 72,
+        "rank": 73,
         "elo": 1011.2
       },
       {
         "date": "2023-07-01",
-        "rank": 74,
+        "rank": 75,
         "elo": 1011.2
       },
       {
@@ -261,22 +286,22 @@
       },
       {
         "date": "2023-10-01",
-        "rank": 76,
+        "rank": 77,
         "elo": 1011.2
       },
       {
         "date": "2023-11-01",
-        "rank": 78,
+        "rank": 79,
         "elo": 1011.2
       },
       {
         "date": "2023-12-01",
-        "rank": 78,
+        "rank": 79,
         "elo": 1011.2
       },
       {
         "date": "2024-01-01",
-        "rank": 79,
+        "rank": 80,
         "elo": 1011.2
       },
       {
@@ -421,12 +446,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 216,
+        "rank": 219,
         "elo": 970.8
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 221,
+        "elo": 970.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 221,
+        "elo": 970.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 223,
+        "elo": 970.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 370,
+        "elo": 935.96
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 371,
+        "elo": 935.96
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "902ec2cc48c8ae8a",
+      "opponent_name": "Julian Erosa",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 971.35,
+      "p4p_after": 938.08,
+      "p4p_delta": -33.27,
+      "div_before": 970.8,
+      "div_after": 935.96,
+      "div_delta": -34.84
+    },
     {
       "date": "2025-05-10",
       "weight_class": "fw",

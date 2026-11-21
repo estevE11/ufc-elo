@@ -2,7 +2,7 @@
   "id": "a9e260472d321361",
   "name": "Jasmine Jasudavicius",
   "slug": "jasmine-jasudavicius",
-  "last_fight_date": "2026-04-18",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "wbw",
@@ -281,8 +281,33 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 128,
+        "elo": 1066.36
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 126,
+        "elo": 1066.36
+      },
+      {
+        "date": "2026-08-01",
         "rank": 124,
         "elo": 1066.36
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 129,
+        "elo": 1066.36
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 88,
+        "elo": 1084.65
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 91,
+        "elo": 1084.65
       }
     ],
     "wbw": [
@@ -435,32 +460,57 @@
         "date": "2026-06-01",
         "rank": 16,
         "elo": 1022.04
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 16,
+        "elo": 1022.04
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 16,
+        "elo": 1022.04
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 15,
+        "elo": 1022.04
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 14,
+        "elo": 1022.04
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 15,
+        "elo": 1022.04
       }
     ],
     "wflw": [
       {
         "date": "2022-01-01",
-        "rank": 20,
+        "rank": 21,
         "elo": 1016.0
       },
       {
         "date": "2022-02-01",
-        "rank": 20,
+        "rank": 21,
         "elo": 1016.0
       },
       {
         "date": "2022-03-01",
-        "rank": 19,
+        "rank": 22,
         "elo": 1016.0
       },
       {
         "date": "2022-04-01",
-        "rank": 19,
+        "rank": 22,
         "elo": 1016.0
       },
       {
         "date": "2022-05-01",
-        "rank": 19,
+        "rank": 20,
         "elo": 1016.0
       },
       {
@@ -707,10 +757,50 @@
         "date": "2026-06-01",
         "rank": 7,
         "elo": 1053.74
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 7,
+        "elo": 1053.74
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 8,
+        "elo": 1053.74
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 9,
+        "elo": 1053.74
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 7,
+        "elo": 1072.31
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 7,
+        "elo": 1072.31
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "wflw",
+      "weight_class_name": "Women's Flyweight",
+      "opponent_id": "669970f7feba8ecd",
+      "opponent_name": "Erin Blanchfield",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1066.36,
+      "p4p_after": 1084.65,
+      "p4p_delta": 18.29,
+      "div_before": 1053.74,
+      "div_after": 1072.31,
+      "div_delta": 18.57
+    },
     {
       "date": "2026-04-18",
       "weight_class": "wflw",

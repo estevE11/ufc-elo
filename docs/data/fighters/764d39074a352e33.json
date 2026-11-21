@@ -2,7 +2,7 @@
   "id": "764d39074a352e33",
   "name": "Thomas Petersen",
   "slug": "thomas-petersen",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "hw"
@@ -161,6 +161,26 @@
         "date": "2026-07-01",
         "rank": 2063,
         "elo": 940.49
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 2082,
+        "elo": 940.49
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2093,
+        "elo": 940.49
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2098,
+        "elo": 940.49
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1505,
+        "elo": 964.82
       }
     ],
     "hw": [
@@ -313,10 +333,45 @@
         "date": "2026-07-01",
         "rank": 256,
         "elo": 941.35
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 261,
+        "elo": 941.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 262,
+        "elo": 941.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 266,
+        "elo": 941.35
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 221,
+        "elo": 965.63
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "hw",
+      "weight_class_name": "Heavyweight",
+      "opponent_id": "e3fc6c1fab298561",
+      "opponent_name": "Gabriel Lorenco",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 940.49,
+      "p4p_after": 964.82,
+      "p4p_delta": 24.33,
+      "div_before": 941.35,
+      "div_after": 965.63,
+      "div_delta": 24.28
+    },
     {
       "date": "2026-07-25",
       "weight_class": "hw",

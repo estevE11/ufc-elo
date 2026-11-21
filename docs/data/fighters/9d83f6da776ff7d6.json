@@ -2,7 +2,7 @@
   "id": "9d83f6da776ff7d6",
   "name": "Roman Kopylov",
   "slug": "roman-kopylov",
-  "last_fight_date": "2026-05-09",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -324,32 +324,32 @@
       },
       {
         "date": "2025-01-01",
-        "rank": 276,
-        "elo": 1031.33
-      },
-      {
-        "date": "2025-02-01",
         "rank": 277,
         "elo": 1031.33
       },
       {
-        "date": "2025-03-01",
-        "rank": 279,
-        "elo": 1031.33
-      },
-      {
-        "date": "2025-04-01",
+        "date": "2025-02-01",
         "rank": 278,
         "elo": 1031.33
       },
       {
+        "date": "2025-03-01",
+        "rank": 280,
+        "elo": 1031.33
+      },
+      {
+        "date": "2025-04-01",
+        "rank": 279,
+        "elo": 1031.33
+      },
+      {
         "date": "2025-05-01",
-        "rank": 281,
+        "rank": 282,
         "elo": 1031.33
       },
       {
         "date": "2025-06-01",
-        "rank": 283,
+        "rank": 284,
         "elo": 1031.33
       },
       {
@@ -409,8 +409,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 553,
+        "rank": 558,
         "elo": 1002.89
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 563,
+        "elo": 1002.89
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 574,
+        "elo": 1002.89
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 575,
+        "elo": 1002.89
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 315,
+        "elo": 1028.47
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 314,
+        "elo": 1028.47
       }
     ],
     "mw": [
@@ -813,10 +838,50 @@
         "date": "2026-06-01",
         "rank": 115,
         "elo": 1005.69
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 113,
+        "elo": 1005.69
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 112,
+        "elo": 1005.69
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 113,
+        "elo": 1005.69
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 43,
+        "elo": 1031.21
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 43,
+        "elo": 1031.21
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "2f815ed5f8278ba6",
+      "opponent_name": "Ateba Gautier",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1002.89,
+      "p4p_after": 1028.47,
+      "p4p_delta": 25.58,
+      "div_before": 1005.69,
+      "div_after": 1031.21,
+      "div_delta": 25.52
+    },
     {
       "date": "2026-05-09",
       "weight_class": "mw",

@@ -2,7 +2,7 @@
   "id": "ed7d329d7c29428d",
   "name": "Colby Thicknesse",
   "slug": "colby-thicknesse",
-  "last_fight_date": "2026-05-02",
+  "last_fight_date": "2026-10-24",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -14,37 +14,37 @@
     "p4p": [
       {
         "date": "2025-02-01",
-        "rank": 953,
+        "rank": 979,
         "elo": 976.0
       },
       {
         "date": "2025-03-01",
-        "rank": 957,
+        "rank": 983,
         "elo": 976.0
       },
       {
         "date": "2025-04-01",
-        "rank": 955,
+        "rank": 979,
         "elo": 976.0
       },
       {
         "date": "2025-05-01",
-        "rank": 955,
+        "rank": 979,
         "elo": 976.0
       },
       {
         "date": "2025-06-01",
-        "rank": 949,
+        "rank": 981,
         "elo": 976.0
       },
       {
         "date": "2025-07-01",
-        "rank": 943,
+        "rank": 975,
         "elo": 976.0
       },
       {
         "date": "2025-08-01",
-        "rank": 956,
+        "rank": 977,
         "elo": 976.0
       },
       {
@@ -94,19 +94,44 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 552,
+        "rank": 557,
         "elo": 1002.97
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 562,
+        "elo": 1002.97
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 573,
+        "elo": 1002.97
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 574,
+        "elo": 1002.97
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 481,
+        "elo": 1014.08
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 475,
+        "elo": 1014.08
       }
     ],
     "bw": [
       {
         "date": "2025-02-01",
-        "rank": 141,
+        "rank": 142,
         "elo": 976.0
       },
       {
         "date": "2025-03-01",
-        "rank": 145,
+        "rank": 146,
         "elo": 976.0
       },
       {
@@ -183,10 +208,50 @@
         "date": "2026-06-01",
         "rank": 91,
         "elo": 1003.69
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 92,
+        "elo": 1003.69
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 94,
+        "elo": 1003.69
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 94,
+        "elo": 1003.69
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 74,
+        "elo": 1014.77
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 73,
+        "elo": 1014.77
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-24",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "a24bc9922ee76e9f",
+      "opponent_name": "Asaf Chopurov",
+      "result": "sd",
+      "outcome": "W",
+      "p4p_before": 1002.97,
+      "p4p_after": 1014.08,
+      "p4p_delta": 11.11,
+      "div_before": 1003.69,
+      "div_after": 1014.77,
+      "div_delta": 11.08
+    },
     {
       "date": "2026-05-02",
       "weight_class": "bw",

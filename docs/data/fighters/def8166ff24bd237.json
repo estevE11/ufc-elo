@@ -2,15 +2,17 @@
   "id": "def8166ff24bd237",
   "name": "Brian Ortega",
   "slug": "brian-ortega",
-  "last_fight_date": "2025-08-23",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "catch",
-    "fw"
+    "fw",
+    "lw"
   ],
   "division_names": {
     "catch": "Catch",
-    "fw": "Featherweight"
+    "fw": "Featherweight",
+    "lw": "Lightweight"
   },
   "rank_history": {
     "p4p": [
@@ -676,8 +678,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 269,
+        "rank": 267,
         "elo": 1035.25
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 272,
+        "elo": 1035.25
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 273,
+        "elo": 1035.25
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 268,
+        "elo": 1035.25
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 265,
+        "elo": 1035.25
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 544,
+        "elo": 1005.87
       }
     ],
     "catch": [
@@ -734,6 +761,31 @@
       {
         "date": "2026-06-01",
         "rank": 81,
+        "elo": 977.1
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 81,
+        "elo": 977.1
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 81,
+        "elo": 977.1
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 82,
+        "elo": 977.1
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 82,
+        "elo": 977.1
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 83,
         "elo": 977.1
       }
     ],
@@ -1402,10 +1454,57 @@
         "date": "2026-06-01",
         "rank": 25,
         "elo": 1047.9
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 26,
+        "elo": 1047.9
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 26,
+        "elo": 1047.9
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 26,
+        "elo": 1047.9
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 26,
+        "elo": 1047.9
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 26,
+        "elo": 1047.9
+      }
+    ],
+    "lw": [
+      {
+        "date": "2026-11-01",
+        "rank": 275,
+        "elo": 974.42
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "193b9d1858bc4df3",
+      "opponent_name": "Dan Hooker",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1035.25,
+      "p4p_after": 1005.87,
+      "p4p_delta": -29.38,
+      "div_before": 1000.0,
+      "div_after": 974.42,
+      "div_delta": -25.58
+    },
     {
       "date": "2025-08-23",
       "weight_class": "catch",

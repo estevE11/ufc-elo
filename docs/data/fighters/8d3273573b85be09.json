@@ -2,7 +2,7 @@
   "id": "8d3273573b85be09",
   "name": "Asu Almabayev",
   "slug": "asu-almabayev",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "flw"
@@ -186,6 +186,31 @@
         "date": "2026-06-01",
         "rank": 102,
         "elo": 1078.04
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 101,
+        "elo": 1078.04
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 101,
+        "elo": 1078.04
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 100,
+        "elo": 1078.04
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 102,
+        "elo": 1078.04
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 170,
+        "elo": 1053.93
       }
     ],
     "flw": [
@@ -363,10 +388,50 @@
         "date": "2026-06-01",
         "rank": 8,
         "elo": 1075.97
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 8,
+        "elo": 1075.97
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 8,
+        "elo": 1075.97
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 7,
+        "elo": 1075.97
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 7,
+        "elo": 1075.97
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 12,
+        "elo": 1051.44
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "98aa60cf58071fd6",
+      "opponent_name": "Kyoji Horiguchi",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1078.04,
+      "p4p_after": 1053.93,
+      "p4p_delta": -24.11,
+      "div_before": 1075.97,
+      "div_after": 1051.44,
+      "div_delta": -24.53
+    },
     {
       "date": "2026-06-27",
       "weight_class": "flw",

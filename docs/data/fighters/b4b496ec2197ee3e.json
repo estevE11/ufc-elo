@@ -2,7 +2,7 @@
   "id": "b4b496ec2197ee3e",
   "name": "Navajo Stirling",
   "slug": "navajo-stirling",
-  "last_fight_date": "2026-08-01",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "lhw"
@@ -114,8 +114,23 @@
       },
       {
         "date": "2026-08-01",
+        "rank": 68,
+        "elo": 1095.33
+      },
+      {
+        "date": "2026-09-01",
         "rank": 66,
         "elo": 1095.33
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 66,
+        "elo": 1095.33
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 39,
+        "elo": 1113.41
       }
     ],
     "lhw": [
@@ -223,10 +238,40 @@
         "date": "2026-08-01",
         "rank": 6,
         "elo": 1094.93
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 6,
+        "elo": 1094.93
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 6,
+        "elo": 1094.93
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 5,
+        "elo": 1112.54
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "009341ed974bad72",
+      "opponent_name": "Jiri Prochazka",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1095.33,
+      "p4p_after": 1113.41,
+      "p4p_delta": 18.08,
+      "div_before": 1094.93,
+      "div_after": 1112.54,
+      "div_delta": 17.61
+    },
     {
       "date": "2026-08-01",
       "weight_class": "lhw",

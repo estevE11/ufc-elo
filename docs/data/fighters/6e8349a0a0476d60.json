@@ -2,7 +2,7 @@
   "id": "6e8349a0a0476d60",
   "name": "Imanol Rodriguez",
   "slug": "imanol-rodriguez",
-  "last_fight_date": "2026-02-28",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "flw"
@@ -34,8 +34,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 419,
+        "rank": 422,
         "elo": 1017.19
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 425,
+        "elo": 1017.19
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 430,
+        "elo": 1017.19
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 431,
+        "elo": 1017.19
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 239,
+        "elo": 1039.57
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 238,
+        "elo": 1039.57
       }
     ],
     "flw": [
@@ -63,10 +88,50 @@
         "date": "2026-06-01",
         "rank": 27,
         "elo": 1017.38
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 27,
+        "elo": 1017.38
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 28,
+        "elo": 1017.38
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 28,
+        "elo": 1017.38
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 17,
+        "elo": 1039.74
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 17,
+        "elo": 1039.74
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "5e9ca8dd7d783a75",
+      "opponent_name": "Alden Coria",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1017.19,
+      "p4p_after": 1039.57,
+      "p4p_delta": 22.38,
+      "div_before": 1017.38,
+      "div_after": 1039.74,
+      "div_delta": 22.36
+    },
     {
       "date": "2026-02-28",
       "weight_class": "flw",

@@ -2,7 +2,7 @@
   "id": "5e9ca8dd7d783a75",
   "name": "Alden Coria",
   "slug": "alden-coria",
-  "last_fight_date": "2026-07-18",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "flw"
@@ -64,8 +64,28 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 219,
+        "rank": 220,
         "elo": 1043.58
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 223,
+        "elo": 1043.58
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 221,
+        "elo": 1043.58
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 516,
+        "elo": 1010.02
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 511,
+        "elo": 1010.02
       }
     ],
     "flw": [
@@ -121,12 +141,47 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 16,
+        "rank": 17,
         "elo": 1043.44
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 18,
+        "elo": 1043.44
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 18,
+        "elo": 1043.44
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 37,
+        "elo": 1009.9
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 37,
+        "elo": 1009.9
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "6e8349a0a0476d60",
+      "opponent_name": "Imanol Rodriguez",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1043.58,
+      "p4p_after": 1010.02,
+      "p4p_delta": -33.56,
+      "div_before": 1043.44,
+      "div_after": 1009.9,
+      "div_delta": -33.54
+    },
     {
       "date": "2026-07-18",
       "weight_class": "flw",

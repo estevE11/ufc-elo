@@ -2,7 +2,7 @@
   "id": "9d62c2d8ee151f08",
   "name": "Karine Silva",
   "slug": "karine-silva",
-  "last_fight_date": "2026-04-18",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "wflw"
@@ -239,7 +239,7 @@
       },
       {
         "date": "2026-03-01",
-        "rank": 268,
+        "rank": 269,
         "elo": 1035.3
       },
       {
@@ -254,8 +254,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 475,
+        "rank": 478,
         "elo": 1012.39
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 483,
+        "elo": 1012.39
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 494,
+        "elo": 1012.39
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 496,
+        "elo": 1012.39
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 495,
+        "elo": 1012.39
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 328,
+        "elo": 1026.46
       }
     ],
     "wflw": [
@@ -503,10 +528,50 @@
         "date": "2026-06-01",
         "rank": 21,
         "elo": 1012.23
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 23,
+        "elo": 1012.23
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 23,
+        "elo": 1012.23
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 22,
+        "elo": 1012.23
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 22,
+        "elo": 1012.23
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 12,
+        "elo": 1026.46
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "wflw",
+      "weight_class_name": "Women's Flyweight",
+      "opponent_id": "a6eb54ae17a551be",
+      "opponent_name": "Gabriella Fernandes",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1012.39,
+      "p4p_after": 1026.46,
+      "p4p_delta": 14.07,
+      "div_before": 1012.23,
+      "div_after": 1026.46,
+      "div_delta": 14.23
+    },
     {
       "date": "2026-04-18",
       "weight_class": "wflw",

@@ -1,0 +1,56 @@
+{
+  "id": "4419acb81e6f0ea4",
+  "name": "Anthony Romero",
+  "slug": "anthony-romero",
+  "last_fight_date": "2026-10-03",
+  "active_current_mode": true,
+  "divisions": [
+    "fw"
+  ],
+  "division_names": {
+    "fw": "Featherweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-10-01",
+        "rank": 1095,
+        "elo": 974.06
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1099,
+        "elo": 974.06
+      }
+    ],
+    "fw": [
+      {
+        "date": "2026-10-01",
+        "rank": 257,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 257,
+        "elo": 968.8
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "c0ac37a4a1133da9",
+      "opponent_name": "Marcus McGhee",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 974.06,
+      "p4p_delta": -25.94,
+      "div_before": 1000.0,
+      "div_after": 968.8,
+      "div_delta": -31.2
+    }
+  ]
+}

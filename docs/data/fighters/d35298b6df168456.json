@@ -2,7 +2,7 @@
   "id": "d35298b6df168456",
   "name": "Talita Alencar",
   "slug": "talita-alencar",
-  "last_fight_date": "2026-04-25",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
     "wsw"
@@ -14,12 +14,12 @@
     "p4p": [
       {
         "date": "2023-12-01",
-        "rank": 457,
+        "rank": 458,
         "elo": 1011.2
       },
       {
         "date": "2024-01-01",
-        "rank": 458,
+        "rank": 460,
         "elo": 1011.2
       },
       {
@@ -34,7 +34,7 @@
       },
       {
         "date": "2024-04-01",
-        "rank": 467,
+        "rank": 469,
         "elo": 1011.2
       },
       {
@@ -164,8 +164,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 251,
+        "rank": 249,
         "elo": 1037.24
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 255,
+        "elo": 1037.24
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 257,
+        "elo": 1037.24
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 252,
+        "elo": 1037.24
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 500,
+        "elo": 1011.78
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 495,
+        "elo": 1011.78
       }
     ],
     "wsw": [
@@ -323,10 +348,50 @@
         "date": "2026-06-01",
         "rank": 12,
         "elo": 1038.12
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 12,
+        "elo": 1038.12
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 12,
+        "elo": 1038.12
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 12,
+        "elo": 1038.12
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 25,
+        "elo": 1012.68
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 25,
+        "elo": 1012.68
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "wsw",
+      "weight_class_name": "Women's Strawweight",
+      "opponent_id": "e375cb5caf4717b6",
+      "opponent_name": "Piera Rodriguez",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1037.24,
+      "p4p_after": 1011.78,
+      "p4p_delta": -25.46,
+      "div_before": 1038.12,
+      "div_after": 1012.68,
+      "div_delta": -25.44
+    },
     {
       "date": "2026-04-25",
       "weight_class": "wsw",

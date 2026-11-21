@@ -2,7 +2,7 @@
   "id": "8fd808923cffff82",
   "name": "Andre Fili",
   "slug": "andre-fili",
-  "last_fight_date": "2026-06-20",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "fw"
@@ -774,8 +774,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 2495,
+        "rank": 2499,
         "elo": 913.73
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 2509,
+        "elo": 913.73
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 2531,
+        "elo": 913.73
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2545,
+        "elo": 913.73
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2228,
+        "elo": 936.66
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2234,
+        "elo": 936.66
       }
     ],
     "fw": [
@@ -1543,10 +1568,50 @@
         "date": "2026-06-01",
         "rank": 385,
         "elo": 912.92
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 387,
+        "elo": 912.92
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 389,
+        "elo": 912.92
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 393,
+        "elo": 912.92
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 371,
+        "elo": 935.41
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 372,
+        "elo": 935.41
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "eee0ef3e2b14816b",
+      "opponent_name": "Kai Kamaka III",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 913.73,
+      "p4p_after": 936.66,
+      "p4p_delta": 22.93,
+      "div_before": 912.92,
+      "div_after": 935.41,
+      "div_delta": 22.49
+    },
     {
       "date": "2026-06-20",
       "weight_class": "fw",

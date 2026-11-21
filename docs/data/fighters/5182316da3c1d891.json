@@ -2,7 +2,7 @@
   "id": "5182316da3c1d891",
   "name": "Bilal Hasan",
   "slug": "bilal-hasan",
-  "last_fight_date": "2026-08-29",
+  "last_fight_date": "2026-11-14",
   "active_current_mode": true,
   "divisions": [
     "flw"
@@ -14,8 +14,23 @@
     "p4p": [
       {
         "date": "2026-08-01",
+        "rank": 396,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
         "rank": 398,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 397,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 617,
+        "elo": 998.94
       }
     ],
     "flw": [
@@ -23,10 +38,40 @@
         "date": "2026-08-01",
         "rank": 25,
         "elo": 1020.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 25,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 24,
+        "elo": 1020.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 44,
+        "elo": 1000.06
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-14",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "29162be25ebef5f0",
+      "opponent_name": "Luis Gurule",
+      "result": "sd",
+      "outcome": "L",
+      "p4p_before": 1020.8,
+      "p4p_after": 998.94,
+      "p4p_delta": -21.86,
+      "div_before": 1020.8,
+      "div_after": 1000.06,
+      "div_delta": -20.74
+    },
     {
       "date": "2026-08-29",
       "weight_class": "flw",

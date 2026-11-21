@@ -2,7 +2,7 @@
   "id": "07047eb7d17fb0a2",
   "name": "Daria Zhelezniakova",
   "slug": "daria-zhelezniakova",
-  "last_fight_date": "2026-04-18",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "wbw"
@@ -44,7 +44,7 @@
       },
       {
         "date": "2024-09-01",
-        "rank": 756,
+        "rank": 757,
         "elo": 984.93
       },
       {
@@ -54,37 +54,37 @@
       },
       {
         "date": "2024-11-01",
-        "rank": 765,
-        "elo": 984.93
-      },
-      {
-        "date": "2024-12-01",
-        "rank": 765,
-        "elo": 984.93
-      },
-      {
-        "date": "2025-01-01",
         "rank": 766,
         "elo": 984.93
       },
       {
+        "date": "2024-12-01",
+        "rank": 766,
+        "elo": 984.93
+      },
+      {
+        "date": "2025-01-01",
+        "rank": 767,
+        "elo": 984.93
+      },
+      {
         "date": "2025-02-01",
-        "rank": 774,
+        "rank": 775,
         "elo": 984.93
       },
       {
         "date": "2025-03-01",
-        "rank": 780,
-        "elo": 984.93
-      },
-      {
-        "date": "2025-04-01",
         "rank": 781,
         "elo": 984.93
       },
       {
+        "date": "2025-04-01",
+        "rank": 782,
+        "elo": 984.93
+      },
+      {
         "date": "2025-05-01",
-        "rank": 779,
+        "rank": 780,
         "elo": 984.93
       },
       {
@@ -149,8 +149,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 930,
+        "rank": 931,
         "elo": 977.72
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 933,
+        "elo": 977.72
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 946,
+        "elo": 977.72
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 952,
+        "elo": 977.72
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1862,
+        "elo": 948.63
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1868,
+        "elo": 948.63
       }
     ],
     "wbw": [
@@ -291,12 +316,52 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 36,
+        "elo": 980.06
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 36,
+        "elo": 980.06
+      },
+      {
+        "date": "2026-08-01",
         "rank": 37,
         "elo": 980.06
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 37,
+        "elo": 980.06
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 75,
+        "elo": 950.77
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 75,
+        "elo": 950.77
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "81d2c551886bd5a1",
+      "opponent_name": "Alice Pereira",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 977.72,
+      "p4p_after": 948.63,
+      "p4p_delta": -29.09,
+      "div_before": 980.06,
+      "div_after": 950.77,
+      "div_delta": -29.29
+    },
     {
       "date": "2026-04-18",
       "weight_class": "wbw",

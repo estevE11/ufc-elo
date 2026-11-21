@@ -2,7 +2,7 @@
   "id": "8bd4200561c77a62",
   "name": "Ketlen Souza",
   "slug": "ketlen-souza",
-  "last_fight_date": "2026-06-06",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
     "wflw",
@@ -196,8 +196,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 516,
+        "rank": 518,
         "elo": 1007.64
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 527,
+        "elo": 1007.64
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 536,
+        "elo": 1007.64
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 536,
+        "elo": 1007.64
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 875,
+        "elo": 982.63
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 878,
+        "elo": 982.63
       }
     ],
     "wflw": [
@@ -385,6 +410,31 @@
         "date": "2026-06-01",
         "rank": 64,
         "elo": 970.53
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 64,
+        "elo": 970.53
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 65,
+        "elo": 970.53
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 66,
+        "elo": 970.53
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 68,
+        "elo": 970.53
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 67,
+        "elo": 970.53
       }
     ],
     "wsw": [
@@ -522,10 +572,50 @@
         "date": "2026-06-01",
         "rank": 15,
         "elo": 1029.88
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 14,
+        "elo": 1029.88
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 16,
+        "elo": 1029.88
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 16,
+        "elo": 1029.88
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 33,
+        "elo": 1005.42
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 33,
+        "elo": 1005.42
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "wsw",
+      "weight_class_name": "Women's Strawweight",
+      "opponent_id": "8e5d953bdb9ae5e7",
+      "opponent_name": "Loopy Godinez",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1007.64,
+      "p4p_after": 982.63,
+      "p4p_delta": -25.01,
+      "div_before": 1029.88,
+      "div_after": 1005.42,
+      "div_delta": -24.46
+    },
     {
       "date": "2026-06-06",
       "weight_class": "wsw",

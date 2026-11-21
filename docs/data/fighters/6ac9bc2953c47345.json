@@ -2,12 +2,14 @@
   "id": "6ac9bc2953c47345",
   "name": "Gerald Meerschaert",
   "slug": "gerald-meerschaert",
-  "last_fight_date": "2026-05-02",
+  "last_fight_date": "2026-10-10",
   "active_current_mode": true,
   "divisions": [
+    "lhw",
     "mw"
   ],
   "division_names": {
+    "lhw": "Light Heavyweight",
     "mw": "Middleweight"
   },
   "rank_history": {
@@ -74,7 +76,7 @@
       },
       {
         "date": "2017-12-01",
-        "rank": 236,
+        "rank": 237,
         "elo": 1024.64
       },
       {
@@ -84,12 +86,12 @@
       },
       {
         "date": "2018-02-01",
-        "rank": 238,
+        "rank": 239,
         "elo": 1024.64
       },
       {
         "date": "2018-03-01",
-        "rank": 240,
+        "rank": 241,
         "elo": 1024.64
       },
       {
@@ -394,22 +396,22 @@
       },
       {
         "date": "2023-04-01",
-        "rank": 666,
+        "rank": 667,
         "elo": 990.17
       },
       {
         "date": "2023-05-01",
-        "rank": 666,
+        "rank": 667,
         "elo": 990.17
       },
       {
         "date": "2023-06-01",
-        "rank": 667,
+        "rank": 668,
         "elo": 990.17
       },
       {
         "date": "2023-07-01",
-        "rank": 667,
+        "rank": 668,
         "elo": 990.17
       },
       {
@@ -584,8 +586,45 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 2656,
+        "rank": 2665,
         "elo": 883.08
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 2677,
+        "elo": 883.08
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 2703,
+        "elo": 883.08
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2716,
+        "elo": 883.08
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2766,
+        "elo": 857.2
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2772,
+        "elo": 857.2
+      }
+    ],
+    "lhw": [
+      {
+        "date": "2026-10-01",
+        "rank": 198,
+        "elo": 963.91
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 199,
+        "elo": 963.91
       }
     ],
     "mw": [
@@ -1163,10 +1202,50 @@
         "date": "2026-06-01",
         "rank": 466,
         "elo": 882.32
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 466,
+        "elo": 882.32
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 467,
+        "elo": 882.32
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 468,
+        "elo": 882.32
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 472,
+        "elo": 882.32
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 472,
+        "elo": 882.32
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-10",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "6add18754930182b",
+      "opponent_name": "Julius Walker",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 883.08,
+      "p4p_after": 857.2,
+      "p4p_delta": -25.88,
+      "div_before": 1000.0,
+      "div_after": 963.91,
+      "div_delta": -36.09
+    },
     {
       "date": "2026-05-02",
       "weight_class": "mw",
@@ -1475,9 +1554,9 @@
       "opponent_name": "Jack Hermansson",
       "result": "sub",
       "outcome": "L",
-      "p4p_before": 1046.02,
+      "p4p_before": 1046.01,
       "p4p_after": 1012.05,
-      "p4p_delta": -33.97,
+      "p4p_delta": -33.96,
       "div_before": 1046.25,
       "div_after": 1012.63,
       "div_delta": -33.62
@@ -1491,8 +1570,8 @@
       "result": "sub",
       "outcome": "W",
       "p4p_before": 1024.64,
-      "p4p_after": 1046.02,
-      "p4p_delta": 21.38,
+      "p4p_after": 1046.01,
+      "p4p_delta": 21.37,
       "div_before": 1024.79,
       "div_after": 1046.25,
       "div_delta": 21.46

@@ -2,7 +2,7 @@
   "id": "31f8081c7600da93",
   "name": "Kyle Nelson",
   "slug": "kyle-nelson",
-  "last_fight_date": "2026-03-28",
+  "last_fight_date": "2026-10-17",
   "active_current_mode": true,
   "divisions": [
     "fw",
@@ -466,8 +466,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 2012,
+        "rank": 2021,
         "elo": 941.42
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 2031,
+        "elo": 941.42
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 2050,
+        "elo": 941.42
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2060,
+        "elo": 941.42
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2537,
+        "elo": 915.43
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2545,
+        "elo": 915.43
       }
     ],
     "fw": [
@@ -898,7 +923,32 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 121,
+        "rank": 123,
+        "elo": 991.44
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 122,
+        "elo": 991.44
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 122,
+        "elo": 991.44
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 123,
+        "elo": 991.44
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 125,
+        "elo": 991.44
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 125,
         "elo": 991.44
       }
     ],
@@ -1357,10 +1407,50 @@
         "date": "2026-06-01",
         "rank": 521,
         "elo": 932.1
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 521,
+        "elo": 932.1
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 525,
+        "elo": 932.1
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 527,
+        "elo": 932.1
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 572,
+        "elo": 906.92
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 575,
+        "elo": 906.92
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "d84033157714ee94",
+      "opponent_name": "Cristian Perez",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 941.42,
+      "p4p_after": 915.43,
+      "p4p_delta": -25.99,
+      "div_before": 932.1,
+      "div_after": 906.92,
+      "div_delta": -25.18
+    },
     {
       "date": "2026-03-28",
       "weight_class": "lw",

@@ -2,8 +2,8 @@
   "id": "e872e9a9a902c045",
   "name": "Katlyn Cerminara",
   "slug": "katlyn-cerminara",
-  "last_fight_date": "2024-03-09",
-  "active_current_mode": false,
+  "last_fight_date": "2026-10-17",
+  "active_current_mode": true,
   "divisions": [
     "wbw",
     "wflw"
@@ -613,6 +613,31 @@
         "date": "2026-06-01",
         "rank": 236,
         "elo": 1039.76
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 242,
+        "elo": 1039.76
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 244,
+        "elo": 1039.76
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 243,
+        "elo": 1039.76
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 159,
+        "elo": 1058.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 157,
+        "elo": 1058.19
       }
     ],
     "wbw": [
@@ -1213,7 +1238,32 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 28,
+        "elo": 1006.19
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 28,
+        "elo": 1006.19
+      },
+      {
+        "date": "2026-08-01",
         "rank": 29,
+        "elo": 1006.19
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 29,
+        "elo": 1006.19
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 28,
+        "elo": 1006.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 27,
         "elo": 1006.19
       }
     ],
@@ -1235,12 +1285,12 @@
       },
       {
         "date": "2018-04-01",
-        "rank": 7,
+        "rank": 8,
         "elo": 1016.96
       },
       {
         "date": "2018-05-01",
-        "rank": 7,
+        "rank": 8,
         "elo": 1016.96
       },
       {
@@ -1727,10 +1777,50 @@
         "date": "2026-06-01",
         "rank": 11,
         "elo": 1033.8
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 11,
+        "elo": 1033.8
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 11,
+        "elo": 1033.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 11,
+        "elo": 1033.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 10,
+        "elo": 1052.58
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 10,
+        "elo": 1052.58
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-17",
+      "weight_class": "wflw",
+      "weight_class_name": "Women's Flyweight",
+      "opponent_id": "55896e25df067f9d",
+      "opponent_name": "Mackenzie Stiller",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1039.76,
+      "p4p_after": 1058.19,
+      "p4p_delta": 18.43,
+      "div_before": 1033.8,
+      "div_after": 1052.58,
+      "div_delta": 18.78
+    },
     {
       "date": "2024-03-09",
       "weight_class": "wflw",

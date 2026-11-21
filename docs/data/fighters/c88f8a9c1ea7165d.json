@@ -2,7 +2,7 @@
   "id": "c88f8a9c1ea7165d",
   "name": "Farman Hasanov",
   "slug": "farman-hasanov",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -16,6 +16,31 @@
         "date": "2026-06-01",
         "rank": 453,
         "elo": 1014.57
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 458,
+        "elo": 1014.57
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 468,
+        "elo": 1014.57
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 470,
+        "elo": 1014.57
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 834,
+        "elo": 984.57
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 837,
+        "elo": 984.57
       }
     ],
     "ww": [
@@ -23,10 +48,50 @@
         "date": "2026-06-01",
         "rank": 93,
         "elo": 1016.0
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 94,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 96,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 97,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 192,
+        "elo": 985.87
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 191,
+        "elo": 985.87
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "a3dda21be645be93",
+      "opponent_name": "Jean-Paul Lebosnoyani",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1014.57,
+      "p4p_after": 984.57,
+      "p4p_delta": -30.0,
+      "div_before": 1016.0,
+      "div_after": 985.87,
+      "div_delta": -30.13
+    },
     {
       "date": "2026-06-27",
       "weight_class": "ww",

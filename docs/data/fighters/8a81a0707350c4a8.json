@@ -1,0 +1,56 @@
+{
+  "id": "8a81a0707350c4a8",
+  "name": "Joe Kropschot",
+  "slug": "joe-kropschot",
+  "last_fight_date": "2026-10-31",
+  "active_current_mode": true,
+  "divisions": [
+    "mw"
+  ],
+  "division_names": {
+    "mw": "Middleweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-10-01",
+        "rank": 433,
+        "elo": 1017.23
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 429,
+        "elo": 1017.23
+      }
+    ],
+    "mw": [
+      {
+        "date": "2026-10-01",
+        "rank": 86,
+        "elo": 1017.23
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 86,
+        "elo": 1017.23
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "7eaa5e31c2dd86aa",
+      "opponent_name": "Nick Klein",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1000.0,
+      "p4p_after": 1017.23,
+      "p4p_delta": 17.23,
+      "div_before": 1000.0,
+      "div_after": 1017.23,
+      "div_delta": 17.23
+    }
+  ]
+}

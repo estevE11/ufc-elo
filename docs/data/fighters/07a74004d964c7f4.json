@@ -2,7 +2,7 @@
   "id": "07a74004d964c7f4",
   "name": "Billy Elekana",
   "slug": "billy-elekana",
-  "last_fight_date": "2026-01-31",
+  "last_fight_date": "2026-11-07",
   "active_current_mode": true,
   "divisions": [
     "lhw"
@@ -101,6 +101,31 @@
         "date": "2026-06-01",
         "rank": 337,
         "elo": 1024.19
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 338,
+        "elo": 1024.19
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 339,
+        "elo": 1024.19
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 341,
+        "elo": 1024.19
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 345,
+        "elo": 1024.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 610,
+        "elo": 999.84
       }
     ],
     "lhw": [
@@ -193,10 +218,50 @@
         "date": "2026-06-01",
         "rank": 29,
         "elo": 1026.75
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 28,
+        "elo": 1026.75
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 27,
+        "elo": 1026.75
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 28,
+        "elo": 1026.75
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 28,
+        "elo": 1026.75
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 75,
+        "elo": 1002.22
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-07",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "3df223aeaacecf3f",
+      "opponent_name": "Lucas Fernando",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1024.19,
+      "p4p_after": 999.84,
+      "p4p_delta": -24.35,
+      "div_before": 1026.75,
+      "div_after": 1002.22,
+      "div_delta": -24.53
+    },
     {
       "date": "2026-01-31",
       "weight_class": "lhw",

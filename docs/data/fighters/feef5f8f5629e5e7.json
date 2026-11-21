@@ -2,7 +2,7 @@
   "id": "feef5f8f5629e5e7",
   "name": "Theodor Berggren",
   "slug": "theodor-berggren",
-  "last_fight_date": "2026-06-27",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -16,6 +16,31 @@
         "date": "2026-06-01",
         "rank": 1107,
         "elo": 971.88
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1112,
+        "elo": 971.88
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1131,
+        "elo": 971.88
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1139,
+        "elo": 971.88
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2100,
+        "elo": 940.4
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2105,
+        "elo": 940.4
       }
     ],
     "ww": [
@@ -23,10 +48,50 @@
         "date": "2026-06-01",
         "rank": 287,
         "elo": 971.99
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 287,
+        "elo": 971.99
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 285,
+        "elo": 971.99
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 286,
+        "elo": 971.99
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 489,
+        "elo": 940.5
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 488,
+        "elo": 940.5
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "c06d6b18862f9a53",
+      "opponent_name": "Rodrigo Sezinando",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 971.88,
+      "p4p_after": 940.4,
+      "p4p_delta": -31.48,
+      "div_before": 971.99,
+      "div_after": 940.5,
+      "div_delta": -31.49
+    },
     {
       "date": "2026-06-27",
       "weight_class": "ww",

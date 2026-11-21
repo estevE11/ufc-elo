@@ -2,7 +2,7 @@
   "id": "2997e7fe3c9d3d4a",
   "name": "Wang Cong",
   "slug": "wang-cong",
-  "last_fight_date": "2026-07-11",
+  "last_fight_date": "2026-10-03",
   "active_current_mode": true,
   "divisions": [
     "catch",
@@ -131,39 +131,79 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 218,
+        "rank": 222,
         "elo": 1043.34
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 226,
+        "elo": 1043.34
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 224,
+        "elo": 1043.34
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 341,
+        "elo": 1024.68
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 342,
+        "elo": 1024.68
       }
     ],
     "catch": [
       {
         "date": "2026-02-01",
-        "rank": 60,
+        "rank": 57,
         "elo": 1016.0
       },
       {
         "date": "2026-03-01",
-        "rank": 60,
+        "rank": 57,
         "elo": 1016.0
       },
       {
         "date": "2026-04-01",
-        "rank": 60,
+        "rank": 57,
         "elo": 1016.0
       },
       {
         "date": "2026-05-01",
-        "rank": 60,
+        "rank": 57,
         "elo": 1016.0
       },
       {
         "date": "2026-06-01",
-        "rank": 61,
+        "rank": 58,
         "elo": 1016.0
       },
       {
         "date": "2026-07-01",
-        "rank": 61,
+        "rank": 58,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 58,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 58,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 58,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 59,
         "elo": 1016.0
       }
     ],
@@ -287,10 +327,45 @@
         "date": "2026-07-01",
         "rank": 13,
         "elo": 1027.84
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 13,
+        "elo": 1027.84
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 12,
+        "elo": 1027.84
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 27,
+        "elo": 1010.0
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 27,
+        "elo": 1010.0
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-03",
+      "weight_class": "wflw",
+      "weight_class_name": "Women's Flyweight",
+      "opponent_id": "262d32ebda89efc4",
+      "opponent_name": "Natalia Silva",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1043.34,
+      "p4p_after": 1024.68,
+      "p4p_delta": -18.66,
+      "div_before": 1027.84,
+      "div_after": 1010.0,
+      "div_delta": -17.84
+    },
     {
       "date": "2026-07-11",
       "weight_class": "wflw",

@@ -2,7 +2,7 @@
   "id": "98aa60cf58071fd6",
   "name": "Kyoji Horiguchi",
   "slug": "kyoji-horiguchi",
-  "last_fight_date": "2026-06-20",
+  "last_fight_date": "2026-11-21",
   "active_current_mode": true,
   "divisions": [
     "bw",
@@ -776,8 +776,33 @@
       },
       {
         "date": "2026-06-01",
+        "rank": 107,
+        "elo": 1076.49
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 105,
+        "elo": 1076.49
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 104,
+        "elo": 1076.49
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 104,
+        "elo": 1076.49
+      },
+      {
+        "date": "2026-10-01",
         "rank": 106,
         "elo": 1076.49
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 70,
+        "elo": 1092.56
       }
     ],
     "bw": [
@@ -1545,6 +1570,31 @@
         "date": "2026-06-01",
         "rank": 60,
         "elo": 1017.07
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 60,
+        "elo": 1017.07
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 62,
+        "elo": 1017.07
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 62,
+        "elo": 1017.07
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 64,
+        "elo": 1017.07
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 63,
+        "elo": 1017.07
       }
     ],
     "flw": [
@@ -2275,12 +2325,52 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 9,
+        "rank": 10,
         "elo": 1068.22
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 10,
+        "elo": 1068.22
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 10,
+        "elo": 1068.22
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 10,
+        "elo": 1068.22
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 10,
+        "elo": 1068.22
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 5,
+        "elo": 1084.58
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-11-21",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "8d3273573b85be09",
+      "opponent_name": "Asu Almabayev",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1076.49,
+      "p4p_after": 1092.56,
+      "p4p_delta": 16.07,
+      "div_before": 1068.22,
+      "div_after": 1084.58,
+      "div_delta": 16.36
+    },
     {
       "date": "2026-06-20",
       "weight_class": "flw",

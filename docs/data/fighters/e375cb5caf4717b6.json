@@ -2,7 +2,7 @@
   "id": "e375cb5caf4717b6",
   "name": "Piera Rodriguez",
   "slug": "piera-rodriguez",
-  "last_fight_date": "2026-03-14",
+  "last_fight_date": "2026-10-31",
   "active_current_mode": true,
   "divisions": [
     "wsw"
@@ -239,7 +239,7 @@
       },
       {
         "date": "2026-01-01",
-        "rank": 569,
+        "rank": 570,
         "elo": 1000.43
       },
       {
@@ -264,8 +264,33 @@
       },
       {
         "date": "2026-06-01",
-        "rank": 434,
+        "rank": 436,
         "elo": 1016.04
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 439,
+        "elo": 1016.04
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 444,
+        "elo": 1016.04
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 442,
+        "elo": 1016.04
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 282,
+        "elo": 1033.01
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 281,
+        "elo": 1033.01
       }
     ],
     "wsw": [
@@ -523,10 +548,50 @@
         "date": "2026-06-01",
         "rank": 24,
         "elo": 1017.17
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 23,
+        "elo": 1017.17
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 22,
+        "elo": 1017.17
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 24,
+        "elo": 1017.17
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 16,
+        "elo": 1034.13
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 16,
+        "elo": 1034.13
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-10-31",
+      "weight_class": "wsw",
+      "weight_class_name": "Women's Strawweight",
+      "opponent_id": "d35298b6df168456",
+      "opponent_name": "Talita Alencar",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1016.04,
+      "p4p_after": 1033.01,
+      "p4p_delta": 16.97,
+      "div_before": 1017.17,
+      "div_after": 1034.13,
+      "div_delta": 16.96
+    },
     {
       "date": "2026-03-14",
       "weight_class": "wsw",
