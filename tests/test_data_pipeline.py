@@ -67,6 +67,40 @@ class ScraperTests(unittest.TestCase):
                 with self.assertRaises((RuntimeError, ValueError)):
                     self.scraper.run("incremental")
 
+    def test_previously_verified_unlisted_events_remain_in_the_audit(self):
+        self.scraper.completed_events["cd"] = {"date": "2020-02-08", "fight_ids": ["abc"]}
+        self.scraper.fetch = Mock(return_value=soup('''<table class="b-statistics__table-events">
+          <tr class="b-statistics__table-row"><td><a href="/event-details/ab">Event</a></td></tr>
+        </table>'''))
+        self.assertEqual(self.scraper._collect_event_urls(),
+                         [BASE_URL + "/event-details/ab", BASE_URL + "/event-details/cd"])
+
+    def test_existing_bouts_discover_cards_missing_from_the_index(self):
+        self.scraper._add_fight({
+            "fight_id": "abc", "date": "2020-02-08", "winner_id": "aa", "loser_id": "bb",
+            "result": "ud", "weight": "lhw", "championship": "none",
+        })
+        self.scraper._collect_event_urls = Mock(return_value=[BASE_URL + "/event-details/ab"])
+        pages = {
+            BASE_URL + "/event-details/ab": event(fight_row("def")),
+            BASE_URL + "/fight-details/abc": soup('<a href="/event-details/cd">Unlisted event</a>'),
+            BASE_URL + "/event-details/cd": event(fight_row("abc"), fight_row("123")),
+        }
+        self.scraper.fetch = Mock(side_effect=lambda url: pages[url])
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.scraper.run("incremental")
+        self.assertEqual(set(self.scraper.completed_events), {"ab", "cd"})
+        self.assertEqual(len(self.scraper.fights_df), 3)
+        self.assertEqual(self.scraper.fetch.call_count, 3)
+        self.assertIn("123", self.scraper.known_fight_ids)
+        self.assertEqual(self.scraper.completed_events["cd"]["fight_ids"], ["abc", "123"])
+        self.scraper._collect_event_urls.return_value = [BASE_URL + "/event-details/ab", BASE_URL + "/event-details/cd"]
+        self.scraper.fetch.reset_mock()
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.scraper.run("full")
+        self.assertEqual(self.scraper.fetch.call_count, 2)
+        self.assertIn("123", self.scraper.known_fight_ids)
+
     def test_all_supported_fight_link_formats(self):
         for attribute in ("data-href", "data-link", None):
             with self.subTest(attribute=attribute):
@@ -74,6 +108,28 @@ class ScraperTests(unittest.TestCase):
                 self.scraper._parse_event(BASE_URL + "/event-details/ab")
                 self.assertIn("abc", self.scraper.known_fight_ids)
                 self.assertEqual(self.scraper.completed_events["ab"]["fight_ids"], ["abc"])
+
+    def test_road_fighter_histories_discover_additional_unlisted_cards(self):
+        root = event(fight_row("abc"))
+        root.insert(0, soup('<span class="b-content__title-highlight">Road to UFC 4.5</span>'))
+        earlier = event(fight_row("123"))
+        earlier.insert(0, soup('<span class="b-content__title-highlight">Road to UFC 4.1</span>'))
+        history = soup('''<a href="/fight-details/abc">Bout</a>
+            <a href="/event-details/cd">Road To UFC 4.1</a>
+            <a href="/event-details/ee">Contender Series</a>''')
+        pages = {
+            BASE_URL + "/event-details/ab": root,
+            BASE_URL + "/event-details/cd": earlier,
+            BASE_URL + "/fighter-details/aa": history,
+            BASE_URL + "/fighter-details/bb": history,
+        }
+        self.scraper._collect_event_urls = Mock(return_value=[BASE_URL + "/event-details/ab"])
+        self.scraper.fetch = Mock(side_effect=lambda url: pages[url])
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.scraper.run("incremental")
+        self.assertEqual(self.scraper.known_fight_ids, {"abc", "123"})
+        self.assertEqual(set(self.scraper.completed_events), {"ab", "cd"})
+        self.assertEqual(self.scraper.fetch.call_count, 4)
 
     def test_existing_main_event_does_not_hide_missing_undercard(self):
         self.scraper.known_fight_ids.add("abc")

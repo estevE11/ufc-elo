@@ -17,6 +17,7 @@ concurrency:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   update:
@@ -55,8 +56,14 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "chore: update UFC data and site stats"
-            git push
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
+
+      - name: Request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
 
       - name: Upload scraper diagnostics
         if: always()

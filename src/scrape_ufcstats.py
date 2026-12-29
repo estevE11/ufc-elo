@@ -10,6 +10,7 @@ import logging
 import re
 import sys
 import time
+from collections import deque
 from datetime import datetime
 from pathlib import Path
 from typing import Optional
@@ -345,6 +346,18 @@ class UFCStatsScraper:
             raise ValueError(f"Event still has missing fights: {event_url}")
         event_id = extract_id(event_url, "event-details")
         self.completed_events[event_id] = {"date": event_date, "fight_ids": fight_ids}
+        heading = soup.select_one(".b-content__title-highlight") or soup.title
+        if heading and self._is_road_event(heading.get_text(" ", strip=True)):
+            self.completed_events[event_id]["road_to_ufc"] = True
+            self.completed_events[event_id]["fighter_ids"] = sorted({
+                extract_id(link["href"], "fighter-details")
+                for row in rows for link in row.select('a[href*="fighter-details/"]')
+                if extract_id(link["href"], "fighter-details")
+            })
+
+    @staticmethod
+    def _is_road_event(name: str) -> bool:
+        return bool(re.search(r"\broad\s+to\s+ufc\b", name, re.IGNORECASE))
 
     def _collect_event_urls(self) -> list[str]:
         index_url = f"{COMPLETED_EVENTS_URL}?page=all"
@@ -361,7 +374,64 @@ class UFCStatsScraper:
                     urls.append(url)
         if not urls:
             raise ValueError("No events found in the completed event index; refusing a stale update")
+        # UFCStats retains some cards at their detail URLs but omits them from the index.
+        for event_id in self.completed_events:
+            url = f"{BASE_URL}/event-details/{event_id}"
+            if url not in urls:
+                urls.append(url)
         return urls
+
+    def _discover_unlisted_events(self) -> int:
+        covered = {fight_id for event in self.completed_events.values() for fight_id in event["fight_ids"]}
+        discovered = 0
+        for fight_id in sorted(self.known_fight_ids - covered):
+            if fight_id in covered:
+                continue
+            fight_url = f"{BASE_URL}/fight-details/{fight_id}"
+            soup = self.fetch(fight_url)
+            link = soup.select_one('a[href*="event-details/"]') if soup else None
+            if not link or not link.get("href"):
+                raise ValueError(f"Cannot verify the parent event for stored bout {fight_id}")
+            event_url = urljoin(BASE_URL, link["href"])
+            self._parse_event(event_url)
+            covered.update(self.completed_events[extract_id(event_url, "event-details")]["fight_ids"])
+            if fight_id not in covered:
+                raise ValueError(f"Stored bout {fight_id} is absent from its parent event")
+            self._save_csvs()
+            discovered += 1
+            print(f"Verified an unlisted event through stored bout {fight_id}: {event_url}")
+        return discovered
+
+    def _discover_road_events(self) -> int:
+        # Road tournament cards can be absent from the event index entirely.
+        queue = deque(sorted({fighter_id for event in self.completed_events.values()
+                              if event.get("road_to_ufc") for fighter_id in event.get("fighter_ids", [])}))
+        checked_fighters: set[str] = set()
+        discovered = 0
+        while queue:
+            fighter_id = queue.popleft()
+            if fighter_id in checked_fighters:
+                continue
+            checked_fighters.add(fighter_id)
+            soup = self.fetch(f"{BASE_URL}/fighter-details/{fighter_id}")
+            if not soup or not soup.select('a[href*="fight-details/"]'):
+                raise ValueError(f"Cannot verify Road to UFC history for fighter {fighter_id}")
+            for link in soup.select('a[href*="event-details/"]'):
+                if not self._is_road_event(link.get_text(" ", strip=True)):
+                    continue
+                event_id = extract_id(link["href"], "event-details")
+                previous = self.completed_events.get(event_id)
+                if not previous or not previous.get("road_to_ufc"):
+                    event_url = urljoin(BASE_URL, link["href"])
+                    self._parse_event(event_url)
+                    self._save_csvs()
+                    discovered += 1
+                    print(f"Verified Road to UFC card through fighter history: {event_url}")
+                queue.extend(fid for fid in self.completed_events[event_id].get("fighter_ids", [])
+                             if fid not in checked_fighters)
+        if checked_fighters:
+            print(f"Verified Road to UFC histories for {len(checked_fighters)} fighters.")
+        return discovered
 
     def run(self, mode: str) -> None:
         full_scrape = mode == "full"
@@ -392,6 +462,13 @@ class UFCStatsScraper:
                 self._log_error(f"event {event_url}", exc)
                 failures.append(event_url)
 
+        if not failures:
+            try:
+                checked += self._discover_unlisted_events()
+                checked += self._discover_road_events()
+            except Exception as exc:
+                self._log_error("unlisted event verification", exc)
+                failures.append("unlisted event verification")
         self._save_csvs()
         if failures:
             raise RuntimeError(
@@ -399,7 +476,7 @@ class UFCStatsScraper:
                 f"See {self.error_log_path}"
             )
         print(
-            f"Done. Verified {len(event_urls)} events ({checked} fetched), "
+            f"Done. Verified {len(self.completed_events)} events ({checked} fetched), "
             f"added {len(self.fights_df) - initial_count} fights. "
             f"Latest stored fight: {self.fights_df['date'].max()}. "
             f"Saved {len(self.fighters_df)} fighters and {len(self.fights_df)} fights to {self.data_dir}"

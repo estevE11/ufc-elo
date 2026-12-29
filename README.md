@@ -69,6 +69,10 @@ python src/scrape_ufcstats.py --mode incremental
 
 The first run also audits historical events and records each card's complete list of bout IDs in `data/scrape_state.json`. Allow roughly 20–30 minutes for this initial audit. Later incremental runs can skip verified older cards, but never stop just because one bout is already present. Failed fetches, unexpected pages, and incomplete cards fail the command and print diagnostics instead of reporting a successful update.
 
+Existing bouts absent from the event index are checked through their individual fight pages to recover and verify the complete parent card, including Road to UFC tournament bouts. These unlisted cards remain in future audits; stored bouts are never deleted merely because the index omits them.
+
+Road to UFC participants' source histories are also checked for earlier or newer tournament cards. Newly discovered cards add their participants to the audit, so the complete connected tournament history is verified even when those cards are absent from the main index.
+
 ### Compute Elo ratings
 
 ```bash
@@ -125,6 +129,8 @@ After new fights are scraped, update only what changed:
 This verifies event coverage, updates Elo, and refreshes the site. New fights after the existing history use the incremental path. Backfilled historical fights trigger a full Elo replay and refresh every fighter profile, because the restored results can affect later opponents and ranking histories.
 
 To trigger the same pipeline on GitHub: **Actions → Update UFC data and site → Run workflow**. Choose `full` to audit every completed card again, or leave `incremental` selected for a normal update. Scraper failures stop the workflow before ratings are rebuilt or data is committed. Download `scraper-diagnostics` from the run for errors and verified event coverage.
+
+After committing updated data, the workflow explicitly requests a Pages build so the published site receives the new JSON too.
 
 The site's “Data as of” date is the latest stored fight date. Chart snapshots still use the first day of each month.
 
