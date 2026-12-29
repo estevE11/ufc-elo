@@ -2,7 +2,7 @@
   "id": "b1de86d835638319",
   "name": "Luke Riley",
   "slug": "luke-riley",
-  "last_fight_date": "2026-07-11",
+  "last_fight_date": "2026-12-05",
   "active_current_mode": true,
   "divisions": [
     "fw"
@@ -14,99 +14,173 @@
     "p4p": [
       {
         "date": "2025-11-01",
-        "rank": 380,
-        "elo": 1020.5
+        "rank": 386,
+        "elo": 1020.49
       },
       {
         "date": "2025-12-01",
-        "rank": 376,
-        "elo": 1020.5
+        "rank": 382,
+        "elo": 1020.49
       },
       {
         "date": "2026-01-01",
-        "rank": 377,
-        "elo": 1020.5
+        "rank": 383,
+        "elo": 1020.49
       },
       {
         "date": "2026-02-01",
-        "rank": 381,
-        "elo": 1020.5
+        "rank": 385,
+        "elo": 1020.49
       },
       {
         "date": "2026-03-01",
-        "rank": 269,
-        "elo": 1035.3
+        "rank": 261,
+        "elo": 1035.29
       },
       {
         "date": "2026-04-01",
-        "rank": 269,
-        "elo": 1035.3
+        "rank": 262,
+        "elo": 1035.29
       },
       {
         "date": "2026-05-01",
-        "rank": 267,
-        "elo": 1035.3
+        "rank": 261,
+        "elo": 1035.29
       },
       {
         "date": "2026-06-01",
-        "rank": 266,
-        "elo": 1035.3
+        "rank": 260,
+        "elo": 1035.29
       },
       {
         "date": "2026-07-01",
-        "rank": 175,
-        "elo": 1052.55
+        "rank": 176,
+        "elo": 1052.45
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 180,
+        "elo": 1052.45
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 181,
+        "elo": 1052.45
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 177,
+        "elo": 1052.45
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 177,
+        "elo": 1052.45
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 130,
+        "elo": 1065.87
       }
     ],
     "fw": [
       {
         "date": "2025-11-01",
-        "rank": 55,
-        "elo": 1020.44
+        "rank": 54,
+        "elo": 1020.43
       },
       {
         "date": "2025-12-01",
-        "rank": 52,
-        "elo": 1020.44
+        "rank": 51,
+        "elo": 1020.43
       },
       {
         "date": "2026-01-01",
-        "rank": 53,
-        "elo": 1020.44
+        "rank": 52,
+        "elo": 1020.43
       },
       {
         "date": "2026-02-01",
-        "rank": 52,
-        "elo": 1020.44
+        "rank": 51,
+        "elo": 1020.43
       },
       {
         "date": "2026-03-01",
         "rank": 33,
-        "elo": 1036.34
+        "elo": 1036.33
       },
       {
         "date": "2026-04-01",
-        "rank": 33,
-        "elo": 1036.34
+        "rank": 34,
+        "elo": 1036.33
       },
       {
         "date": "2026-05-01",
-        "rank": 33,
-        "elo": 1036.34
+        "rank": 34,
+        "elo": 1036.33
       },
       {
         "date": "2026-06-01",
-        "rank": 33,
-        "elo": 1036.34
+        "rank": 34,
+        "elo": 1036.33
       },
       {
         "date": "2026-07-01",
-        "rank": 22,
-        "elo": 1052.99
+        "rank": 21,
+        "elo": 1052.9
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 21,
+        "elo": 1052.9
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 21,
+        "elo": 1052.9
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 21,
+        "elo": 1052.9
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 21,
+        "elo": 1052.9
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 17,
+        "elo": 1066.36
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "f2f140ce7532e327",
+      "opponent_name": "Gabriel Santos",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1052.45,
+      "p4p_after": 1065.87,
+      "p4p_delta": 13.42,
+      "div_before": 1052.9,
+      "div_after": 1066.36,
+      "div_delta": 13.46,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1052.450750153167,
+        "loser_p4p": 995.8059077985446,
+        "winner_div": 1052.9002189249907,
+        "loser_div": 997.3560871818764
+      }
+    },
     {
       "date": "2026-07-11",
       "weight_class": "fw",
@@ -115,12 +189,21 @@
       "opponent_name": "Kai Kamaka III",
       "result": "ko/tko",
       "outcome": "W",
-      "p4p_before": 1035.3,
-      "p4p_after": 1052.55,
-      "p4p_delta": 17.25,
-      "div_before": 1036.34,
-      "div_after": 1052.99,
-      "div_delta": 16.65
+      "p4p_before": 1035.29,
+      "p4p_after": 1052.45,
+      "p4p_delta": 17.16,
+      "div_before": 1036.33,
+      "div_after": 1052.9,
+      "div_delta": 16.57,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1035.2884405535585,
+        "loser_p4p": 973.8946700378006,
+        "winner_div": 1036.3327569241662,
+        "loser_div": 964.6331965530117
+      }
     },
     {
       "date": "2026-03-21",
@@ -130,12 +213,21 @@
       "opponent_name": "Michael Aswell Jr.",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1020.5,
-      "p4p_after": 1035.3,
+      "p4p_before": 1020.49,
+      "p4p_after": 1035.29,
       "p4p_delta": 14.8,
-      "div_before": 1020.44,
-      "div_after": 1036.34,
-      "div_delta": 15.9
+      "div_before": 1020.43,
+      "div_after": 1036.33,
+      "div_delta": 15.9,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1020.4948468796349,
+        "loser_p4p": 994.2482515095835,
+        "winner_div": 1020.4348444439939,
+        "loser_div": 1018.2180120343407
+      }
     },
     {
       "date": "2025-11-22",
@@ -146,11 +238,20 @@
       "result": "ko/tko",
       "outcome": "W",
       "p4p_before": 1000.0,
-      "p4p_after": 1020.5,
-      "p4p_delta": 20.5,
+      "p4p_after": 1020.49,
+      "p4p_delta": 20.49,
       "div_before": 1000.0,
-      "div_after": 1020.44,
-      "div_delta": 20.44
+      "div_after": 1020.43,
+      "div_delta": 20.43,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 994.902468247976,
+        "winner_div": 1000.0,
+        "loser_div": 993.8999485437432
+      }
     }
   ]
 }

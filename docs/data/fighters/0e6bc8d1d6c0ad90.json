@@ -2,7 +2,7 @@
   "id": "0e6bc8d1d6c0ad90",
   "name": "Abdul Hussein",
   "slug": "abdul-hussein",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-12-05",
   "active_current_mode": true,
   "divisions": [
     "bw"
@@ -14,19 +14,93 @@
     "p4p": [
       {
         "date": "2026-07-01",
-        "rank": 465,
-        "elo": 1014.24
+        "rank": 474,
+        "elo": 1014.22
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 485,
+        "elo": 1014.22
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 485,
+        "elo": 1014.22
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 484,
+        "elo": 1014.22
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 479,
+        "elo": 1014.22
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 303,
+        "elo": 1030.22
       }
     ],
     "bw": [
       {
         "date": "2026-07-01",
+        "rank": 64,
+        "elo": 1014.66
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 67,
+        "elo": 1014.66
+      },
+      {
+        "date": "2026-09-01",
         "rank": 68,
-        "elo": 1014.67
+        "elo": 1014.66
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 71,
+        "elo": 1014.66
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 70,
+        "elo": 1014.66
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 47,
+        "elo": 1030.64
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "ec3bd30378d63dd1",
+      "opponent_name": "Hecher Sosa",
+      "result": "ud",
+      "outcome": "W",
+      "p4p_before": 1014.22,
+      "p4p_after": 1030.22,
+      "p4p_delta": 16.0,
+      "div_before": 1014.66,
+      "div_after": 1030.64,
+      "div_delta": 15.98,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1014.2182340863986,
+        "loser_p4p": 1014.3098410231703,
+        "winner_div": 1014.660609349177,
+        "loser_div": 1014.2966360197818
+      }
+    },
     {
       "date": "2026-07-25",
       "weight_class": "bw",
@@ -36,11 +110,20 @@
       "result": "sub",
       "outcome": "W",
       "p4p_before": 1000.0,
-      "p4p_after": 1014.24,
-      "p4p_delta": 14.24,
+      "p4p_after": 1014.22,
+      "p4p_delta": 14.22,
       "div_before": 1000.0,
-      "div_after": 1014.67,
-      "div_delta": 14.67
+      "div_after": 1014.66,
+      "div_delta": 14.66,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 886.1536826944134,
+        "winner_div": 1000.0,
+        "loser_div": 894.3057013957322
+      }
     }
   ]
 }

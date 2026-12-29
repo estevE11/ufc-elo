@@ -14,14 +14,54 @@
     "p4p": [
       {
         "date": "2026-08-01",
-        "rank": 1448,
-        "elo": 965.99
+        "rank": 1440,
+        "elo": 966.01
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1452,
+        "elo": 966.01
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1457,
+        "elo": 966.01
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1462,
+        "elo": 966.01
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 1464,
+        "elo": 966.01
       }
     ],
     "catch": [
       {
         "date": "2026-08-01",
-        "rank": 146,
+        "rank": 145,
+        "elo": 967.29
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 145,
+        "elo": 967.29
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 145,
+        "elo": 967.29
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 147,
+        "elo": 967.29
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 149,
         "elo": 967.29
       }
     ]
@@ -36,11 +76,20 @@
       "result": "sub",
       "outcome": "L",
       "p4p_before": 1000.0,
-      "p4p_after": 965.99,
-      "p4p_delta": -34.01,
+      "p4p_after": 966.01,
+      "p4p_delta": -33.99,
       "div_before": 1000.0,
       "div_after": 967.29,
-      "div_delta": -32.71
+      "div_delta": -32.71,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 968.8104600607268,
+        "loser_p4p": 1000.0,
+        "winner_div": 983.2,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

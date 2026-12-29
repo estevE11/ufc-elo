@@ -14,79 +14,84 @@
     "p4p": [
       {
         "date": "2025-10-01",
-        "rank": 359,
+        "rank": 365,
         "elo": 1020.81
       },
       {
         "date": "2025-11-01",
-        "rank": 356,
+        "rank": 360,
         "elo": 1020.81
       },
       {
         "date": "2025-12-01",
-        "rank": 594,
-        "elo": 998.38
+        "rank": 600,
+        "elo": 998.36
       },
       {
         "date": "2026-01-01",
-        "rank": 593,
-        "elo": 998.38
+        "rank": 600,
+        "elo": 998.36
       },
       {
         "date": "2026-02-01",
-        "rank": 602,
-        "elo": 998.38
+        "rank": 608,
+        "elo": 998.36
       },
       {
         "date": "2026-03-01",
-        "rank": 602,
-        "elo": 998.38
+        "rank": 609,
+        "elo": 998.36
       },
       {
         "date": "2026-04-01",
-        "rank": 448,
-        "elo": 1014.54
+        "rank": 457,
+        "elo": 1014.51
       },
       {
         "date": "2026-05-01",
-        "rank": 453,
-        "elo": 1014.54
+        "rank": 465,
+        "elo": 1014.51
       },
       {
         "date": "2026-06-01",
-        "rank": 454,
-        "elo": 1014.54
+        "rank": 466,
+        "elo": 1014.51
       },
       {
         "date": "2026-07-01",
-        "rank": 459,
-        "elo": 1014.54
+        "rank": 469,
+        "elo": 1014.51
       },
       {
         "date": "2026-08-01",
-        "rank": 469,
-        "elo": 1014.54
+        "rank": 480,
+        "elo": 1014.51
       },
       {
         "date": "2026-09-01",
-        "rank": 471,
-        "elo": 1014.54
+        "rank": 479,
+        "elo": 1014.51
       },
       {
         "date": "2026-10-01",
-        "rank": 931,
-        "elo": 979.38
+        "rank": 927,
+        "elo": 979.3
       },
       {
         "date": "2026-11-01",
-        "rank": 933,
-        "elo": 979.38
+        "rank": 930,
+        "elo": 979.3
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 928,
+        "elo": 979.3
       }
     ],
     "wbw": [
       {
         "date": "2025-10-01",
-        "rank": 16,
+        "rank": 15,
         "elo": 1020.79
       },
       {
@@ -117,41 +122,46 @@
       {
         "date": "2026-04-01",
         "rank": 26,
-        "elo": 1014.15
+        "elo": 1014.14
       },
       {
         "date": "2026-05-01",
-        "rank": 26,
-        "elo": 1014.15
+        "rank": 27,
+        "elo": 1014.14
       },
       {
         "date": "2026-06-01",
-        "rank": 25,
-        "elo": 1014.15
+        "rank": 26,
+        "elo": 1014.14
       },
       {
         "date": "2026-07-01",
-        "rank": 25,
-        "elo": 1014.15
+        "rank": 26,
+        "elo": 1014.14
       },
       {
         "date": "2026-08-01",
-        "rank": 26,
-        "elo": 1014.15
+        "rank": 27,
+        "elo": 1014.14
       },
       {
         "date": "2026-09-01",
-        "rank": 25,
-        "elo": 1014.15
+        "rank": 26,
+        "elo": 1014.14
       },
       {
         "date": "2026-10-01",
-        "rank": 37,
+        "rank": 38,
         "elo": 979.68
       },
       {
         "date": "2026-11-01",
-        "rank": 37,
+        "rank": 38,
+        "elo": 979.68
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 38,
         "elo": 979.68
       }
     ]
@@ -165,12 +175,21 @@
       "opponent_name": "Chelsea Chandler",
       "result": "sub",
       "outcome": "L",
-      "p4p_before": 1014.54,
-      "p4p_after": 979.38,
-      "p4p_delta": -35.16,
-      "div_before": 1014.15,
+      "p4p_before": 1014.51,
+      "p4p_after": 979.3,
+      "p4p_delta": -35.21,
+      "div_before": 1014.14,
       "div_after": 979.68,
-      "div_delta": -34.47
+      "div_delta": -34.46,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 969.5608599610761,
+        "loser_p4p": 1014.5141989839584,
+        "winner_div": 977.7394998671027,
+        "loser_div": 1014.1405873201288
+      }
     },
     {
       "date": "2026-04-18",
@@ -180,12 +199,21 @@
       "opponent_name": "Daria Zhelezniakova",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 998.38,
-      "p4p_after": 1014.54,
-      "p4p_delta": 16.16,
+      "p4p_before": 998.36,
+      "p4p_after": 1014.51,
+      "p4p_delta": 16.15,
       "div_before": 997.84,
-      "div_after": 1014.15,
-      "div_delta": 16.31
+      "div_after": 1014.14,
+      "div_delta": 16.3,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 998.3552794880403,
+        "loser_p4p": 1001.8062859833483,
+        "winner_div": 997.8364819248536,
+        "loser_div": 1004.4408420315482
+      }
     },
     {
       "date": "2025-12-13",
@@ -196,11 +224,20 @@
       "result": "ud",
       "outcome": "L",
       "p4p_before": 1020.81,
-      "p4p_after": 998.38,
-      "p4p_delta": -22.43,
+      "p4p_after": 998.36,
+      "p4p_delta": -22.45,
       "div_before": 1020.79,
       "div_after": 997.84,
-      "div_delta": -22.95
+      "div_delta": -22.95,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1043.1954360839884,
+        "loser_p4p": 1020.811164671316,
+        "winner_div": 1035.973103647482,
+        "loser_div": 1020.788214305245
+      }
     },
     {
       "date": "2025-10-18",
@@ -215,7 +252,16 @@
       "p4p_delta": 20.81,
       "div_before": 1000.0,
       "div_after": 1020.79,
-      "div_delta": 20.79
+      "div_delta": 20.79,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.1864906004015,
+        "winner_div": 1000.0,
+        "loser_div": 999.8031360482579
+      }
     }
   ]
 }

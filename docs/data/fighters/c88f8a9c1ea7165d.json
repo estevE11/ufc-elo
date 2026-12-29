@@ -14,22 +14,22 @@
     "p4p": [
       {
         "date": "2026-06-01",
-        "rank": 453,
+        "rank": 464,
         "elo": 1014.57
       },
       {
         "date": "2026-07-01",
-        "rank": 458,
-        "elo": 1014.57
-      },
-      {
-        "date": "2026-08-01",
         "rank": 468,
         "elo": 1014.57
       },
       {
+        "date": "2026-08-01",
+        "rank": 479,
+        "elo": 1014.57
+      },
+      {
         "date": "2026-09-01",
-        "rank": 470,
+        "rank": 478,
         "elo": 1014.57
       },
       {
@@ -39,7 +39,12 @@
       },
       {
         "date": "2026-11-01",
-        "rank": 837,
+        "rank": 836,
+        "elo": 984.57
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 834,
         "elo": 984.57
       }
     ],
@@ -51,28 +56,33 @@
       },
       {
         "date": "2026-07-01",
-        "rank": 94,
+        "rank": 93,
         "elo": 1016.0
       },
       {
         "date": "2026-08-01",
-        "rank": 96,
+        "rank": 95,
         "elo": 1016.0
       },
       {
         "date": "2026-09-01",
-        "rank": 97,
+        "rank": 96,
         "elo": 1016.0
       },
       {
         "date": "2026-10-01",
-        "rank": 192,
-        "elo": 985.87
+        "rank": 191,
+        "elo": 985.88
       },
       {
         "date": "2026-11-01",
-        "rank": 191,
-        "elo": 985.87
+        "rank": 190,
+        "elo": 985.88
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 190,
+        "elo": 985.88
       }
     ]
   },
@@ -89,8 +99,17 @@
       "p4p_after": 984.57,
       "p4p_delta": -30.0,
       "div_before": 1016.0,
-      "div_after": 985.87,
-      "div_delta": -30.13
+      "div_after": 985.88,
+      "div_delta": -30.12,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1027.9867658263272,
+        "loser_p4p": 1014.567036727345,
+        "winner_div": 1027.9865103390428,
+        "loser_div": 1016.0
+      }
     },
     {
       "date": "2026-06-27",
@@ -105,7 +124,16 @@
       "p4p_delta": 14.57,
       "div_before": 1000.0,
       "div_after": 1016.0,
-      "div_delta": 16.0
+      "div_delta": 16.0,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 968.8,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

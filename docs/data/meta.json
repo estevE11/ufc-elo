@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-29T02:05:49Z",
-  "reference_date": "2026-11-01",
-  "fighter_count": 2784,
-  "fight_count": 8906,
+  "generated_at": "2026-12-29T03:02:40Z",
+  "reference_date": "2026-12-01",
+  "latest_fight_date": "2026-12-12",
+  "fighter_count": 2794,
+  "fight_count": 9050,
   "top_n": 10,
   "inactivity_years_current_mode": 2,
   "divisions": [
@@ -75,6 +76,16 @@
   "model": {
     "STARTING_ELO": 1000,
     "BASE_K_FACTOR": 32,
-    "LOSS_MULTIPLIER": 1.5
+    "LOSS_MULTIPLIER": 1.5,
+    "RESULT_MULTIPLIERS": {
+      "ko/tko": 1.3,
+      "sub": 1.3,
+      "ud": 1.0,
+      "sd": 0.7,
+      "md": 0.8,
+      "dq": 1.0,
+      "draw": 0.5,
+      "nc": 0.0
+    }
   }
 }

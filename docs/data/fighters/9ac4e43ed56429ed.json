@@ -14,24 +14,64 @@
     "p4p": [
       {
         "date": "2026-07-01",
-        "rank": 1392,
+        "rank": 1387,
         "elo": 966.89
       },
       {
         "date": "2026-08-01",
-        "rank": 2151,
+        "rank": 2143,
+        "elo": 938.65
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2156,
+        "elo": 938.65
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2163,
+        "elo": 938.65
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2169,
+        "elo": 938.65
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 2174,
         "elo": 938.65
       }
     ],
     "lhw": [
       {
         "date": "2026-07-01",
-        "rank": 168,
+        "rank": 166,
         "elo": 968.8
       },
       {
         "date": "2026-08-01",
-        "rank": 257,
+        "rank": 258,
+        "elo": 940.39
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 261,
+        "elo": 940.39
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 261,
+        "elo": 940.39
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 262,
+        "elo": 940.39
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 265,
         "elo": 940.39
       }
     ]
@@ -50,7 +90,16 @@
       "p4p_delta": -28.24,
       "div_before": 968.8,
       "div_after": 940.39,
-      "div_delta": -28.41
+      "div_delta": -28.41,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 966.8884307082852,
+        "winner_div": 1000.0,
+        "loser_div": 968.8
+      }
     },
     {
       "date": "2026-07-18",
@@ -65,7 +114,16 @@
       "p4p_delta": -33.11,
       "div_before": 1000.0,
       "div_after": 968.8,
-      "div_delta": -31.2
+      "div_delta": -31.2,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 978.6865353307832,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

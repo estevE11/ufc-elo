@@ -16,67 +16,82 @@
     "p4p": [
       {
         "date": "2026-07-01",
-        "rank": 451,
+        "rank": 460,
         "elo": 1015.23
       },
       {
         "date": "2026-08-01",
-        "rank": 461,
+        "rank": 471,
         "elo": 1015.23
       },
       {
         "date": "2026-09-01",
-        "rank": 463,
+        "rank": 469,
         "elo": 1015.23
       },
       {
         "date": "2026-10-01",
-        "rank": 293,
-        "elo": 1031.53
+        "rank": 289,
+        "elo": 1031.55
       },
       {
         "date": "2026-11-01",
-        "rank": 294,
-        "elo": 1031.53
+        "rank": 290,
+        "elo": 1031.55
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 291,
+        "elo": 1031.55
       }
     ],
     "mw": [
       {
         "date": "2026-10-01",
-        "rank": 88,
-        "elo": 1017.02
+        "rank": 87,
+        "elo": 1017.06
       },
       {
         "date": "2026-11-01",
-        "rank": 88,
-        "elo": 1017.02
+        "rank": 87,
+        "elo": 1017.06
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 87,
+        "elo": 1017.06
       }
     ],
     "ww": [
       {
         "date": "2026-07-01",
-        "rank": 96,
-        "elo": 1015.23
+        "rank": 97,
+        "elo": 1015.22
       },
       {
         "date": "2026-08-01",
-        "rank": 99,
-        "elo": 1015.23
+        "rank": 100,
+        "elo": 1015.22
       },
       {
         "date": "2026-09-01",
-        "rank": 100,
-        "elo": 1015.23
+        "rank": 101,
+        "elo": 1015.22
       },
       {
         "date": "2026-10-01",
         "rank": 99,
-        "elo": 1015.23
+        "elo": 1015.22
       },
       {
         "date": "2026-11-01",
+        "rank": 99,
+        "elo": 1015.22
+      },
+      {
+        "date": "2026-12-01",
         "rank": 98,
-        "elo": 1015.23
+        "elo": 1015.22
       }
     ]
   },
@@ -90,11 +105,20 @@
       "result": "ud",
       "outcome": "W",
       "p4p_before": 1015.23,
-      "p4p_after": 1031.53,
-      "p4p_delta": 16.3,
+      "p4p_after": 1031.55,
+      "p4p_delta": 16.32,
       "div_before": 1000.0,
-      "div_after": 1017.02,
-      "div_delta": 17.02
+      "div_after": 1017.06,
+      "div_delta": 17.06,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1015.2286646057728,
+        "loser_p4p": 1022.2746616072033,
+        "winner_div": 1000.0,
+        "loser_div": 1023.0755232273972
+      }
     },
     {
       "date": "2026-07-25",
@@ -108,8 +132,17 @@
       "p4p_after": 1015.23,
       "p4p_delta": 15.23,
       "div_before": 1000.0,
-      "div_after": 1015.23,
-      "div_delta": 15.23
+      "div_after": 1015.22,
+      "div_delta": 15.22,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 983.23767114263,
+        "winner_div": 1000.0,
+        "loser_div": 983.1314820018727
+      }
     }
   ]
 }

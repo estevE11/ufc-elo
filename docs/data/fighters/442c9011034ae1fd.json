@@ -2,7 +2,7 @@
   "id": "442c9011034ae1fd",
   "name": "Ian Machado Garry",
   "slug": "ian-machado-garry",
-  "last_fight_date": "2026-08-15",
+  "last_fight_date": "2026-12-05",
   "active_current_mode": true,
   "divisions": [
     "ww"
@@ -14,589 +14,653 @@
     "p4p": [
       {
         "date": "2021-11-01",
-        "rank": 355,
-        "elo": 1017.64
+        "rank": 351,
+        "elo": 1017.63
       },
       {
         "date": "2021-12-01",
-        "rank": 350,
-        "elo": 1017.64
+        "rank": 353,
+        "elo": 1017.63
       },
       {
         "date": "2022-01-01",
-        "rank": 354,
-        "elo": 1017.64
+        "rank": 358,
+        "elo": 1017.63
       },
       {
         "date": "2022-02-01",
-        "rank": 361,
-        "elo": 1017.64
+        "rank": 363,
+        "elo": 1017.63
       },
       {
         "date": "2022-03-01",
-        "rank": 358,
-        "elo": 1017.64
+        "rank": 362,
+        "elo": 1017.63
       },
       {
         "date": "2022-04-01",
-        "rank": 244,
-        "elo": 1031.62
+        "rank": 240,
+        "elo": 1031.61
       },
       {
         "date": "2022-05-01",
         "rank": 243,
-        "elo": 1031.62
+        "elo": 1031.61
       },
       {
         "date": "2022-06-01",
         "rank": 245,
-        "elo": 1031.62
+        "elo": 1031.61
       },
       {
         "date": "2022-07-01",
-        "rank": 169,
-        "elo": 1046.82
+        "rank": 164,
+        "elo": 1046.87
       },
       {
         "date": "2022-08-01",
-        "rank": 173,
-        "elo": 1046.82
+        "rank": 167,
+        "elo": 1046.87
       },
       {
         "date": "2022-09-01",
-        "rank": 172,
-        "elo": 1046.82
+        "rank": 166,
+        "elo": 1046.87
       },
       {
         "date": "2022-10-01",
-        "rank": 170,
-        "elo": 1046.82
+        "rank": 165,
+        "elo": 1046.87
       },
       {
         "date": "2022-11-01",
-        "rank": 168,
-        "elo": 1046.82
+        "rank": 165,
+        "elo": 1046.87
       },
       {
         "date": "2022-12-01",
-        "rank": 170,
-        "elo": 1046.82
+        "rank": 168,
+        "elo": 1046.87
       },
       {
         "date": "2023-01-01",
-        "rank": 168,
-        "elo": 1046.82
+        "rank": 167,
+        "elo": 1046.87
       },
       {
         "date": "2023-02-01",
-        "rank": 170,
-        "elo": 1046.82
+        "rank": 168,
+        "elo": 1046.87
       },
       {
         "date": "2023-03-01",
-        "rank": 113,
-        "elo": 1064.09
+        "rank": 109,
+        "elo": 1065.12
       },
       {
         "date": "2023-04-01",
-        "rank": 110,
-        "elo": 1064.09
+        "rank": 106,
+        "elo": 1065.12
       },
       {
         "date": "2023-05-01",
-        "rank": 62,
-        "elo": 1083.32
+        "rank": 60,
+        "elo": 1085.04
       },
       {
         "date": "2023-06-01",
-        "rank": 64,
-        "elo": 1083.32
+        "rank": 60,
+        "elo": 1085.04
       },
       {
         "date": "2023-07-01",
-        "rank": 66,
-        "elo": 1083.32
+        "rank": 62,
+        "elo": 1085.04
       },
       {
         "date": "2023-08-01",
-        "rank": 43,
-        "elo": 1098.13
+        "rank": 47,
+        "elo": 1099.87
       },
       {
         "date": "2023-09-01",
-        "rank": 47,
-        "elo": 1098.13
+        "rank": 48,
+        "elo": 1099.87
       },
       {
         "date": "2023-10-01",
         "rank": 47,
-        "elo": 1098.13
+        "elo": 1099.87
       },
       {
         "date": "2023-11-01",
-        "rank": 50,
-        "elo": 1098.13
+        "rank": 49,
+        "elo": 1099.87
       },
       {
         "date": "2023-12-01",
         "rank": 51,
-        "elo": 1098.13
+        "elo": 1099.87
       },
       {
         "date": "2024-01-01",
-        "rank": 49,
-        "elo": 1098.13
+        "rank": 50,
+        "elo": 1099.87
       },
       {
         "date": "2024-02-01",
         "rank": 35,
-        "elo": 1107.3
+        "elo": 1109.37
       },
       {
         "date": "2024-03-01",
         "rank": 37,
-        "elo": 1107.3
+        "elo": 1109.37
       },
       {
         "date": "2024-04-01",
-        "rank": 39,
-        "elo": 1107.3
+        "rank": 40,
+        "elo": 1109.37
       },
       {
         "date": "2024-05-01",
-        "rank": 39,
-        "elo": 1107.3
+        "rank": 41,
+        "elo": 1109.37
       },
       {
         "date": "2024-06-01",
-        "rank": 29,
-        "elo": 1119.27
+        "rank": 28,
+        "elo": 1121.24
       },
       {
         "date": "2024-07-01",
-        "rank": 30,
-        "elo": 1119.27
+        "rank": 29,
+        "elo": 1121.24
       },
       {
         "date": "2024-08-01",
-        "rank": 29,
-        "elo": 1119.27
+        "rank": 30,
+        "elo": 1121.24
       },
       {
         "date": "2024-09-01",
-        "rank": 28,
-        "elo": 1119.27
+        "rank": 30,
+        "elo": 1121.24
       },
       {
         "date": "2024-10-01",
-        "rank": 26,
-        "elo": 1119.27
+        "rank": 29,
+        "elo": 1121.24
       },
       {
         "date": "2024-11-01",
-        "rank": 26,
-        "elo": 1119.27
+        "rank": 28,
+        "elo": 1121.24
       },
       {
         "date": "2024-12-01",
-        "rank": 57,
-        "elo": 1095.68
+        "rank": 53,
+        "elo": 1097.58
       },
       {
         "date": "2025-01-01",
-        "rank": 57,
-        "elo": 1095.68
+        "rank": 53,
+        "elo": 1097.58
       },
       {
         "date": "2025-02-01",
-        "rank": 57,
-        "elo": 1095.68
+        "rank": 53,
+        "elo": 1097.58
       },
       {
         "date": "2025-03-01",
-        "rank": 59,
-        "elo": 1095.68
+        "rank": 55,
+        "elo": 1097.58
       },
       {
         "date": "2025-04-01",
-        "rank": 38,
-        "elo": 1110.96
+        "rank": 39,
+        "elo": 1112.8
       },
       {
         "date": "2025-05-01",
-        "rank": 37,
-        "elo": 1110.96
+        "rank": 38,
+        "elo": 1112.8
       },
       {
         "date": "2025-06-01",
-        "rank": 36,
-        "elo": 1110.96
+        "rank": 37,
+        "elo": 1112.8
       },
       {
         "date": "2025-07-01",
-        "rank": 36,
-        "elo": 1110.96
+        "rank": 37,
+        "elo": 1112.8
       },
       {
         "date": "2025-08-01",
-        "rank": 37,
-        "elo": 1110.96
+        "rank": 38,
+        "elo": 1112.8
       },
       {
         "date": "2025-09-01",
-        "rank": 39,
-        "elo": 1110.96
+        "rank": 40,
+        "elo": 1112.8
       },
       {
         "date": "2025-10-01",
-        "rank": 40,
-        "elo": 1110.96
+        "rank": 41,
+        "elo": 1112.8
       },
       {
         "date": "2025-11-01",
-        "rank": 23,
-        "elo": 1128.5
+        "rank": 27,
+        "elo": 1130.3
       },
       {
         "date": "2025-12-01",
-        "rank": 22,
-        "elo": 1128.5
+        "rank": 25,
+        "elo": 1130.3
       },
       {
         "date": "2026-01-01",
-        "rank": 23,
-        "elo": 1128.5
+        "rank": 25,
+        "elo": 1130.3
       },
       {
         "date": "2026-02-01",
-        "rank": 23,
-        "elo": 1128.5
+        "rank": 25,
+        "elo": 1130.3
       },
       {
         "date": "2026-03-01",
-        "rank": 22,
-        "elo": 1128.5
+        "rank": 24,
+        "elo": 1130.3
       },
       {
         "date": "2026-04-01",
-        "rank": 23,
-        "elo": 1128.5
+        "rank": 25,
+        "elo": 1130.3
       },
       {
         "date": "2026-05-01",
-        "rank": 24,
-        "elo": 1128.5
+        "rank": 25,
+        "elo": 1130.3
       },
       {
         "date": "2026-06-01",
         "rank": 24,
-        "elo": 1128.5
+        "elo": 1130.3
       },
       {
         "date": "2026-07-01",
         "rank": 25,
-        "elo": 1128.5
+        "elo": 1130.3
       },
       {
         "date": "2026-08-01",
         "rank": 41,
-        "elo": 1112.7
+        "elo": 1114.54
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 41,
+        "elo": 1114.54
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 41,
+        "elo": 1114.54
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 41,
+        "elo": 1114.54
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 27,
+        "elo": 1131.45
       }
     ],
     "ww": [
       {
         "date": "2021-11-01",
-        "rank": 68,
-        "elo": 1018.94
+        "rank": 70,
+        "elo": 1018.93
       },
       {
         "date": "2021-12-01",
-        "rank": 67,
-        "elo": 1018.94
+        "rank": 69,
+        "elo": 1018.93
       },
       {
         "date": "2022-01-01",
-        "rank": 69,
-        "elo": 1018.94
+        "rank": 71,
+        "elo": 1018.93
       },
       {
         "date": "2022-02-01",
-        "rank": 68,
-        "elo": 1018.94
+        "rank": 70,
+        "elo": 1018.93
       },
       {
         "date": "2022-03-01",
-        "rank": 68,
-        "elo": 1018.94
+        "rank": 70,
+        "elo": 1018.93
       },
       {
         "date": "2022-04-01",
-        "rank": 49,
-        "elo": 1032.86
+        "rank": 47,
+        "elo": 1032.85
       },
       {
         "date": "2022-05-01",
-        "rank": 48,
-        "elo": 1032.86
+        "rank": 47,
+        "elo": 1032.85
       },
       {
         "date": "2022-06-01",
         "rank": 50,
-        "elo": 1032.86
+        "elo": 1032.85
       },
       {
         "date": "2022-07-01",
         "rank": 30,
-        "elo": 1048.01
+        "elo": 1048.06
       },
       {
         "date": "2022-08-01",
-        "rank": 31,
-        "elo": 1048.01
+        "rank": 30,
+        "elo": 1048.06
       },
       {
         "date": "2022-09-01",
-        "rank": 31,
-        "elo": 1048.01
+        "rank": 30,
+        "elo": 1048.06
       },
       {
         "date": "2022-10-01",
         "rank": 30,
-        "elo": 1048.01
+        "elo": 1048.06
       },
       {
         "date": "2022-11-01",
         "rank": 30,
-        "elo": 1048.01
+        "elo": 1048.06
       },
       {
         "date": "2022-12-01",
         "rank": 31,
-        "elo": 1048.01
+        "elo": 1048.06
       },
       {
         "date": "2023-01-01",
         "rank": 30,
-        "elo": 1048.01
+        "elo": 1048.06
       },
       {
         "date": "2023-02-01",
         "rank": 29,
-        "elo": 1048.01
+        "elo": 1048.06
       },
       {
         "date": "2023-03-01",
-        "rank": 15,
-        "elo": 1065.22
+        "rank": 13,
+        "elo": 1066.35
       },
       {
         "date": "2023-04-01",
-        "rank": 16,
-        "elo": 1065.22
+        "rank": 14,
+        "elo": 1066.35
       },
       {
         "date": "2023-05-01",
-        "rank": 10,
-        "elo": 1083.57
+        "rank": 9,
+        "elo": 1085.42
       },
       {
         "date": "2023-06-01",
-        "rank": 10,
-        "elo": 1083.57
+        "rank": 9,
+        "elo": 1085.42
       },
       {
         "date": "2023-07-01",
-        "rank": 11,
-        "elo": 1083.57
+        "rank": 10,
+        "elo": 1085.42
       },
       {
         "date": "2023-08-01",
-        "rank": 9,
-        "elo": 1098.13
+        "rank": 8,
+        "elo": 1099.98
       },
       {
         "date": "2023-09-01",
-        "rank": 9,
-        "elo": 1098.13
+        "rank": 8,
+        "elo": 1099.98
       },
       {
         "date": "2023-10-01",
         "rank": 8,
-        "elo": 1098.13
+        "elo": 1099.98
       },
       {
         "date": "2023-11-01",
         "rank": 8,
-        "elo": 1098.13
+        "elo": 1099.98
       },
       {
         "date": "2023-12-01",
-        "rank": 8,
-        "elo": 1098.13
+        "rank": 7,
+        "elo": 1099.98
       },
       {
         "date": "2024-01-01",
-        "rank": 8,
-        "elo": 1098.13
+        "rank": 7,
+        "elo": 1099.98
       },
       {
         "date": "2024-02-01",
-        "rank": 8,
-        "elo": 1107.27
+        "rank": 6,
+        "elo": 1109.44
       },
       {
         "date": "2024-03-01",
-        "rank": 8,
-        "elo": 1107.27
+        "rank": 7,
+        "elo": 1109.44
       },
       {
         "date": "2024-04-01",
-        "rank": 8,
-        "elo": 1107.27
+        "rank": 7,
+        "elo": 1109.44
       },
       {
         "date": "2024-05-01",
-        "rank": 8,
-        "elo": 1107.27
+        "rank": 7,
+        "elo": 1109.44
       },
       {
         "date": "2024-06-01",
-        "rank": 7,
-        "elo": 1119.23
+        "rank": 6,
+        "elo": 1121.3
       },
       {
         "date": "2024-07-01",
-        "rank": 7,
-        "elo": 1119.23
+        "rank": 6,
+        "elo": 1121.3
       },
       {
         "date": "2024-08-01",
-        "rank": 7,
-        "elo": 1119.23
+        "rank": 6,
+        "elo": 1121.3
       },
       {
         "date": "2024-09-01",
-        "rank": 7,
-        "elo": 1119.23
+        "rank": 6,
+        "elo": 1121.3
       },
       {
         "date": "2024-10-01",
-        "rank": 7,
-        "elo": 1119.23
+        "rank": 6,
+        "elo": 1121.3
       },
       {
         "date": "2024-11-01",
-        "rank": 7,
-        "elo": 1119.23
+        "rank": 6,
+        "elo": 1121.3
       },
       {
         "date": "2024-12-01",
-        "rank": 9,
-        "elo": 1095.34
+        "rank": 8,
+        "elo": 1097.32
       },
       {
         "date": "2025-01-01",
-        "rank": 9,
-        "elo": 1095.34
+        "rank": 8,
+        "elo": 1097.32
       },
       {
         "date": "2025-02-01",
-        "rank": 9,
-        "elo": 1095.34
+        "rank": 8,
+        "elo": 1097.32
       },
       {
         "date": "2025-03-01",
-        "rank": 10,
-        "elo": 1095.34
+        "rank": 9,
+        "elo": 1097.32
       },
       {
         "date": "2025-04-01",
-        "rank": 8,
-        "elo": 1110.69
+        "rank": 9,
+        "elo": 1112.59
       },
       {
         "date": "2025-05-01",
-        "rank": 8,
-        "elo": 1110.69
+        "rank": 9,
+        "elo": 1112.59
       },
       {
         "date": "2025-06-01",
-        "rank": 7,
-        "elo": 1110.69
+        "rank": 8,
+        "elo": 1112.59
       },
       {
         "date": "2025-07-01",
-        "rank": 7,
-        "elo": 1110.69
+        "rank": 8,
+        "elo": 1112.59
       },
       {
         "date": "2025-08-01",
-        "rank": 7,
-        "elo": 1110.69
+        "rank": 8,
+        "elo": 1112.59
       },
       {
         "date": "2025-09-01",
-        "rank": 7,
-        "elo": 1110.69
+        "rank": 8,
+        "elo": 1112.59
       },
       {
         "date": "2025-10-01",
-        "rank": 7,
-        "elo": 1110.69
+        "rank": 8,
+        "elo": 1112.59
       },
       {
         "date": "2025-11-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2025-12-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-01-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-02-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-03-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-04-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-05-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-06-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-07-01",
         "rank": 4,
-        "elo": 1128.16
+        "elo": 1130.01
       },
       {
         "date": "2026-08-01",
         "rank": 7,
-        "elo": 1103.15
+        "elo": 1104.95
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 7,
+        "elo": 1104.95
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 8,
+        "elo": 1104.95
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 8,
+        "elo": 1104.95
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 7,
+        "elo": 1122.13
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "ww",
+      "weight_class_name": "Welterweight",
+      "opponent_id": "f139d6836efd43dd",
+      "opponent_name": "Yaroslav Amosov",
+      "result": "ko/tko",
+      "outcome": "W",
+      "p4p_before": 1114.54,
+      "p4p_after": 1131.45,
+      "p4p_delta": 16.91,
+      "div_before": 1104.95,
+      "div_after": 1122.13,
+      "div_delta": 17.18,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1114.5420041650125,
+        "loser_p4p": 1048.7097796557866,
+        "winner_div": 1104.9499498682194,
+        "loser_div": 1043.9152330340632
+      }
+    },
     {
       "date": "2026-08-15",
       "weight_class": "ww",
@@ -605,12 +669,21 @@
       "opponent_name": "Islam Makhachev",
       "result": "ud",
       "outcome": "L",
-      "p4p_before": 1128.5,
-      "p4p_after": 1112.7,
-      "p4p_delta": -15.8,
-      "div_before": 1128.16,
-      "div_after": 1103.15,
-      "div_delta": -25.01
+      "p4p_before": 1130.3,
+      "p4p_after": 1114.54,
+      "p4p_delta": -15.76,
+      "div_before": 1130.01,
+      "div_after": 1104.95,
+      "div_delta": -25.06,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1254.6923460925186,
+        "loser_p4p": 1130.2984475710543,
+        "winner_div": 1114.656842694125,
+        "loser_div": 1130.0098051739678
+      }
     },
     {
       "date": "2025-11-22",
@@ -620,12 +693,21 @@
       "opponent_name": "Belal Muhammad",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1110.96,
-      "p4p_after": 1128.5,
-      "p4p_delta": 17.54,
-      "div_before": 1110.69,
-      "div_after": 1128.16,
-      "div_delta": 17.47
+      "p4p_before": 1112.8,
+      "p4p_after": 1130.3,
+      "p4p_delta": 17.5,
+      "div_before": 1112.59,
+      "div_after": 1130.01,
+      "div_delta": 17.42,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1112.7979075039068,
+        "loser_p4p": 1145.4777575181936,
+        "winner_div": 1112.5854436338848,
+        "loser_div": 1143.5971581884314
+      }
     },
     {
       "date": "2025-04-26",
@@ -635,12 +717,21 @@
       "opponent_name": "Carlos Prates",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1095.68,
-      "p4p_after": 1110.96,
-      "p4p_delta": 15.28,
-      "div_before": 1095.34,
-      "div_after": 1110.69,
-      "div_delta": 15.35
+      "p4p_before": 1097.58,
+      "p4p_after": 1112.8,
+      "p4p_delta": 15.22,
+      "div_before": 1097.32,
+      "div_after": 1112.59,
+      "div_delta": 15.27,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1097.5837707087665,
+        "loser_p4p": 1080.505225618881,
+        "winner_div": 1097.3222111056473,
+        "loser_div": 1081.312186361424
+      }
     },
     {
       "date": "2024-12-07",
@@ -650,12 +741,21 @@
       "opponent_name": "Shavkat Rakhmonov",
       "result": "ud",
       "outcome": "L",
-      "p4p_before": 1119.27,
-      "p4p_after": 1095.68,
-      "p4p_delta": -23.59,
-      "div_before": 1119.23,
-      "div_after": 1095.34,
-      "div_delta": -23.89
+      "p4p_before": 1121.24,
+      "p4p_after": 1097.58,
+      "p4p_delta": -23.66,
+      "div_before": 1121.3,
+      "div_after": 1097.32,
+      "div_delta": -23.98,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1126.1721995794048,
+        "loser_p4p": 1121.2433185051698,
+        "winner_div": 1121.558803482581,
+        "loser_div": 1121.304655164951
+      }
     },
     {
       "date": "2024-06-29",
@@ -665,12 +765,21 @@
       "opponent_name": "Michael Page",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1107.3,
-      "p4p_after": 1119.27,
-      "p4p_delta": 11.97,
-      "div_before": 1107.27,
-      "div_after": 1119.23,
-      "div_delta": 11.96
+      "p4p_before": 1109.37,
+      "p4p_after": 1121.24,
+      "p4p_delta": 11.87,
+      "div_before": 1109.44,
+      "div_after": 1121.3,
+      "div_delta": 11.86,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1109.3682265853527,
+        "loser_p4p": 1017.7294564138633,
+        "winner_div": 1109.437103515428,
+        "loser_div": 1017.6229182857243
+      }
     },
     {
       "date": "2024-02-17",
@@ -680,12 +789,21 @@
       "opponent_name": "Geoff Neal",
       "result": "sd",
       "outcome": "W",
-      "p4p_before": 1098.13,
-      "p4p_after": 1107.3,
-      "p4p_delta": 9.17,
-      "div_before": 1098.13,
-      "div_after": 1107.27,
-      "div_delta": 9.14
+      "p4p_before": 1099.87,
+      "p4p_after": 1109.37,
+      "p4p_delta": 9.5,
+      "div_before": 1099.98,
+      "div_after": 1109.44,
+      "div_delta": 9.46,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1099.8718279157742,
+        "loser_p4p": 1046.6110286657522,
+        "winner_div": 1099.982731603625,
+        "loser_div": 1045.3865541084915
+      }
     },
     {
       "date": "2023-08-19",
@@ -695,12 +813,21 @@
       "opponent_name": "Neil Magny",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1083.32,
-      "p4p_after": 1098.13,
-      "p4p_delta": 14.81,
-      "div_before": 1083.57,
-      "div_after": 1098.13,
-      "div_delta": 14.56
+      "p4p_before": 1085.04,
+      "p4p_after": 1099.87,
+      "p4p_delta": 14.83,
+      "div_before": 1085.42,
+      "div_after": 1099.98,
+      "div_delta": 14.56,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1085.0389577205651,
+        "loser_p4p": 1059.6499598015841,
+        "winner_div": 1085.4220030534802,
+        "loser_div": 1054.0839101957615
+      }
     },
     {
       "date": "2023-05-13",
@@ -710,12 +837,21 @@
       "opponent_name": "Daniel Rodriguez",
       "result": "ko/tko",
       "outcome": "W",
-      "p4p_before": 1064.09,
-      "p4p_after": 1083.32,
-      "p4p_delta": 19.23,
-      "div_before": 1065.22,
-      "div_after": 1083.57,
-      "div_delta": 18.35
+      "p4p_before": 1065.12,
+      "p4p_after": 1085.04,
+      "p4p_delta": 19.92,
+      "div_before": 1066.35,
+      "div_after": 1085.42,
+      "div_delta": 19.07,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1065.119328603325,
+        "loser_p4p": 1050.4051448885912,
+        "winner_div": 1066.3540593149557,
+        "loser_div": 1037.3552732586802
+      }
     },
     {
       "date": "2023-03-04",
@@ -725,12 +861,21 @@
       "opponent_name": "Song Kenan",
       "result": "ko/tko",
       "outcome": "W",
-      "p4p_before": 1046.82,
-      "p4p_after": 1064.09,
-      "p4p_delta": 17.27,
-      "div_before": 1048.01,
-      "div_after": 1065.22,
-      "div_delta": 17.21
+      "p4p_before": 1046.87,
+      "p4p_after": 1065.12,
+      "p4p_delta": 18.25,
+      "div_before": 1048.06,
+      "div_after": 1066.35,
+      "div_delta": 18.29,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1046.8722467527418,
+        "loser_p4p": 1004.0131519569175,
+        "winner_div": 1048.0589509964198,
+        "loser_div": 1006.0141095585932
+      }
     },
     {
       "date": "2022-07-02",
@@ -740,12 +885,21 @@
       "opponent_name": "Gabe Green",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1031.62,
-      "p4p_after": 1046.82,
-      "p4p_delta": 15.2,
-      "div_before": 1032.86,
-      "div_after": 1048.01,
-      "div_delta": 15.15
+      "p4p_before": 1031.61,
+      "p4p_after": 1046.87,
+      "p4p_delta": 15.26,
+      "div_before": 1032.85,
+      "div_after": 1048.06,
+      "div_delta": 15.21,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1031.6087202152046,
+        "loser_p4p": 1015.6050933625806,
+        "winner_div": 1032.8514076071726,
+        "loser_div": 1015.6293393754584
+      }
     },
     {
       "date": "2022-04-09",
@@ -755,12 +909,21 @@
       "opponent_name": "Darian Weeks",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1017.64,
-      "p4p_after": 1031.62,
+      "p4p_before": 1017.63,
+      "p4p_after": 1031.61,
       "p4p_delta": 13.98,
-      "div_before": 1018.94,
-      "div_after": 1032.86,
-      "div_delta": 13.92
+      "div_before": 1018.93,
+      "div_after": 1032.85,
+      "div_delta": 13.92,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1017.6268745802341,
+        "loser_p4p": 973.5685544823152,
+        "winner_div": 1018.928788355489,
+        "loser_div": 973.5629648190278
+      }
     },
     {
       "date": "2021-11-06",
@@ -771,11 +934,20 @@
       "result": "ko/tko",
       "outcome": "W",
       "p4p_before": 1000.0,
-      "p4p_after": 1017.64,
-      "p4p_delta": 17.64,
+      "p4p_after": 1017.63,
+      "p4p_delta": 17.63,
       "div_before": 1000.0,
-      "div_after": 1018.94,
-      "div_delta": 18.94
+      "div_after": 1018.93,
+      "div_delta": 18.93,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 946.5802627686908,
+        "winner_div": 1000.0,
+        "loser_div": 968.6592336431114
+      }
     }
   ]
 }

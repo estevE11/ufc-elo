@@ -16,43 +16,48 @@
     "p4p": [
       {
         "date": "2026-04-01",
-        "rank": 871,
-        "elo": 981.42
+        "rank": 868,
+        "elo": 981.34
       },
       {
         "date": "2026-05-01",
-        "rank": 867,
-        "elo": 981.42
+        "rank": 866,
+        "elo": 981.34
       },
       {
         "date": "2026-06-01",
-        "rank": 869,
-        "elo": 981.42
+        "rank": 868,
+        "elo": 981.34
       },
       {
         "date": "2026-07-01",
-        "rank": 870,
-        "elo": 981.42
+        "rank": 869,
+        "elo": 981.34
       },
       {
         "date": "2026-08-01",
-        "rank": 881,
-        "elo": 981.42
+        "rank": 880,
+        "elo": 981.34
       },
       {
         "date": "2026-09-01",
-        "rank": 887,
-        "elo": 981.42
+        "rank": 886,
+        "elo": 981.34
       },
       {
         "date": "2026-10-01",
-        "rank": 690,
-        "elo": 993.26
+        "rank": 694,
+        "elo": 993.19
       },
       {
         "date": "2026-11-01",
-        "rank": 689,
-        "elo": 993.26
+        "rank": 693,
+        "elo": 993.19
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 694,
+        "elo": 993.19
       }
     ],
     "fw": [
@@ -63,49 +68,59 @@
       },
       {
         "date": "2026-11-01",
-        "rank": 89,
+        "rank": 90,
+        "elo": 1010.42
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 90,
         "elo": 1010.42
       }
     ],
     "lw": [
       {
         "date": "2026-04-01",
-        "rank": 195,
+        "rank": 190,
         "elo": 983.2
       },
       {
         "date": "2026-05-01",
-        "rank": 196,
+        "rank": 191,
         "elo": 983.2
       },
       {
         "date": "2026-06-01",
-        "rank": 197,
+        "rank": 192,
         "elo": 983.2
       },
       {
         "date": "2026-07-01",
-        "rank": 198,
+        "rank": 193,
         "elo": 983.2
       },
       {
         "date": "2026-08-01",
-        "rank": 199,
+        "rank": 194,
         "elo": 983.2
       },
       {
         "date": "2026-09-01",
-        "rank": 200,
+        "rank": 195,
         "elo": 983.2
       },
       {
         "date": "2026-10-01",
-        "rank": 203,
+        "rank": 198,
         "elo": 983.2
       },
       {
         "date": "2026-11-01",
-        "rank": 205,
+        "rank": 200,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 201,
         "elo": 983.2
       }
     ]
@@ -119,12 +134,21 @@
       "opponent_name": "Francis Marshall",
       "result": "sd",
       "outcome": "W",
-      "p4p_before": 981.42,
-      "p4p_after": 993.26,
-      "p4p_delta": 11.84,
+      "p4p_before": 981.34,
+      "p4p_after": 993.19,
+      "p4p_delta": 11.85,
       "div_before": 1000.0,
       "div_after": 1010.42,
-      "div_delta": 10.42
+      "div_delta": 10.42,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 981.3439016447281,
+        "loser_p4p": 1001.3835734207481,
+        "winner_div": 1000.0,
+        "loser_div": 975.7391277421519
+      }
     },
     {
       "date": "2026-04-04",
@@ -135,11 +159,20 @@
       "result": "sd",
       "outcome": "L",
       "p4p_before": 1000.0,
-      "p4p_after": 981.42,
-      "p4p_delta": -18.58,
+      "p4p_after": 981.34,
+      "p4p_delta": -18.66,
       "div_before": 1000.0,
       "div_after": 983.2,
-      "div_delta": -16.8
+      "div_delta": -16.8,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 961.457271134286,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "ca80d72da81d7224",
   "name": "Michelle Montague",
   "slug": "michelle-montague",
-  "last_fight_date": "2026-04-25",
+  "last_fight_date": "2026-12-12",
   "active_current_mode": true,
   "divisions": [
     "wbw"
@@ -14,53 +14,83 @@
     "p4p": [
       {
         "date": "2025-09-01",
-        "rank": 429,
-        "elo": 1016.15
+        "rank": 437,
+        "elo": 1016.11
       },
       {
         "date": "2025-10-01",
-        "rank": 428,
-        "elo": 1016.15
+        "rank": 436,
+        "elo": 1016.11
       },
       {
         "date": "2025-11-01",
-        "rank": 425,
-        "elo": 1016.15
+        "rank": 434,
+        "elo": 1016.11
       },
       {
         "date": "2025-12-01",
-        "rank": 424,
-        "elo": 1016.15
+        "rank": 433,
+        "elo": 1016.11
       },
       {
         "date": "2026-01-01",
-        "rank": 422,
-        "elo": 1016.15
+        "rank": 431,
+        "elo": 1016.11
       },
       {
         "date": "2026-02-01",
-        "rank": 426,
-        "elo": 1016.15
+        "rank": 432,
+        "elo": 1016.11
       },
       {
         "date": "2026-03-01",
-        "rank": 429,
-        "elo": 1016.15
+        "rank": 435,
+        "elo": 1016.11
       },
       {
         "date": "2026-04-01",
-        "rank": 306,
-        "elo": 1029.21
+        "rank": 301,
+        "elo": 1029.12
       },
       {
         "date": "2026-05-01",
-        "rank": 307,
-        "elo": 1029.21
+        "rank": 305,
+        "elo": 1029.12
       },
       {
         "date": "2026-06-01",
-        "rank": 306,
-        "elo": 1029.21
+        "rank": 301,
+        "elo": 1029.12
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 303,
+        "elo": 1029.12
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 308,
+        "elo": 1029.12
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 308,
+        "elo": 1029.12
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 310,
+        "elo": 1029.12
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 310,
+        "elo": 1029.12
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 187,
+        "elo": 1050.22
       }
     ],
     "wbw": [
@@ -91,32 +121,86 @@
       },
       {
         "date": "2026-02-01",
-        "rank": 24,
+        "rank": 25,
         "elo": 1016.0
       },
       {
         "date": "2026-03-01",
-        "rank": 24,
+        "rank": 25,
         "elo": 1016.0
       },
       {
         "date": "2026-04-01",
         "rank": 12,
-        "elo": 1030.24
+        "elo": 1030.21
       },
       {
         "date": "2026-05-01",
-        "rank": 12,
-        "elo": 1030.24
+        "rank": 11,
+        "elo": 1030.21
       },
       {
         "date": "2026-06-01",
-        "rank": 12,
-        "elo": 1030.24
+        "rank": 11,
+        "elo": 1030.21
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 11,
+        "elo": 1030.21
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 11,
+        "elo": 1030.21
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 10,
+        "elo": 1030.21
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 10,
+        "elo": 1030.21
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 11,
+        "elo": 1030.21
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 8,
+        "elo": 1050.63
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-12",
+      "weight_class": "wbw",
+      "weight_class_name": "Women's Bantamweight",
+      "opponent_id": "e3964ece586e0635",
+      "opponent_name": "Jacqueline Cavalcanti",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1029.12,
+      "p4p_after": 1050.22,
+      "p4p_delta": 21.1,
+      "div_before": 1030.21,
+      "div_after": 1050.63,
+      "div_delta": 20.42,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1029.1173900912618,
+        "loser_p4p": 1034.2091487751675,
+        "winner_div": 1030.2054252754021,
+        "loser_div": 1023.8824273224797
+      }
+    },
     {
       "date": "2026-04-25",
       "weight_class": "wbw",
@@ -125,12 +209,21 @@
       "opponent_name": "Mayra Bueno Silva",
       "result": "ud",
       "outcome": "W",
-      "p4p_before": 1016.15,
-      "p4p_after": 1029.21,
-      "p4p_delta": 13.06,
+      "p4p_before": 1016.11,
+      "p4p_after": 1029.12,
+      "p4p_delta": 13.01,
       "div_before": 1016.0,
-      "div_after": 1030.24,
-      "div_delta": 14.24
+      "div_after": 1030.21,
+      "div_delta": 14.21,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1016.1136489781663,
+        "loser_p4p": 950.273742995787,
+        "winner_div": 1016.0,
+        "loser_div": 976.8666507076601
+      }
     },
     {
       "date": "2025-09-27",
@@ -141,11 +234,20 @@
       "result": "ud",
       "outcome": "W",
       "p4p_before": 1000.0,
-      "p4p_after": 1016.15,
-      "p4p_delta": 16.15,
+      "p4p_after": 1016.11,
+      "p4p_delta": 16.11,
       "div_before": 1000.0,
       "div_after": 1016.0,
-      "div_delta": 16.0
+      "div_delta": 16.0,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1002.4678977098102,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

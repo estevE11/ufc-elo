@@ -14,45 +14,85 @@
     "p4p": [
       {
         "date": "2026-05-01",
-        "rank": 1172,
-        "elo": 969.86
+        "rank": 1126,
+        "elo": 971.12
       },
       {
         "date": "2026-06-01",
-        "rank": 1172,
-        "elo": 969.86
+        "rank": 1124,
+        "elo": 971.12
       },
       {
         "date": "2026-07-01",
-        "rank": 1177,
-        "elo": 969.86
+        "rank": 1129,
+        "elo": 971.12
       },
       {
         "date": "2026-08-01",
-        "rank": 2170,
-        "elo": 938.05
+        "rank": 2128,
+        "elo": 939.14
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 2140,
+        "elo": 939.14
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 2147,
+        "elo": 939.14
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 2153,
+        "elo": 939.14
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 2158,
+        "elo": 939.14
       }
     ],
     "wsw": [
       {
         "date": "2026-05-01",
-        "rank": 63,
-        "elo": 969.21
+        "rank": 60,
+        "elo": 970.53
       },
       {
         "date": "2026-06-01",
-        "rank": 63,
-        "elo": 969.21
+        "rank": 60,
+        "elo": 970.53
       },
       {
         "date": "2026-07-01",
-        "rank": 63,
-        "elo": 969.21
+        "rank": 60,
+        "elo": 970.53
       },
       {
         "date": "2026-08-01",
-        "rank": 101,
-        "elo": 937.66
+        "rank": 100,
+        "elo": 938.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 104,
+        "elo": 938.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 104,
+        "elo": 938.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 104,
+        "elo": 938.8
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 104,
+        "elo": 938.8
       }
     ]
   },
@@ -65,12 +105,21 @@
       "opponent_name": "Julia Polastri",
       "result": "ko/tko",
       "outcome": "L",
-      "p4p_before": 969.86,
-      "p4p_after": 938.05,
-      "p4p_delta": -31.81,
-      "div_before": 969.21,
-      "div_after": 937.66,
-      "div_delta": -31.55
+      "p4p_before": 971.12,
+      "p4p_after": 939.14,
+      "p4p_delta": -31.98,
+      "div_before": 970.53,
+      "div_after": 938.8,
+      "div_delta": -31.73,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 962.398754748909,
+        "loser_p4p": 971.1245707545461,
+        "winner_div": 964.6335446609261,
+        "loser_div": 970.5253406500008
+      }
     },
     {
       "date": "2026-05-30",
@@ -81,11 +130,20 @@
       "result": "ud",
       "outcome": "L",
       "p4p_before": 1000.0,
-      "p4p_after": 969.86,
-      "p4p_delta": -30.14,
+      "p4p_after": 971.12,
+      "p4p_delta": -28.88,
       "div_before": 1000.0,
-      "div_after": 969.21,
-      "div_delta": -30.79
+      "div_after": 970.53,
+      "div_delta": -29.47,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 928.4252989608013,
+        "loser_p4p": 1000.0,
+        "winner_div": 919.3269632743466,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

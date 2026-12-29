@@ -2,7 +2,7 @@
   "id": "bf60dd3256801649",
   "name": "Nilson Rojas",
   "slug": "nilson-rojas",
-  "last_fight_date": "2026-08-29",
+  "last_fight_date": "2026-12-12",
   "active_current_mode": true,
   "divisions": [
     "flw"
@@ -14,19 +14,83 @@
     "p4p": [
       {
         "date": "2026-08-01",
-        "rank": 1344,
+        "rank": 1312,
         "elo": 968.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1322,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1328,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1331,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 1911,
+        "elo": 946.95
       }
     ],
     "flw": [
       {
         "date": "2026-08-01",
-        "rank": 89,
+        "rank": 86,
         "elo": 968.8
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 88,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 88,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 88,
+        "elo": 968.8
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 121,
+        "elo": 946.95
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-12",
+      "weight_class": "flw",
+      "weight_class_name": "Flyweight",
+      "opponent_id": "b4ebc1539a08054b",
+      "opponent_name": "Roque Conceicao",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 968.8,
+      "p4p_after": 946.95,
+      "p4p_delta": -21.85,
+      "div_before": 968.8,
+      "div_after": 946.95,
+      "div_delta": -21.85,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 968.8,
+        "winner_div": 1000.0,
+        "loser_div": 968.8
+      }
+    },
     {
       "date": "2026-08-29",
       "weight_class": "flw",
@@ -40,7 +104,16 @@
       "p4p_delta": -31.2,
       "div_before": 1000.0,
       "div_after": 968.8,
-      "div_delta": -31.2
+      "div_delta": -31.2,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

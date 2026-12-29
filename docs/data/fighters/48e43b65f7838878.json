@@ -1,0 +1,55 @@
+{
+  "id": "48e43b65f7838878",
+  "name": "Modestino Rodrigues",
+  "slug": "modestino-rodrigues",
+  "last_fight_date": "2026-12-05",
+  "active_current_mode": true,
+  "divisions": [
+    "mw"
+  ],
+  "division_names": {
+    "mw": "Middleweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-12-01",
+        "rank": 957,
+        "elo": 977.52
+      }
+    ],
+    "mw": [
+      {
+        "date": "2026-12-01",
+        "rank": 182,
+        "elo": 977.52
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "ec322adbabbfa6e7",
+      "opponent_name": "Matthieu Duclos",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 977.52,
+      "p4p_delta": -22.48,
+      "div_before": 1000.0,
+      "div_after": 977.52,
+      "div_delta": -22.48,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1022.0437524691324,
+        "loser_p4p": 1000.0,
+        "winner_div": 1022.0437524691324,
+        "loser_div": 1000.0
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "450bcab0968562c4",
   "name": "John Yannis",
   "slug": "john-yannis",
-  "last_fight_date": "2026-06-06",
+  "last_fight_date": "2026-12-12",
   "active_current_mode": true,
   "divisions": [
     "bw",
@@ -16,136 +16,250 @@
     "p4p": [
       {
         "date": "2025-08-01",
-        "rank": 1346,
+        "rank": 1338,
         "elo": 966.68
       },
       {
         "date": "2025-09-01",
-        "rank": 1355,
+        "rank": 1346,
         "elo": 966.68
       },
       {
         "date": "2025-10-01",
-        "rank": 1361,
+        "rank": 1354,
         "elo": 966.68
       },
       {
         "date": "2025-11-01",
-        "rank": 1367,
+        "rank": 1360,
         "elo": 966.68
       },
       {
         "date": "2025-12-01",
-        "rank": 1372,
+        "rank": 1366,
         "elo": 966.68
       },
       {
         "date": "2026-01-01",
-        "rank": 1379,
+        "rank": 1372,
         "elo": 966.68
       },
       {
         "date": "2026-02-01",
-        "rank": 1379,
+        "rank": 1372,
         "elo": 966.68
       },
       {
         "date": "2026-03-01",
-        "rank": 1388,
+        "rank": 1380,
         "elo": 966.68
       },
       {
         "date": "2026-04-01",
-        "rank": 725,
+        "rank": 738,
         "elo": 989.47
       },
       {
         "date": "2026-05-01",
-        "rank": 728,
+        "rank": 740,
         "elo": 989.47
       },
       {
         "date": "2026-06-01",
-        "rank": 1183,
-        "elo": 969.32
+        "rank": 1180,
+        "elo": 969.35
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1186,
+        "elo": 969.35
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1206,
+        "elo": 969.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1213,
+        "elo": 969.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1222,
+        "elo": 969.35
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1224,
+        "elo": 969.35
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 920,
+        "elo": 979.81
       }
     ],
     "bw": [
       {
         "date": "2026-04-01",
-        "rank": 56,
+        "rank": 52,
         "elo": 1020.8
       },
       {
         "date": "2026-05-01",
-        "rank": 57,
+        "rank": 54,
         "elo": 1020.8
       },
       {
         "date": "2026-06-01",
+        "rank": 100,
+        "elo": 997.7
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 100,
+        "elo": 997.7
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 102,
+        "elo": 997.7
+      },
+      {
+        "date": "2026-09-01",
         "rank": 101,
-        "elo": 997.67
+        "elo": 997.7
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 102,
+        "elo": 997.7
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 100,
+        "elo": 997.7
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 98,
+        "elo": 997.7
       }
     ],
     "fw": [
       {
         "date": "2025-08-01",
-        "rank": 245,
+        "rank": 243,
         "elo": 966.37
       },
       {
         "date": "2025-09-01",
-        "rank": 247,
+        "rank": 245,
         "elo": 966.37
       },
       {
         "date": "2025-10-01",
-        "rank": 249,
+        "rank": 247,
         "elo": 966.37
       },
       {
         "date": "2025-11-01",
-        "rank": 251,
+        "rank": 249,
         "elo": 966.37
       },
       {
         "date": "2025-12-01",
-        "rank": 252,
+        "rank": 250,
         "elo": 966.37
       },
       {
         "date": "2026-01-01",
-        "rank": 253,
+        "rank": 251,
         "elo": 966.37
       },
       {
         "date": "2026-02-01",
-        "rank": 255,
+        "rank": 253,
         "elo": 966.37
       },
       {
         "date": "2026-03-01",
-        "rank": 261,
+        "rank": 260,
         "elo": 966.37
       },
       {
         "date": "2026-04-01",
-        "rank": 261,
+        "rank": 260,
         "elo": 966.37
       },
       {
         "date": "2026-05-01",
-        "rank": 264,
+        "rank": 263,
         "elo": 966.37
       },
       {
         "date": "2026-06-01",
-        "rank": 264,
+        "rank": 266,
         "elo": 966.37
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 268,
+        "elo": 966.37
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 270,
+        "elo": 966.37
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 273,
+        "elo": 966.37
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 275,
+        "elo": 966.37
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 276,
+        "elo": 966.37
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 174,
+        "elo": 977.88
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-12",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "2e45d08b3f2f02c8",
+      "opponent_name": "Malcolm Wellmaker",
+      "result": "sd",
+      "outcome": "W",
+      "p4p_before": 969.35,
+      "p4p_after": 979.81,
+      "p4p_delta": 10.46,
+      "div_before": 966.37,
+      "div_after": 977.88,
+      "div_delta": 11.51,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 969.3471725864057,
+        "loser_p4p": 946.3266493148207,
+        "winner_div": 966.3682386309254,
+        "loser_div": 976.0
+      }
+    },
     {
       "date": "2026-06-06",
       "weight_class": "bw",
@@ -155,11 +269,20 @@
       "result": "ud",
       "outcome": "L",
       "p4p_before": 989.47,
-      "p4p_after": 969.32,
-      "p4p_delta": -20.15,
+      "p4p_after": 969.35,
+      "p4p_delta": -20.12,
       "div_before": 1020.8,
-      "div_after": 997.67,
-      "div_delta": -23.13
+      "div_after": 997.7,
+      "div_delta": -23.1,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1046.1391976981047,
+        "loser_p4p": 989.4667320615798,
+        "winner_div": 1033.8685224330973,
+        "loser_div": 1020.8
+      }
     },
     {
       "date": "2026-04-18",
@@ -174,7 +297,16 @@
       "p4p_delta": 22.79,
       "div_before": 1000.0,
       "div_after": 1020.8,
-      "div_delta": 20.8
+      "div_delta": 20.8,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 966.677926669759,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     },
     {
       "date": "2025-08-02",
@@ -189,7 +321,16 @@
       "p4p_delta": -33.32,
       "div_before": 1000.0,
       "div_after": 966.37,
-      "div_delta": -33.63
+      "div_delta": -33.63,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 976.332568483226,
+        "loser_p4p": 1000.0,
+        "winner_div": 972.8654638608186,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

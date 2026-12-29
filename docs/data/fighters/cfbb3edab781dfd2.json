@@ -2,7 +2,7 @@
   "id": "cfbb3edab781dfd2",
   "name": "Shanelle Dyer",
   "slug": "shanelle-dyer",
-  "last_fight_date": "2026-08-22",
+  "last_fight_date": "2026-12-12",
   "active_current_mode": true,
   "divisions": [
     "wsw"
@@ -14,69 +14,133 @@
     "p4p": [
       {
         "date": "2026-03-01",
-        "rank": 405,
-        "elo": 1017.69
-      },
-      {
-        "date": "2026-04-01",
         "rank": 409,
         "elo": 1017.69
       },
       {
+        "date": "2026-04-01",
+        "rank": 412,
+        "elo": 1017.69
+      },
+      {
         "date": "2026-05-01",
-        "rank": 413,
+        "rank": 420,
         "elo": 1017.69
       },
       {
         "date": "2026-06-01",
-        "rank": 415,
+        "rank": 422,
         "elo": 1017.69
       },
       {
         "date": "2026-07-01",
-        "rank": 419,
+        "rank": 426,
         "elo": 1017.69
       },
       {
         "date": "2026-08-01",
-        "rank": 291,
-        "elo": 1032.65
+        "rank": 289,
+        "elo": 1032.55
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 284,
+        "elo": 1032.55
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 284,
+        "elo": 1032.55
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 284,
+        "elo": 1032.55
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 578,
+        "elo": 1002.8
       }
     ],
     "wsw": [
       {
         "date": "2026-03-01",
-        "rank": 20,
-        "elo": 1018.92
-      },
-      {
-        "date": "2026-04-01",
-        "rank": 20,
-        "elo": 1018.92
-      },
-      {
-        "date": "2026-05-01",
-        "rank": 20,
-        "elo": 1018.92
-      },
-      {
-        "date": "2026-06-01",
         "rank": 21,
         "elo": 1018.92
       },
       {
+        "date": "2026-04-01",
+        "rank": 21,
+        "elo": 1018.92
+      },
+      {
+        "date": "2026-05-01",
+        "rank": 21,
+        "elo": 1018.92
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 22,
+        "elo": 1018.92
+      },
+      {
         "date": "2026-07-01",
-        "rank": 20,
+        "rank": 21,
         "elo": 1018.92
       },
       {
         "date": "2026-08-01",
         "rank": 14,
-        "elo": 1035.12
+        "elo": 1035.02
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 14,
+        "elo": 1035.02
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 14,
+        "elo": 1035.02
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 14,
+        "elo": 1035.02
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 33,
+        "elo": 1004.55
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-12",
+      "weight_class": "wsw",
+      "weight_class_name": "Women's Strawweight",
+      "opponent_id": "f0feeb2192937424",
+      "opponent_name": "Angela Hill",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1032.55,
+      "p4p_after": 1002.8,
+      "p4p_delta": -29.75,
+      "div_before": 1035.02,
+      "div_after": 1004.55,
+      "div_delta": -30.47,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 947.6755851244374,
+        "loser_p4p": 1032.551061343081,
+        "winner_div": 938.9767361743461,
+        "loser_div": 1035.0220847522373
+      }
+    },
     {
       "date": "2026-08-22",
       "weight_class": "wsw",
@@ -86,11 +150,20 @@
       "result": "ko/tko",
       "outcome": "W",
       "p4p_before": 1017.69,
-      "p4p_after": 1032.65,
-      "p4p_delta": 14.96,
+      "p4p_after": 1032.55,
+      "p4p_delta": 14.86,
       "div_before": 1018.92,
-      "div_after": 1035.12,
-      "div_delta": 16.2
+      "div_after": 1035.02,
+      "div_delta": 16.1,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1017.6945209670184,
+        "loser_p4p": 915.5745606592318,
+        "winner_div": 1018.9202022182398,
+        "loser_div": 939.0676168362309
+      }
     },
     {
       "date": "2026-03-21",
@@ -105,7 +178,16 @@
       "p4p_delta": 17.69,
       "div_before": 1000.0,
       "div_after": 1018.92,
-      "div_delta": 18.92
+      "div_delta": 18.92,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 947.7365435834656,
+        "winner_div": 1000.0,
+        "loser_div": 968.5146383360385
+      }
     }
   ]
 }

@@ -14,6 +14,21 @@
     "p4p": [
       {
         "date": "2026-09-01",
+        "rank": 458,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 463,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 459,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-12-01",
         "rank": 457,
         "elo": 1016.0
       }
@@ -21,6 +36,21 @@
     "flw": [
       {
         "date": "2026-09-01",
+        "rank": 30,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 29,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 28,
+        "elo": 1016.0
+      },
+      {
+        "date": "2026-12-01",
         "rank": 29,
         "elo": 1016.0
       }
@@ -40,7 +70,16 @@
       "p4p_delta": 16.0,
       "div_before": 1000.0,
       "div_after": 1016.0,
-      "div_delta": 16.0
+      "div_delta": 16.0,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

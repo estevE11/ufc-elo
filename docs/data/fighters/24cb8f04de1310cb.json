@@ -1,0 +1,55 @@
+{
+  "id": "24cb8f04de1310cb",
+  "name": "Akbar Abdullaev",
+  "slug": "akbar-abdullaev",
+  "last_fight_date": "2026-12-05",
+  "active_current_mode": true,
+  "divisions": [
+    "lw"
+  ],
+  "division_names": {
+    "lw": "Lightweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-12-01",
+        "rank": 1079,
+        "elo": 974.74
+      }
+    ],
+    "lw": [
+      {
+        "date": "2026-12-01",
+        "rank": 304,
+        "elo": 970.24
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "lw",
+      "weight_class_name": "Lightweight",
+      "opponent_id": "480779d7f9a424d3",
+      "opponent_name": "Mairon Santos",
+      "result": "ko/tko",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 974.74,
+      "p4p_delta": -25.26,
+      "div_before": 1000.0,
+      "div_after": 970.24,
+      "div_delta": -29.76,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1067.0067555311925,
+        "loser_p4p": 1000.0,
+        "winner_div": 1016.0,
+        "loser_div": 1000.0
+      }
+    }
+  ]
+}

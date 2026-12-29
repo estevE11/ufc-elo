@@ -14,38 +14,53 @@
     "p4p": [
       {
         "date": "2026-03-01",
-        "rank": 1310,
-        "elo": 968.57
+        "rank": 1316,
+        "elo": 968.5
       },
       {
         "date": "2026-04-01",
-        "rank": 1316,
-        "elo": 968.57
+        "rank": 1323,
+        "elo": 968.5
       },
       {
         "date": "2026-05-01",
-        "rank": 1317,
-        "elo": 968.57
+        "rank": 1324,
+        "elo": 968.5
       },
       {
         "date": "2026-06-01",
-        "rank": 1320,
-        "elo": 968.57
+        "rank": 1326,
+        "elo": 968.5
       },
       {
         "date": "2026-07-01",
-        "rank": 1326,
-        "elo": 968.57
+        "rank": 1332,
+        "elo": 968.5
       },
       {
         "date": "2026-08-01",
-        "rank": 1348,
-        "elo": 968.57
+        "rank": 1356,
+        "elo": 968.5
       },
       {
         "date": "2026-09-01",
-        "rank": 749,
-        "elo": 988.97
+        "rank": 757,
+        "elo": 988.9
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 760,
+        "elo": 988.9
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 758,
+        "elo": 988.9
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 757,
+        "elo": 988.9
       }
     ],
     "fw": [
@@ -81,7 +96,22 @@
       },
       {
         "date": "2026-09-01",
-        "rank": 123,
+        "rank": 125,
+        "elo": 991.25
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 127,
+        "elo": 991.25
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 128,
+        "elo": 991.25
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 127,
         "elo": 991.25
       }
     ]
@@ -95,12 +125,21 @@
       "opponent_name": "Trevor Peek",
       "result": "sub",
       "outcome": "W",
-      "p4p_before": 968.57,
-      "p4p_after": 988.97,
+      "p4p_before": 968.5,
+      "p4p_after": 988.9,
       "p4p_delta": 20.4,
       "div_before": 968.57,
       "div_after": 991.25,
-      "div_delta": 22.68
+      "div_delta": 22.68,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 968.5020664666737,
+        "loser_p4p": 961.78299622946,
+        "winner_div": 968.5734587224816,
+        "loser_div": 1000.0
+      }
     },
     {
       "date": "2026-03-21",
@@ -111,11 +150,20 @@
       "result": "ko/tko",
       "outcome": "L",
       "p4p_before": 1000.0,
-      "p4p_after": 968.57,
-      "p4p_delta": -31.43,
+      "p4p_after": 968.5,
+      "p4p_delta": -31.5,
       "div_before": 1000.0,
       "div_after": 968.57,
-      "div_delta": -31.43
+      "div_delta": -31.43,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 996.6821840357741,
+        "loser_p4p": 1000.0,
+        "winner_div": 997.4772472869773,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "bc5a51159ec2fdf2",
   "name": "Magomed Tuchalov",
   "slug": "magomed-tuchalov",
-  "last_fight_date": "2026-07-25",
+  "last_fight_date": "2026-12-05",
   "active_current_mode": true,
   "divisions": [
     "lhw"
@@ -14,19 +14,93 @@
     "p4p": [
       {
         "date": "2026-07-01",
-        "rank": 489,
+        "rank": 493,
         "elo": 1011.99
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 506,
+        "elo": 1011.99
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 508,
+        "elo": 1011.99
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 507,
+        "elo": 1011.99
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 503,
+        "elo": 1011.99
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 403,
+        "elo": 1020.6
       }
     ],
     "lhw": [
       {
         "date": "2026-07-01",
-        "rank": 64,
-        "elo": 1012.04
+        "rank": 66,
+        "elo": 1012.05
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 68,
+        "elo": 1012.05
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 69,
+        "elo": 1012.05
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 68,
+        "elo": 1012.05
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 67,
+        "elo": 1012.05
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 38,
+        "elo": 1020.76
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "lhw",
+      "weight_class_name": "Light Heavyweight",
+      "opponent_id": "cd13728ae1151f46",
+      "opponent_name": "Ion Cutelaba",
+      "result": "sd",
+      "outcome": "W",
+      "p4p_before": 1011.99,
+      "p4p_after": 1020.6,
+      "p4p_delta": 8.61,
+      "div_before": 1012.05,
+      "div_after": 1020.76,
+      "div_delta": 8.71,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1011.991296093886,
+        "loser_p4p": 929.9731630926005,
+        "winner_div": 1012.0466510774886,
+        "loser_div": 933.7002760210116
+      }
+    },
     {
       "date": "2026-07-25",
       "weight_class": "lhw",
@@ -39,8 +113,17 @@
       "p4p_after": 1011.99,
       "p4p_delta": 11.99,
       "div_before": 1000.0,
-      "div_after": 1012.04,
-      "div_delta": 12.04
+      "div_after": 1012.05,
+      "div_delta": 12.05,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 911.0588677665311,
+        "winner_div": 1000.0,
+        "loser_div": 912.3402137634006
+      }
     }
   ]
 }

@@ -14,73 +14,113 @@
     "p4p": [
       {
         "date": "2026-02-01",
-        "rank": 1299,
+        "rank": 1265,
         "elo": 968.8
       },
       {
         "date": "2026-03-01",
-        "rank": 1306,
+        "rank": 1271,
         "elo": 968.8
       },
       {
         "date": "2026-04-01",
-        "rank": 1312,
+        "rank": 1279,
         "elo": 968.8
       },
       {
         "date": "2026-05-01",
-        "rank": 694,
+        "rank": 708,
         "elo": 991.46
       },
       {
         "date": "2026-06-01",
-        "rank": 700,
+        "rank": 713,
         "elo": 991.46
       },
       {
         "date": "2026-07-01",
-        "rank": 700,
+        "rank": 714,
         "elo": 991.46
       },
       {
         "date": "2026-08-01",
-        "rank": 1634,
-        "elo": 957.4
+        "rank": 1618,
+        "elo": 957.39
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1628,
+        "elo": 957.39
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1635,
+        "elo": 957.39
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1641,
+        "elo": 957.39
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 1647,
+        "elo": 957.39
       }
     ],
     "mw": [
       {
         "date": "2026-02-01",
-        "rank": 292,
+        "rank": 278,
         "elo": 968.8
       },
       {
         "date": "2026-03-01",
-        "rank": 293,
+        "rank": 279,
         "elo": 968.8
       },
       {
         "date": "2026-04-01",
-        "rank": 294,
+        "rank": 280,
         "elo": 968.8
       },
       {
         "date": "2026-05-01",
-        "rank": 144,
-        "elo": 991.46
-      },
-      {
-        "date": "2026-06-01",
-        "rank": 143,
-        "elo": 991.46
-      },
-      {
-        "date": "2026-07-01",
         "rank": 142,
         "elo": 991.46
       },
       {
+        "date": "2026-06-01",
+        "rank": 141,
+        "elo": 991.46
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 140,
+        "elo": 991.46
+      },
+      {
         "date": "2026-08-01",
+        "rank": 331,
+        "elo": 959.92
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 330,
+        "elo": 959.92
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 332,
+        "elo": 959.92
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 333,
+        "elo": 959.92
+      },
+      {
+        "date": "2026-12-01",
         "rank": 335,
         "elo": 959.92
       }
@@ -96,11 +136,20 @@
       "result": "ko/tko",
       "outcome": "L",
       "p4p_before": 991.46,
-      "p4p_after": 957.4,
-      "p4p_delta": -34.06,
+      "p4p_after": 957.39,
+      "p4p_delta": -34.07,
       "div_before": 991.46,
       "div_after": 959.92,
-      "div_delta": -31.54
+      "div_delta": -31.54,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 959.3897953074764,
+        "loser_p4p": 991.4628522544515,
+        "winner_div": 987.6073702379929,
+        "loser_div": 991.4628522544515
+      }
     },
     {
       "date": "2026-05-02",
@@ -115,7 +164,16 @@
       "p4p_delta": 22.66,
       "div_before": 968.8,
       "div_after": 991.46,
-      "div_delta": 22.66
+      "div_delta": 22.66,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 968.8,
+        "loser_p4p": 1000.0,
+        "winner_div": 968.8,
+        "loser_div": 1000.0
+      }
     },
     {
       "date": "2026-02-28",
@@ -130,7 +188,16 @@
       "p4p_delta": -31.2,
       "div_before": 1000.0,
       "div_after": 968.8,
-      "div_delta": -31.2
+      "div_delta": -31.2,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
     }
   ]
 }

@@ -14,23 +14,28 @@
     "p4p": [
       {
         "date": "2026-08-01",
-        "rank": 442,
+        "rank": 452,
         "elo": 1016.12
       },
       {
         "date": "2026-09-01",
-        "rank": 441,
+        "rank": 449,
         "elo": 1016.12
       },
       {
         "date": "2026-10-01",
-        "rank": 446,
+        "rank": 454,
         "elo": 1016.12
       },
       {
         "date": "2026-11-01",
-        "rank": 316,
-        "elo": 1028.34
+        "rank": 314,
+        "elo": 1028.88
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 314,
+        "elo": 1028.88
       }
     ],
     "wbw": [
@@ -51,6 +56,11 @@
       },
       {
         "date": "2026-11-01",
+        "rank": 10,
+        "elo": 1031.38
+      },
+      {
+        "date": "2026-12-01",
         "rank": 11,
         "elo": 1031.38
       }
@@ -66,11 +76,20 @@
       "result": "ko/tko",
       "outcome": "W",
       "p4p_before": 1016.12,
-      "p4p_after": 1028.34,
-      "p4p_delta": 12.22,
+      "p4p_after": 1028.88,
+      "p4p_delta": 12.76,
       "div_before": 1016.12,
       "div_after": 1031.38,
-      "div_delta": 15.26
+      "div_delta": 15.26,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1016.123224201908,
+        "loser_p4p": 874.43324833039,
+        "winner_div": 1016.1182568869756,
+        "loser_div": 921.3844617038727
+      }
     },
     {
       "date": "2026-08-01",
@@ -85,7 +104,16 @@
       "p4p_delta": 16.12,
       "div_before": 1000.0,
       "div_after": 1016.12,
-      "div_delta": 16.12
+      "div_delta": 16.12,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 920.5229711685464,
+        "winner_div": 1000.0,
+        "loser_div": 920.4355759763253
+      }
     }
   ]
 }

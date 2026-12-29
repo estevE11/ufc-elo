@@ -2,31 +2,94 @@
   "id": "93f9c19ae41d2a97",
   "name": "Pavel Andrusca",
   "slug": "pavel-andrusca",
-  "last_fight_date": "2026-09-05",
+  "last_fight_date": "2026-12-05",
   "active_current_mode": true,
   "divisions": [
+    "bw",
     "fw"
   ],
   "division_names": {
+    "bw": "Bantamweight",
     "fw": "Featherweight"
   },
   "rank_history": {
     "p4p": [
       {
         "date": "2026-09-01",
-        "rank": 402,
-        "elo": 1020.6
+        "rank": 412,
+        "elo": 1019.62
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 410,
+        "elo": 1019.62
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 409,
+        "elo": 1019.62
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 311,
+        "elo": 1029.42
+      }
+    ],
+    "bw": [
+      {
+        "date": "2026-12-01",
+        "rank": 79,
+        "elo": 1010.43
       }
     ],
     "fw": [
       {
         "date": "2026-09-01",
-        "rank": 66,
+        "rank": 63,
+        "elo": 1019.19
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 64,
+        "elo": 1019.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 62,
+        "elo": 1019.19
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 62,
         "elo": 1019.19
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "bw",
+      "weight_class_name": "Bantamweight",
+      "opponent_id": "2bbdbc925f4323ac",
+      "opponent_name": "Mahammadali Osmanli",
+      "result": "sd",
+      "outcome": "W",
+      "p4p_before": 1019.62,
+      "p4p_after": 1029.42,
+      "p4p_delta": 9.8,
+      "div_before": 1000.0,
+      "div_after": 1010.43,
+      "div_delta": 10.43,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1019.6191360372665,
+        "loser_p4p": 976.0,
+        "winner_div": 1000.0,
+        "loser_div": 976.0
+      }
+    },
     {
       "date": "2026-09-05",
       "weight_class": "fw",
@@ -36,11 +99,20 @@
       "result": "ud",
       "outcome": "W",
       "p4p_before": 1000.0,
-      "p4p_after": 1020.6,
-      "p4p_delta": 20.6,
+      "p4p_after": 1019.62,
+      "p4p_delta": 19.62,
       "div_before": 1000.0,
       "div_after": 1019.19,
-      "div_delta": 19.19
+      "div_delta": 19.19,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1079.9715707315968,
+        "winner_div": 1000.0,
+        "loser_div": 1070.1292406822977
+      }
     }
   ]
 }

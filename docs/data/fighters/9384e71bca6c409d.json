@@ -2,7 +2,7 @@
   "id": "9384e71bca6c409d",
   "name": "Marco Tulio",
   "slug": "marco-tulio",
-  "last_fight_date": "2026-05-09",
+  "last_fight_date": "2026-12-05",
   "active_current_mode": true,
   "divisions": [
     "mw"
@@ -14,93 +14,123 @@
     "p4p": [
       {
         "date": "2025-01-01",
-        "rank": 423,
-        "elo": 1015.83
+        "rank": 428,
+        "elo": 1015.76
       },
       {
         "date": "2025-02-01",
-        "rank": 429,
-        "elo": 1015.83
+        "rank": 435,
+        "elo": 1015.76
       },
       {
         "date": "2025-03-01",
-        "rank": 430,
-        "elo": 1015.83
+        "rank": 433,
+        "elo": 1015.76
       },
       {
         "date": "2025-04-01",
-        "rank": 260,
-        "elo": 1035.15
+        "rank": 256,
+        "elo": 1035.09
       },
       {
         "date": "2025-05-01",
-        "rank": 259,
-        "elo": 1035.15
+        "rank": 253,
+        "elo": 1035.09
       },
       {
         "date": "2025-06-01",
-        "rank": 261,
-        "elo": 1035.15
+        "rank": 256,
+        "elo": 1035.09
       },
       {
         "date": "2025-07-01",
-        "rank": 270,
-        "elo": 1035.15
+        "rank": 264,
+        "elo": 1035.09
       },
       {
         "date": "2025-08-01",
-        "rank": 267,
-        "elo": 1035.15
+        "rank": 261,
+        "elo": 1035.09
       },
       {
         "date": "2025-09-01",
-        "rank": 269,
-        "elo": 1035.15
+        "rank": 260,
+        "elo": 1035.09
       },
       {
         "date": "2025-10-01",
-        "rank": 267,
-        "elo": 1035.15
+        "rank": 258,
+        "elo": 1035.09
       },
       {
         "date": "2025-11-01",
-        "rank": 526,
-        "elo": 1004.48
+        "rank": 533,
+        "elo": 1004.42
       },
       {
         "date": "2025-12-01",
-        "rank": 528,
-        "elo": 1004.48
+        "rank": 536,
+        "elo": 1004.42
       },
       {
         "date": "2026-01-01",
-        "rank": 526,
-        "elo": 1004.48
+        "rank": 534,
+        "elo": 1004.42
       },
       {
         "date": "2026-02-01",
-        "rank": 535,
-        "elo": 1004.48
+        "rank": 543,
+        "elo": 1004.42
       },
       {
         "date": "2026-03-01",
-        "rank": 540,
-        "elo": 1004.48
+        "rank": 547,
+        "elo": 1004.42
       },
       {
         "date": "2026-04-01",
-        "rank": 538,
-        "elo": 1004.48
+        "rank": 544,
+        "elo": 1004.42
       },
       {
         "date": "2026-05-01",
-        "rank": 908,
-        "elo": 979.21
+        "rank": 903,
+        "elo": 979.19
       },
       {
         "date": "2026-06-01",
-        "rank": 906,
-        "elo": 979.21
+        "rank": 903,
+        "elo": 979.19
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 904,
+        "elo": 979.19
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 916,
+        "elo": 979.19
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 922,
+        "elo": 979.19
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 930,
+        "elo": 979.19
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 933,
+        "elo": 979.19
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 1499,
+        "elo": 964.74
       }
     ],
     "mw": [
@@ -121,82 +151,136 @@
       },
       {
         "date": "2025-04-01",
-        "rank": 34,
+        "rank": 36,
         "elo": 1037.85
       },
       {
         "date": "2025-05-01",
-        "rank": 34,
+        "rank": 36,
         "elo": 1037.85
       },
       {
         "date": "2025-06-01",
-        "rank": 33,
-        "elo": 1037.85
-      },
-      {
-        "date": "2025-07-01",
         "rank": 34,
         "elo": 1037.85
       },
       {
+        "date": "2025-07-01",
+        "rank": 35,
+        "elo": 1037.85
+      },
+      {
         "date": "2025-08-01",
-        "rank": 33,
+        "rank": 34,
         "elo": 1037.85
       },
       {
         "date": "2025-09-01",
-        "rank": 33,
+        "rank": 34,
         "elo": 1037.85
       },
       {
         "date": "2025-10-01",
-        "rank": 32,
+        "rank": 33,
         "elo": 1037.85
       },
       {
         "date": "2025-11-01",
-        "rank": 111,
+        "rank": 108,
         "elo": 1006.87
       },
       {
         "date": "2025-12-01",
-        "rank": 112,
+        "rank": 109,
         "elo": 1006.87
       },
       {
         "date": "2026-01-01",
-        "rank": 112,
+        "rank": 109,
         "elo": 1006.87
       },
       {
         "date": "2026-02-01",
-        "rank": 114,
+        "rank": 111,
         "elo": 1006.87
       },
       {
         "date": "2026-03-01",
-        "rank": 114,
+        "rank": 111,
         "elo": 1006.87
       },
       {
         "date": "2026-04-01",
-        "rank": 115,
+        "rank": 112,
         "elo": 1006.87
       },
       {
         "date": "2026-05-01",
-        "rank": 170,
-        "elo": 981.63
+        "rank": 171,
+        "elo": 981.67
       },
       {
         "date": "2026-06-01",
         "rank": 170,
-        "elo": 981.63
+        "elo": 981.67
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 169,
+        "elo": 981.67
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 169,
+        "elo": 981.67
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 169,
+        "elo": 981.67
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 172,
+        "elo": 981.67
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 171,
+        "elo": 981.67
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 309,
+        "elo": 967.16
       }
     ]
   },
   "fights": [
+    {
+      "date": "2026-12-05",
+      "weight_class": "mw",
+      "weight_class_name": "Middleweight",
+      "opponent_id": "285ae0b4a68221f4",
+      "opponent_name": "JunYong Park",
+      "result": "sd",
+      "outcome": "L",
+      "p4p_before": 979.19,
+      "p4p_after": 964.74,
+      "p4p_delta": -14.45,
+      "div_before": 981.67,
+      "div_after": 967.16,
+      "div_delta": -14.51,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1028.0107061851231,
+        "loser_p4p": 979.191993489176,
+        "winner_div": 1029.1914670176163,
+        "loser_div": 981.6723433430091
+      }
+    },
     {
       "date": "2026-05-09",
       "weight_class": "mw",
@@ -205,12 +289,21 @@
       "opponent_name": "Roman Kopylov",
       "result": "ud",
       "outcome": "L",
-      "p4p_before": 1004.48,
-      "p4p_after": 979.21,
-      "p4p_delta": -25.27,
+      "p4p_before": 1004.42,
+      "p4p_after": 979.19,
+      "p4p_delta": -25.23,
       "div_before": 1006.87,
-      "div_after": 981.63,
-      "div_delta": -25.24
+      "div_after": 981.67,
+      "div_delta": -25.2,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 986.6197413473791,
+        "loser_p4p": 1004.4205553500941,
+        "winner_div": 989.4653995286678,
+        "loser_div": 1006.8738727288546
+      }
     },
     {
       "date": "2025-11-08",
@@ -220,12 +313,21 @@
       "opponent_name": "Christian Leroy Duncan",
       "result": "ko/tko",
       "outcome": "L",
-      "p4p_before": 1035.15,
-      "p4p_after": 1004.48,
+      "p4p_before": 1035.09,
+      "p4p_after": 1004.42,
       "p4p_delta": -30.67,
       "div_before": 1037.85,
       "div_after": 1006.87,
-      "div_delta": -30.98
+      "div_delta": -30.98,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1041.0223506380712,
+        "loser_p4p": 1035.0876677994459,
+        "winner_div": 1040.3743738145452,
+        "loser_div": 1037.8469082563345
+      }
     },
     {
       "date": "2025-04-12",
@@ -235,12 +337,21 @@
       "opponent_name": "Tresean Gore",
       "result": "ko/tko",
       "outcome": "W",
-      "p4p_before": 1015.83,
-      "p4p_after": 1035.15,
-      "p4p_delta": 19.32,
+      "p4p_before": 1015.76,
+      "p4p_after": 1035.09,
+      "p4p_delta": 19.33,
       "div_before": 1018.69,
       "div_after": 1037.85,
-      "div_delta": 19.16
+      "div_delta": 19.16,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1015.7575805074474,
+        "loser_p4p": 991.1637007176749,
+        "winner_div": 1018.6882204465071,
+        "loser_div": 991.2152257426578
+      }
     },
     {
       "date": "2025-01-11",
@@ -251,11 +362,20 @@
       "result": "ko/tko",
       "outcome": "W",
       "p4p_before": 1000.0,
-      "p4p_after": 1015.83,
-      "p4p_delta": 15.83,
+      "p4p_after": 1015.76,
+      "p4p_delta": 15.76,
       "div_before": 1000.0,
       "div_after": 1018.69,
-      "div_delta": 18.69
+      "div_delta": 18.69,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 914.0625450749524,
+        "winner_div": 1000.0,
+        "loser_div": 964.603650535312
+      }
     }
   ]
 }
