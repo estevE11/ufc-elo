@@ -1,0 +1,4 @@
+.rank-fighter { display: flex; align-items: center; gap: 0.3rem; flex: 1; min-width: 0; }
+.champion-belt { display: inline-flex; flex-shrink: 0; width: 1.65rem; color: var(--gold); }
+.champion-belt svg { display: block; width: 100%; height: auto; }
+.champion-belt-interim { color: var(--silver); }

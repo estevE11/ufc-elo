@@ -1,17 +1,22 @@
 import { fetchJSON, fighterPageUrl } from "./common.js?v=3";
+import { championBelts } from "./champion-belts.js?v=1";
 
 let meta = null;
 let rankings = null;
 let fightersIndex = null;
 let currentMode = "current";
+let champions = [];
 
 async function init() {
   try {
-    [meta, rankings, fightersIndex] = await Promise.all([
+    let titleholders;
+    [meta, rankings, fightersIndex, titleholders] = await Promise.all([
       fetchJSON("meta.json"),
       fetchJSON("rankings.json?v=4"),
       fetchJSON("fighters_index.json"),
+      fetchJSON("champions.json").catch(() => ({ titles: [] })),
     ]);
+    champions = titleholders.titles;
     renderRankings();
     setupModeSwitch();
     setupSearch();
@@ -45,7 +50,7 @@ function renderRankings() {
                 (entry) => `
             <li class="rank-${entry.rank}">
               <span class="mini-rank">#${entry.rank}</span>
-              <a class="fighter-link" href="${fighterPageUrl(entry.fighter_id)}">${entry.name}</a>
+              <span class="rank-fighter"><a class="fighter-link" href="${fighterPageUrl(entry.fighter_id)}">${entry.name}</a>${championBelts(entry.fighter_id, division.code, champions)}</span>
               <span class="elo-score">${entry.elo.toFixed(2)}</span>
             </li>`
               )

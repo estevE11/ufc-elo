@@ -53,6 +53,9 @@ jobs:
       - name: Export site stats (incremental)
         run: python src/export_static_site.py --incremental
 
+      - name: Refresh current champions
+        run: python src/update_champions.py
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
