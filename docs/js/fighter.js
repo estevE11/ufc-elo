@@ -2,13 +2,13 @@ import {
   fetchJSON,
   getFighterIdFromURL,
   fighterPageUrl,
-  formatDelta,
   deltaClass,
   formatResult,
   shortResult,
   shortWeightClass,
   shortDate,
 } from "./common.js?v=2";
+import { eloDeltaMarkup, setupEloTooltips } from "./elo-tooltip.js?v=1";
 
 let chart = null;
 let profile = null;
@@ -251,28 +251,29 @@ function renderFights() {
   const fights = profile.fights;
 
   if (fights.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="8">No rated fights on record.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="9">No rated fights on record.</td></tr>`;
     return;
   }
 
   tbody.innerHTML = fights
-    .map((fight) => {
+    .map((fight, index) => {
       const outcomeClass = fight.outcome === "W" ? "outcome-w" : "outcome-l";
       const divDeltaCls = deltaClass(fight.div_delta);
       return `
-    <tr>
+    <tr data-fight-index="${index}">
       <td class="col-outcome ${outcomeClass}"><span class="outcome-text">${fight.outcome}</span><span class="outcome-bar" aria-hidden="true"></span></td>
       <td class="col-date"><span class="cell-full">${fight.date}</span><span class="cell-short">${shortDate(fight.date)}</span></td>
       <td class="col-div"><span class="cell-full">${fight.weight_class_name}</span><span class="cell-short">${shortWeightClass(fight.weight_class)}</span></td>
       <td class="col-opp"><a href="${fighterPageUrl(fight.opponent_id)}">${fight.opponent_name}</a></td>
       <td class="col-method"><span class="cell-full">${formatResult(fight.result)}</span><span class="cell-short">${shortResult(fight.result)}</span></td>
-      <td class="col-p4p-delta ${deltaClass(fight.p4p_delta)}">${formatDelta(fight.p4p_delta)}</td>
+      <td class="col-p4p-delta ${deltaClass(fight.p4p_delta)}">${eloDeltaMarkup(fight, "p4p")}</td>
       <td class="col-p4p-elo">${fight.p4p_after.toFixed(2)}</td>
-      <td class="col-div-delta ${divDeltaCls}"><span class="cell-full">${formatDelta(fight.div_delta)}</span><span class="cell-short elo-delta-mini ${divDeltaCls}">${formatDelta(fight.div_delta)}</span></td>
+      <td class="col-div-delta ${divDeltaCls}">${eloDeltaMarkup(fight, "div")}</td>
       <td class="col-div-elo">${fight.div_after.toFixed(2)}</td>
     </tr>`;
     })
     .join("");
+  setupEloTooltips(tbody, fights, profile.id, meta.model);
 }
 
 init();

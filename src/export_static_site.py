@@ -146,6 +146,15 @@ class FightRecorder(EloEngine):
                 "winner_div_after": round(winner_state.divisional_elos[weight_class], 2),
                 "loser_div_before": round(l_div_before, 2),
                 "loser_div_after": round(loser_state.divisional_elos[weight_class], 2),
+                "elo_calculation": {
+                    "base_k": float(self.config["BASE_K_FACTOR"]),
+                    "result_multiplier": float(multiplier),
+                    "loss_multiplier": self.loss_multiplier,
+                    "winner_p4p": w_p4p_before,
+                    "loser_p4p": l_p4p_before,
+                    "winner_div": w_div_before,
+                    "loser_div": l_div_before,
+                },
             }
         )
 
@@ -261,6 +270,7 @@ def fighter_fight_list(
                 "div_before": div_before,
                 "div_after": div_after,
                 "div_delta": round(div_after - div_before, 2),
+                "elo_calculation": record["elo_calculation"],
             }
         )
 
@@ -432,6 +442,7 @@ def export_site(
             "STARTING_ELO": config["STARTING_ELO"],
             "BASE_K_FACTOR": config["BASE_K_FACTOR"],
             "LOSS_MULTIPLIER": config.get("LOSS_MULTIPLIER", 1.5),
+            "RESULT_MULTIPLIERS": config["RESULT_MULTIPLIERS"],
         },
     }
     (data_output / "meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
