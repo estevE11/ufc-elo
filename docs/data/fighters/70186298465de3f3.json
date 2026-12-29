@@ -1,0 +1,149 @@
+{
+  "id": "70186298465de3f3",
+  "name": "Dagiisuren Chagnaadorj",
+  "slug": "dagiisuren-chagnaadorj",
+  "last_fight_date": "2026-08-28",
+  "active_current_mode": true,
+  "divisions": [
+    "fw"
+  ],
+  "division_names": {
+    "fw": "Featherweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-05-01",
+        "rank": 527,
+        "elo": 1011.2
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 528,
+        "elo": 1011.2
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 534,
+        "elo": 1011.2
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 316,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 312,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 314,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 313,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 314,
+        "elo": 1031.16
+      }
+    ],
+    "fw": [
+      {
+        "date": "2026-05-01",
+        "rank": 91,
+        "elo": 1011.2
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 93,
+        "elo": 1011.2
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 93,
+        "elo": 1011.2
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 49,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 46,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 46,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 45,
+        "elo": 1031.16
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 45,
+        "elo": 1031.16
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-08-28",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "0efb0d4ebb950fcb",
+      "opponent_name": "YoungJae Song",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 1011.2,
+      "p4p_after": 1031.16,
+      "p4p_delta": 19.96,
+      "div_before": 1011.2,
+      "div_after": 1031.16,
+      "div_delta": 19.96,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1011.2,
+        "loser_p4p": 997.2309822355295,
+        "winner_div": 1011.2,
+        "loser_div": 997.2309822355295
+      }
+    },
+    {
+      "date": "2026-05-28",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "be5fd2ae27d20842",
+      "opponent_name": "Regezhen",
+      "result": "sd",
+      "outcome": "W",
+      "p4p_before": 1000.0,
+      "p4p_after": 1011.2,
+      "p4p_delta": 11.2,
+      "div_before": 1000.0,
+      "div_after": 1011.2,
+      "div_delta": 11.2,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
+    }
+  ]
+}

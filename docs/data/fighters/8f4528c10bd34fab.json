@@ -14,95 +14,95 @@
     "p4p": [
       {
         "date": "2026-04-01",
-        "rank": 1467,
-        "elo": 963.65
+        "rank": 1564,
+        "elo": 963.67
       },
       {
         "date": "2026-05-01",
-        "rank": 1472,
-        "elo": 963.65
+        "rank": 1591,
+        "elo": 963.67
       },
       {
         "date": "2026-06-01",
-        "rank": 1471,
-        "elo": 963.65
+        "rank": 1590,
+        "elo": 963.67
       },
       {
         "date": "2026-07-01",
-        "rank": 1478,
-        "elo": 963.65
+        "rank": 1597,
+        "elo": 963.67
       },
       {
         "date": "2026-08-01",
-        "rank": 1500,
-        "elo": 963.65
+        "rank": 1617,
+        "elo": 963.67
       },
       {
         "date": "2026-09-01",
-        "rank": 1509,
-        "elo": 963.65
+        "rank": 1626,
+        "elo": 963.67
       },
       {
         "date": "2026-10-01",
-        "rank": 888,
-        "elo": 981.88
+        "rank": 944,
+        "elo": 981.9
       },
       {
         "date": "2026-11-01",
-        "rank": 891,
-        "elo": 981.88
+        "rank": 946,
+        "elo": 981.9
       },
       {
         "date": "2026-12-01",
-        "rank": 889,
-        "elo": 981.88
+        "rank": 944,
+        "elo": 981.9
       }
     ],
     "lw": [
       {
         "date": "2026-04-01",
-        "rank": 368,
-        "elo": 963.57
+        "rank": 387,
+        "elo": 963.59
       },
       {
         "date": "2026-05-01",
-        "rank": 369,
-        "elo": 963.57
+        "rank": 388,
+        "elo": 963.59
       },
       {
         "date": "2026-06-01",
-        "rank": 369,
-        "elo": 963.57
+        "rank": 388,
+        "elo": 963.59
       },
       {
         "date": "2026-07-01",
-        "rank": 371,
-        "elo": 963.57
+        "rank": 390,
+        "elo": 963.59
       },
       {
         "date": "2026-08-01",
-        "rank": 377,
-        "elo": 963.57
+        "rank": 395,
+        "elo": 963.59
       },
       {
         "date": "2026-09-01",
-        "rank": 380,
-        "elo": 963.57
+        "rank": 398,
+        "elo": 963.59
       },
       {
         "date": "2026-10-01",
-        "rank": 179,
-        "elo": 986.55
+        "rank": 186,
+        "elo": 986.56
       },
       {
         "date": "2026-11-01",
-        "rank": 181,
-        "elo": 986.55
+        "rank": 187,
+        "elo": 986.56
       },
       {
         "date": "2026-12-01",
-        "rank": 182,
-        "elo": 986.55
+        "rank": 188,
+        "elo": 986.56
       }
     ]
   },
@@ -115,19 +115,19 @@
       "opponent_name": "Nate Landwehr",
       "result": "ko/tko",
       "outcome": "W",
-      "p4p_before": 963.65,
-      "p4p_after": 981.88,
+      "p4p_before": 963.67,
+      "p4p_after": 981.9,
       "p4p_delta": 18.23,
-      "div_before": 963.57,
-      "div_after": 986.55,
-      "div_delta": 22.98,
+      "div_before": 963.59,
+      "div_after": 986.56,
+      "div_delta": 22.97,
       "elo_calculation": {
         "base_k": 32.0,
         "result_multiplier": 1.3,
         "loss_multiplier": 1.5,
-        "winner_p4p": 963.651524320018,
-        "loser_p4p": 920.5465261245903,
-        "winner_div": 963.5728602427182,
+        "winner_p4p": 963.6664342618053,
+        "loser_p4p": 920.5465231176728,
+        "winner_div": 963.587731514093,
         "loser_div": 1000.0
       }
     },
@@ -140,18 +140,18 @@
       "result": "ko/tko",
       "outcome": "L",
       "p4p_before": 1000.0,
-      "p4p_after": 963.65,
-      "p4p_delta": -36.35,
+      "p4p_after": 963.67,
+      "p4p_delta": -36.33,
       "div_before": 1000.0,
-      "div_after": 963.57,
-      "div_delta": -36.43,
+      "div_after": 963.59,
+      "div_delta": -36.41,
       "elo_calculation": {
         "base_k": 32.0,
         "result_multiplier": 1.3,
         "loss_multiplier": 1.5,
-        "winner_p4p": 942.1387747299373,
+        "winner_p4p": 942.30944203379,
         "loser_p4p": 1000.0,
-        "winner_div": 941.2378826643771,
+        "winner_div": 941.4082539868699,
         "loser_div": 1000.0
       }
     }

@@ -1,0 +1,269 @@
+{
+  "id": "031da10a00c8ccd4",
+  "name": "Jin Aoi",
+  "slug": "jin-aoi",
+  "last_fight_date": "2026-05-28",
+  "active_current_mode": true,
+  "divisions": [
+    "fw"
+  ],
+  "division_names": {
+    "fw": "Featherweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2025-05-01",
+        "rank": 851,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-06-01",
+        "rank": 847,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-07-01",
+        "rank": 842,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-08-01",
+        "rank": 842,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-09-01",
+        "rank": 850,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-10-01",
+        "rank": 855,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-11-01",
+        "rank": 858,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-12-01",
+        "rank": 859,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-01-01",
+        "rank": 860,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-02-01",
+        "rank": 863,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-03-01",
+        "rank": 870,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-04-01",
+        "rank": 873,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-05-01",
+        "rank": 1863,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 1867,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1875,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1891,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1902,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1910,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1916,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 1922,
+        "elo": 951.35
+      }
+    ],
+    "fw": [
+      {
+        "date": "2025-05-01",
+        "rank": 143,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-06-01",
+        "rank": 144,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-07-01",
+        "rank": 146,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-08-01",
+        "rank": 146,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-09-01",
+        "rank": 147,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-10-01",
+        "rank": 148,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-11-01",
+        "rank": 149,
+        "elo": 983.2
+      },
+      {
+        "date": "2025-12-01",
+        "rank": 149,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-01-01",
+        "rank": 149,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-02-01",
+        "rank": 151,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-03-01",
+        "rank": 154,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-04-01",
+        "rank": 157,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-05-01",
+        "rank": 342,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 348,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 349,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 351,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 355,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 360,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 361,
+        "elo": 951.35
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 361,
+        "elo": 951.35
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-05-28",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "0efb0d4ebb950fcb",
+      "opponent_name": "YoungJae Song",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 983.2,
+      "p4p_after": 951.35,
+      "p4p_delta": -31.85,
+      "div_before": 983.2,
+      "div_after": 951.35,
+      "div_delta": -31.85,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 976.0,
+        "loser_p4p": 983.2,
+        "winner_div": 976.0,
+        "loser_div": 983.2
+      }
+    },
+    {
+      "date": "2025-05-22",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "29ab96eae72bad9f",
+      "opponent_name": "ChangMin Yoon",
+      "result": "sd",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 983.2,
+      "p4p_delta": -16.8,
+      "div_before": 1000.0,
+      "div_after": 983.2,
+      "div_delta": -16.8,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
+    }
+  ]
+}

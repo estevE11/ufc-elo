@@ -1,0 +1,125 @@
+{
+  "id": "a53657e43b00614e",
+  "name": "GwanWoo Lim",
+  "slug": "gwanwoo-lim",
+  "last_fight_date": "2026-05-28",
+  "active_current_mode": true,
+  "divisions": [
+    "fw"
+  ],
+  "division_names": {
+    "fw": "Featherweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-05-01",
+        "rank": 1067,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 1065,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 1068,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1085,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1092,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1099,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1099,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 1098,
+        "elo": 976.0
+      }
+    ],
+    "fw": [
+      {
+        "date": "2026-05-01",
+        "rank": 203,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 204,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 204,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 203,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 206,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 206,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 208,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 208,
+        "elo": 976.0
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-05-28",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "ff584c17bccbae0b",
+      "opponent_name": "Ahejiang Ailinuer",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 976.0,
+      "p4p_delta": -24.0,
+      "div_before": 1000.0,
+      "div_after": 976.0,
+      "div_delta": -24.0,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
+    }
+  ]
+}

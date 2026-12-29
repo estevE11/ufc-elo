@@ -14,105 +14,105 @@
     "p4p": [
       {
         "date": "2026-03-01",
-        "rank": 1113,
-        "elo": 971.58
+        "rank": 1177,
+        "elo": 971.59
       },
       {
         "date": "2026-04-01",
-        "rank": 1119,
-        "elo": 971.58
+        "rank": 1183,
+        "elo": 971.59
       },
       {
         "date": "2026-05-01",
-        "rank": 1114,
-        "elo": 971.58
+        "rank": 1192,
+        "elo": 971.59
       },
       {
         "date": "2026-06-01",
-        "rank": 1112,
-        "elo": 971.58
+        "rank": 1190,
+        "elo": 971.59
       },
       {
         "date": "2026-07-01",
-        "rank": 1117,
-        "elo": 971.58
+        "rank": 1195,
+        "elo": 971.59
       },
       {
         "date": "2026-08-01",
-        "rank": 2001,
-        "elo": 942.93
+        "rank": 2132,
+        "elo": 942.94
       },
       {
         "date": "2026-09-01",
-        "rank": 2012,
-        "elo": 942.93
+        "rank": 2143,
+        "elo": 942.94
       },
       {
         "date": "2026-10-01",
-        "rank": 2019,
-        "elo": 942.93
+        "rank": 2151,
+        "elo": 942.94
       },
       {
         "date": "2026-11-01",
-        "rank": 2026,
-        "elo": 942.93
+        "rank": 2158,
+        "elo": 942.94
       },
       {
         "date": "2026-12-01",
-        "rank": 2031,
-        "elo": 942.93
+        "rank": 2163,
+        "elo": 942.94
       }
     ],
     "lhw": [
       {
         "date": "2026-03-01",
-        "rank": 142,
-        "elo": 971.73
+        "rank": 143,
+        "elo": 971.74
       },
       {
         "date": "2026-04-01",
-        "rank": 142,
-        "elo": 971.73
+        "rank": 143,
+        "elo": 971.74
       },
       {
         "date": "2026-05-01",
-        "rank": 142,
-        "elo": 971.73
+        "rank": 143,
+        "elo": 971.74
       },
       {
         "date": "2026-06-01",
-        "rank": 142,
-        "elo": 971.73
+        "rank": 143,
+        "elo": 971.74
       },
       {
         "date": "2026-07-01",
-        "rank": 145,
-        "elo": 971.73
+        "rank": 146,
+        "elo": 971.74
       },
       {
         "date": "2026-08-01",
-        "rank": 253,
-        "elo": 943.06
+        "rank": 252,
+        "elo": 943.07
       },
       {
         "date": "2026-09-01",
-        "rank": 256,
-        "elo": 943.06
+        "rank": 255,
+        "elo": 943.07
       },
       {
         "date": "2026-10-01",
-        "rank": 256,
-        "elo": 943.06
+        "rank": 255,
+        "elo": 943.07
       },
       {
         "date": "2026-11-01",
-        "rank": 257,
-        "elo": 943.06
+        "rank": 256,
+        "elo": 943.07
       },
       {
         "date": "2026-12-01",
-        "rank": 260,
-        "elo": 943.06
+        "rank": 259,
+        "elo": 943.07
       }
     ]
   },
@@ -125,20 +125,20 @@
       "opponent_name": "Lucas Fernando",
       "result": "ko/tko",
       "outcome": "L",
-      "p4p_before": 971.58,
-      "p4p_after": 942.93,
+      "p4p_before": 971.59,
+      "p4p_after": 942.94,
       "p4p_delta": -28.65,
-      "div_before": 971.73,
-      "div_after": 943.06,
+      "div_before": 971.74,
+      "div_after": 943.07,
       "div_delta": -28.67,
       "elo_calculation": {
         "base_k": 32.0,
         "result_multiplier": 1.3,
         "loss_multiplier": 1.5,
         "winner_p4p": 1000.0,
-        "loser_p4p": 971.5849196022383,
+        "loser_p4p": 971.5941277050581,
         "winner_div": 1000.0,
-        "loser_div": 971.7263567774794
+        "loser_div": 971.7356070960328
       }
     },
     {
@@ -150,18 +150,18 @@
       "result": "ud",
       "outcome": "L",
       "p4p_before": 1000.0,
-      "p4p_after": 971.58,
-      "p4p_delta": -28.42,
+      "p4p_after": 971.59,
+      "p4p_delta": -28.41,
       "div_before": 1000.0,
-      "div_after": 971.73,
-      "div_delta": -28.27,
+      "div_after": 971.74,
+      "div_delta": -28.26,
       "elo_calculation": {
         "base_k": 32.0,
         "result_multiplier": 1.0,
         "loss_multiplier": 1.5,
-        "winner_p4p": 935.349161557762,
+        "winner_p4p": 935.4871215989339,
         "loser_p4p": 1000.0,
-        "winner_div": 937.4660440806423,
+        "winner_div": 937.6043315447735,
         "loser_div": 1000.0
       }
     }

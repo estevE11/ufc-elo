@@ -1,0 +1,125 @@
+{
+  "id": "be5fd2ae27d20842",
+  "name": "Regezhen",
+  "slug": "regezhen",
+  "last_fight_date": "2026-05-28",
+  "active_current_mode": true,
+  "divisions": [
+    "fw"
+  ],
+  "division_names": {
+    "fw": "Featherweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2026-05-01",
+        "rank": 887,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 890,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 890,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 899,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 904,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 912,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 914,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 912,
+        "elo": 983.2
+      }
+    ],
+    "fw": [
+      {
+        "date": "2026-05-01",
+        "rank": 163,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 165,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 165,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 163,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 165,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 165,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 167,
+        "elo": 983.2
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 166,
+        "elo": 983.2
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-05-28",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "70186298465de3f3",
+      "opponent_name": "Dagiisuren Chagnaadorj",
+      "result": "sd",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 983.2,
+      "p4p_delta": -16.8,
+      "div_before": 1000.0,
+      "div_after": 983.2,
+      "div_delta": -16.8,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 0.7,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
+    }
+  ]
+}

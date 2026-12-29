@@ -14,14 +14,14 @@
     "p4p": [
       {
         "date": "2026-12-01",
-        "rank": 1079,
+        "rank": 1152,
         "elo": 974.74
       }
     ],
     "lw": [
       {
         "date": "2026-12-01",
-        "rank": 304,
+        "rank": 312,
         "elo": 970.24
       }
     ]
@@ -45,7 +45,7 @@
         "base_k": 32.0,
         "result_multiplier": 1.3,
         "loss_multiplier": 1.5,
-        "winner_p4p": 1067.0067555311925,
+        "winner_p4p": 1067.0073205767087,
         "loser_p4p": 1000.0,
         "winner_div": 1016.0,
         "loser_div": 1000.0

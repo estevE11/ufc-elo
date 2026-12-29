@@ -1,0 +1,413 @@
+{
+  "id": "0efb0d4ebb950fcb",
+  "name": "YoungJae Song",
+  "slug": "youngjae-song",
+  "last_fight_date": "2026-08-28",
+  "active_current_mode": true,
+  "divisions": [
+    "fw"
+  ],
+  "division_names": {
+    "fw": "Featherweight"
+  },
+  "rank_history": {
+    "p4p": [
+      {
+        "date": "2024-05-01",
+        "rank": 952,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-06-01",
+        "rank": 953,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-07-01",
+        "rank": 957,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-08-01",
+        "rank": 968,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-09-01",
+        "rank": 966,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-10-01",
+        "rank": 966,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-11-01",
+        "rank": 967,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-12-01",
+        "rank": 965,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-01-01",
+        "rank": 973,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-02-01",
+        "rank": 979,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-03-01",
+        "rank": 982,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-04-01",
+        "rank": 978,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-05-01",
+        "rank": 993,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-06-01",
+        "rank": 995,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-07-01",
+        "rank": 991,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-08-01",
+        "rank": 990,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-09-01",
+        "rank": 1000,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-10-01",
+        "rank": 1002,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-11-01",
+        "rank": 1006,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-12-01",
+        "rank": 1011,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-01-01",
+        "rank": 1015,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-02-01",
+        "rank": 1013,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-03-01",
+        "rank": 1019,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-04-01",
+        "rank": 1021,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-05-01",
+        "rank": 676,
+        "elo": 997.23
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 681,
+        "elo": 997.23
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 682,
+        "elo": 997.23
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 1510,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 1521,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 1528,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 1532,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 1534,
+        "elo": 967.28
+      }
+    ],
+    "fw": [
+      {
+        "date": "2024-05-01",
+        "rank": 159,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-06-01",
+        "rank": 159,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-07-01",
+        "rank": 158,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-08-01",
+        "rank": 159,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-09-01",
+        "rank": 161,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-10-01",
+        "rank": 162,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-11-01",
+        "rank": 161,
+        "elo": 976.0
+      },
+      {
+        "date": "2024-12-01",
+        "rank": 160,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-01-01",
+        "rank": 160,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-02-01",
+        "rank": 161,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-03-01",
+        "rank": 162,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-04-01",
+        "rank": 165,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-05-01",
+        "rank": 172,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-06-01",
+        "rank": 172,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-07-01",
+        "rank": 172,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-08-01",
+        "rank": 174,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-09-01",
+        "rank": 176,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-10-01",
+        "rank": 177,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-11-01",
+        "rank": 178,
+        "elo": 976.0
+      },
+      {
+        "date": "2025-12-01",
+        "rank": 179,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-01-01",
+        "rank": 180,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-02-01",
+        "rank": 182,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-03-01",
+        "rank": 186,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-04-01",
+        "rank": 187,
+        "elo": 976.0
+      },
+      {
+        "date": "2026-05-01",
+        "rank": 114,
+        "elo": 997.23
+      },
+      {
+        "date": "2026-06-01",
+        "rank": 117,
+        "elo": 997.23
+      },
+      {
+        "date": "2026-07-01",
+        "rank": 117,
+        "elo": 997.23
+      },
+      {
+        "date": "2026-08-01",
+        "rank": 286,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-09-01",
+        "rank": 289,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-10-01",
+        "rank": 291,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-11-01",
+        "rank": 291,
+        "elo": 967.28
+      },
+      {
+        "date": "2026-12-01",
+        "rank": 291,
+        "elo": 967.28
+      }
+    ]
+  },
+  "fights": [
+    {
+      "date": "2026-08-28",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "70186298465de3f3",
+      "opponent_name": "Dagiisuren Chagnaadorj",
+      "result": "sub",
+      "outcome": "L",
+      "p4p_before": 997.23,
+      "p4p_after": 967.28,
+      "p4p_delta": -29.95,
+      "div_before": 997.23,
+      "div_after": 967.28,
+      "div_delta": -29.95,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1011.2,
+        "loser_p4p": 997.2309822355295,
+        "winner_div": 1011.2,
+        "loser_div": 997.2309822355295
+      }
+    },
+    {
+      "date": "2026-05-28",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "031da10a00c8ccd4",
+      "opponent_name": "Jin Aoi",
+      "result": "sub",
+      "outcome": "W",
+      "p4p_before": 976.0,
+      "p4p_after": 997.23,
+      "p4p_delta": 21.23,
+      "div_before": 976.0,
+      "div_after": 997.23,
+      "div_delta": 21.23,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.3,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 976.0,
+        "loser_p4p": 983.2,
+        "winner_div": 976.0,
+        "loser_div": 983.2
+      }
+    },
+    {
+      "date": "2024-05-18",
+      "weight_class": "fw",
+      "weight_class_name": "Featherweight",
+      "opponent_id": "49f4171f14f54220",
+      "opponent_name": "Masuto Kawana",
+      "result": "ud",
+      "outcome": "L",
+      "p4p_before": 1000.0,
+      "p4p_after": 976.0,
+      "p4p_delta": -24.0,
+      "div_before": 1000.0,
+      "div_after": 976.0,
+      "div_delta": -24.0,
+      "elo_calculation": {
+        "base_k": 32.0,
+        "result_multiplier": 1.0,
+        "loss_multiplier": 1.5,
+        "winner_p4p": 1000.0,
+        "loser_p4p": 1000.0,
+        "winner_div": 1000.0,
+        "loser_div": 1000.0
+      }
+    }
+  ]
+}

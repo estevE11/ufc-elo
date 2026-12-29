@@ -6,7 +6,7 @@
         "rank": 1,
         "fighter_id": "07f72a2a7591b409",
         "name": "Jon Jones",
-        "elo": 1293.4
+        "elo": 1293.41
       },
       {
         "rank": 2,
@@ -48,7 +48,7 @@
         "rank": 8,
         "fighter_id": "787bb1f087ccff8a",
         "name": "Ciryl Gane",
-        "elo": 1167.5
+        "elo": 1167.51
       },
       {
         "rank": 9,
@@ -98,7 +98,7 @@
         "rank": 6,
         "fighter_id": "0ff11cc094e887bc",
         "name": "Cain Velasquez",
-        "elo": 1109.12
+        "elo": 1109.13
       },
       {
         "rank": 7,
@@ -154,7 +154,7 @@
         "rank": 5,
         "fighter_id": "b4b496ec2197ee3e",
         "name": "Navajo Stirling",
-        "elo": 1112.7
+        "elo": 1111.77
       },
       {
         "rank": 6,
@@ -234,7 +234,7 @@
         "rank": 8,
         "fighter_id": "232c582f29f8f65e",
         "name": "Gegard Mousasi",
-        "elo": 1093.85
+        "elo": 1093.87
       },
       {
         "rank": 9,
@@ -340,7 +340,7 @@
         "rank": 5,
         "fighter_id": "17734443a833cdf7",
         "name": "Quillan Salkilld",
-        "elo": 1111.54
+        "elo": 1112.11
       },
       {
         "rank": 6,
@@ -508,7 +508,7 @@
         "rank": 2,
         "fighter_id": "17e97649403ba428",
         "name": "Joshua Van",
-        "elo": 1145.36
+        "elo": 1147.4
       },
       {
         "rank": 3,
@@ -526,7 +526,7 @@
         "rank": 5,
         "fighter_id": "a0f0004aadf10b71",
         "name": "Alexandre Pantoja",
-        "elo": 1086.94
+        "elo": 1087.27
       },
       {
         "rank": 6,
@@ -542,21 +542,21 @@
       },
       {
         "rank": 8,
+        "fighter_id": "4461d7e47375a895",
+        "name": "Tatsuro Taira",
+        "elo": 1079.81
+      },
+      {
+        "rank": 9,
         "fighter_id": "aa72b0f831d0bfe5",
         "name": "Deiveson Figueiredo",
         "elo": 1079.7
       },
       {
-        "rank": 9,
-        "fighter_id": "4461d7e47375a895",
-        "name": "Tatsuro Taira",
-        "elo": 1077.75
-      },
-      {
         "rank": 10,
-        "fighter_id": "792be9a24df82ed6",
-        "name": "Brandon Moreno",
-        "elo": 1056.0
+        "fighter_id": "2f43a3e82661fa99",
+        "name": "Rei Tsuruya",
+        "elo": 1057.91
       }
     ],
     "wsw": [
@@ -600,7 +600,7 @@
         "rank": 7,
         "fighter_id": "545092d13c67aa49",
         "name": "Alexia Thainara",
-        "elo": 1064.99
+        "elo": 1065.04
       },
       {
         "rank": 8,
@@ -632,7 +632,7 @@
         "rank": 2,
         "fighter_id": "262d32ebda89efc4",
         "name": "Natalia Silva",
-        "elo": 1129.76
+        "elo": 1130.43
       },
       {
         "rank": 3,
@@ -662,7 +662,7 @@
         "rank": 7,
         "fighter_id": "04835018f90b118c",
         "name": "Casey O'Neill",
-        "elo": 1057.44
+        "elo": 1057.5
       },
       {
         "rank": 8,
@@ -826,7 +826,7 @@
         "rank": 3,
         "fighter_id": "787bb1f087ccff8a",
         "name": "Ciryl Gane",
-        "elo": 1167.5
+        "elo": 1167.51
       },
       {
         "rank": 4,
@@ -854,21 +854,21 @@
       },
       {
         "rank": 8,
+        "fighter_id": "17e97649403ba428",
+        "name": "Joshua Van",
+        "elo": 1147.22
+      },
+      {
+        "rank": 9,
         "fighter_id": "767755fd74662dbf",
         "name": "Khamzat Chimaev",
         "elo": 1146.94
       },
       {
-        "rank": 9,
+        "rank": 10,
         "fighter_id": "9014c02eff8b3d62",
         "name": "Carlos Ulberg",
         "elo": 1145.95
-      },
-      {
-        "rank": 10,
-        "fighter_id": "17e97649403ba428",
-        "name": "Joshua Van",
-        "elo": 1145.19
       }
     ],
     "hw": [
@@ -950,7 +950,7 @@
         "rank": 3,
         "fighter_id": "b4b496ec2197ee3e",
         "name": "Navajo Stirling",
-        "elo": 1112.7
+        "elo": 1111.77
       },
       {
         "rank": 4,
@@ -962,13 +962,13 @@
         "rank": 5,
         "fighter_id": "95aff2fd8d09a5f0",
         "name": "Abdul Rakhman Yakhyaev",
-        "elo": 1064.63
+        "elo": 1064.69
       },
       {
         "rank": 6,
         "fighter_id": "2e19380f34871c6a",
         "name": "Dominick Reyes",
-        "elo": 1057.15
+        "elo": 1057.18
       },
       {
         "rank": 7,
@@ -980,7 +980,7 @@
         "rank": 8,
         "fighter_id": "1c23ec2f1b71be40",
         "name": "Iwo Baraniewski",
-        "elo": 1036.43
+        "elo": 1036.37
       },
       {
         "rank": 9,
@@ -992,7 +992,7 @@
         "rank": 10,
         "fighter_id": "a495f599e787614f",
         "name": "Alonzo Menifield",
-        "elo": 1034.47
+        "elo": 1035.32
       }
     ],
     "mw": [
@@ -1142,7 +1142,7 @@
         "rank": 4,
         "fighter_id": "17734443a833cdf7",
         "name": "Quillan Salkilld",
-        "elo": 1111.54
+        "elo": 1112.11
       },
       {
         "rank": 5,
@@ -1164,15 +1164,15 @@
       },
       {
         "rank": 8,
-        "fighter_id": "58bbef3770bb2dfc",
-        "name": "Joel Alvarez",
-        "elo": 1083.88
+        "fighter_id": "06626b6287e1ae1e",
+        "name": "Chris Padilla",
+        "elo": 1084.92
       },
       {
         "rank": 9,
-        "fighter_id": "06626b6287e1ae1e",
-        "name": "Chris Padilla",
-        "elo": 1081.7
+        "fighter_id": "58bbef3770bb2dfc",
+        "name": "Joel Alvarez",
+        "elo": 1083.88
       },
       {
         "rank": 10,
@@ -1310,7 +1310,7 @@
         "rank": 1,
         "fighter_id": "17e97649403ba428",
         "name": "Joshua Van",
-        "elo": 1145.36
+        "elo": 1147.4
       },
       {
         "rank": 2,
@@ -1322,7 +1322,7 @@
         "rank": 3,
         "fighter_id": "a0f0004aadf10b71",
         "name": "Alexandre Pantoja",
-        "elo": 1086.94
+        "elo": 1087.27
       },
       {
         "rank": 4,
@@ -1338,33 +1338,33 @@
       },
       {
         "rank": 6,
+        "fighter_id": "4461d7e47375a895",
+        "name": "Tatsuro Taira",
+        "elo": 1079.81
+      },
+      {
+        "rank": 7,
         "fighter_id": "aa72b0f831d0bfe5",
         "name": "Deiveson Figueiredo",
         "elo": 1079.7
       },
       {
-        "rank": 7,
-        "fighter_id": "4461d7e47375a895",
-        "name": "Tatsuro Taira",
-        "elo": 1077.75
-      },
-      {
         "rank": 8,
-        "fighter_id": "792be9a24df82ed6",
-        "name": "Brandon Moreno",
-        "elo": 1056.0
+        "fighter_id": "2f43a3e82661fa99",
+        "name": "Rei Tsuruya",
+        "elo": 1057.91
       },
       {
         "rank": 9,
-        "fighter_id": "8d3273573b85be09",
-        "name": "Asu Almabayev",
-        "elo": 1052.21
+        "fighter_id": "792be9a24df82ed6",
+        "name": "Brandon Moreno",
+        "elo": 1056.17
       },
       {
         "rank": 10,
-        "fighter_id": "83455a9d17f57dae",
-        "name": "Rafael Estevam",
-        "elo": 1045.86
+        "fighter_id": "8d3273573b85be09",
+        "name": "Asu Almabayev",
+        "elo": 1052.21
       }
     ],
     "wsw": [
@@ -1408,7 +1408,7 @@
         "rank": 7,
         "fighter_id": "545092d13c67aa49",
         "name": "Alexia Thainara",
-        "elo": 1064.99
+        "elo": 1065.04
       },
       {
         "rank": 8,
@@ -1440,7 +1440,7 @@
         "rank": 2,
         "fighter_id": "262d32ebda89efc4",
         "name": "Natalia Silva",
-        "elo": 1129.76
+        "elo": 1130.43
       },
       {
         "rank": 3,
@@ -1470,7 +1470,7 @@
         "rank": 7,
         "fighter_id": "04835018f90b118c",
         "name": "Casey O'Neill",
-        "elo": 1057.44
+        "elo": 1057.5
       },
       {
         "rank": 8,
@@ -1622,7 +1622,7 @@
         "rank": 1,
         "fighter_id": "07f72a2a7591b409",
         "name": "Jon Jones",
-        "elo": 1293.4
+        "elo": 1293.41
       },
       {
         "rank": 2,
@@ -1634,7 +1634,7 @@
         "rank": 3,
         "fighter_id": "1f454354805b6f75",
         "name": "Anderson Silva",
-        "elo": 1246.89
+        "elo": 1246.91
       },
       {
         "rank": 4,
@@ -1696,7 +1696,7 @@
         "rank": 3,
         "fighter_id": "d28dee5c705991df",
         "name": "Stipe Miocic",
-        "elo": 1169.35
+        "elo": 1169.36
       },
       {
         "rank": 4,
@@ -1794,13 +1794,13 @@
         "rank": 9,
         "fighter_id": "b4b496ec2197ee3e",
         "name": "Navajo Stirling",
-        "elo": 1112.7
+        "elo": 1111.77
       },
       {
         "rank": 10,
         "fighter_id": "e90a2f22417af68e",
         "name": "Azamat Murzakanov",
-        "elo": 1106.33
+        "elo": 1106.41
       }
     ],
     "mw": [
@@ -1808,7 +1808,7 @@
         "rank": 1,
         "fighter_id": "1f454354805b6f75",
         "name": "Anderson Silva",
-        "elo": 1215.45
+        "elo": 1215.48
       },
       {
         "rank": 2,
@@ -1862,7 +1862,7 @@
         "rank": 10,
         "fighter_id": "7a703c565ccaa18f",
         "name": "Jacare Souza",
-        "elo": 1116.0
+        "elo": 1116.01
       }
     ],
     "ww": [
@@ -2122,15 +2122,15 @@
       },
       {
         "rank": 2,
-        "fighter_id": "a0f0004aadf10b71",
-        "name": "Alexandre Pantoja",
-        "elo": 1146.13
+        "fighter_id": "17e97649403ba428",
+        "name": "Joshua Van",
+        "elo": 1147.4
       },
       {
         "rank": 3,
-        "fighter_id": "17e97649403ba428",
-        "name": "Joshua Van",
-        "elo": 1145.36
+        "fighter_id": "a0f0004aadf10b71",
+        "name": "Alexandre Pantoja",
+        "elo": 1146.13
       },
       {
         "rank": 4,
@@ -2146,15 +2146,15 @@
       },
       {
         "rank": 6,
-        "fighter_id": "75353550928a7921",
-        "name": "Muhammad Mokaev",
-        "elo": 1109.83
+        "fighter_id": "4461d7e47375a895",
+        "name": "Tatsuro Taira",
+        "elo": 1110.95
       },
       {
         "rank": 7,
-        "fighter_id": "4461d7e47375a895",
-        "name": "Tatsuro Taira",
-        "elo": 1108.89
+        "fighter_id": "75353550928a7921",
+        "name": "Muhammad Mokaev",
+        "elo": 1109.83
       },
       {
         "rank": 8,
@@ -2248,7 +2248,7 @@
         "rank": 2,
         "fighter_id": "262d32ebda89efc4",
         "name": "Natalia Silva",
-        "elo": 1129.76
+        "elo": 1130.43
       },
       {
         "rank": 3,

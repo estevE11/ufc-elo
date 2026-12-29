@@ -14,8 +14,8 @@
     "p4p": [
       {
         "date": "2026-12-01",
-        "rank": 1581,
-        "elo": 960.52
+        "rank": 1703,
+        "elo": 960.36
       }
     ],
     "catch": [
@@ -36,8 +36,8 @@
       "result": "ko/tko",
       "outcome": "L",
       "p4p_before": 1000.0,
-      "p4p_after": 960.52,
-      "p4p_delta": -39.48,
+      "p4p_after": 960.36,
+      "p4p_delta": -39.64,
       "div_before": 1000.0,
       "div_after": 968.8,
       "div_delta": -31.2,
@@ -45,7 +45,7 @@
         "base_k": 32.0,
         "result_multiplier": 1.3,
         "loss_multiplier": 1.5,
-        "winner_p4p": 905.4977638994723,
+        "winner_p4p": 903.626463481876,
         "loser_p4p": 1000.0,
         "winner_div": 1000.0,
         "loser_div": 1000.0
