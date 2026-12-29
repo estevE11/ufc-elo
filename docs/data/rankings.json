@@ -1190,57 +1190,57 @@
       },
       {
         "rank": 2,
-        "fighter_id": "54f64b5e283b0ce7",
-        "name": "Ilia Topuria",
-        "elo": 1147.55
-      },
-      {
-        "rank": 3,
-        "fighter_id": "150ff4cc642270b9",
-        "name": "Max Holloway",
-        "elo": 1143.95
-      },
-      {
-        "rank": 4,
-        "fighter_id": "f4c49976c75c5ab2",
-        "name": "Conor McGregor",
-        "elo": 1138.7
-      },
-      {
-        "rank": 5,
         "fighter_id": "396fe87b84ac2e1c",
         "name": "Lerone Murphy",
         "elo": 1114.15
       },
       {
-        "rank": 6,
+        "rank": 3,
         "fighter_id": "76e2870ffafbe38f",
         "name": "Movsar Evloev",
         "elo": 1106.1
       },
       {
-        "rank": 7,
+        "rank": 4,
         "fighter_id": "040a74bb0a465c54",
         "name": "Arnold Allen",
         "elo": 1100.12
       },
       {
-        "rank": 8,
+        "rank": 5,
         "fighter_id": "239d8e5359022f3b",
         "name": "Kevin Vallejos",
         "elo": 1086.02
       },
       {
-        "rank": 9,
+        "rank": 6,
         "fighter_id": "791c8437b341fba5",
         "name": "Joanderson Brito",
         "elo": 1084.83
       },
       {
-        "rank": 10,
+        "rank": 7,
         "fighter_id": "b8bbdeff718dbb7d",
         "name": "Pat Sabatini",
         "elo": 1084.74
+      },
+      {
+        "rank": 8,
+        "fighter_id": "52ef95b5860fb28c",
+        "name": "Jean Silva",
+        "elo": 1084.47
+      },
+      {
+        "rank": 9,
+        "fighter_id": "20bccc9bb4ceb23e",
+        "name": "Melquizael Costa",
+        "elo": 1082.63
+      },
+      {
+        "rank": 10,
+        "fighter_id": "f166e93d04a8c274",
+        "name": "Diego Lopes",
+        "elo": 1077.64
       }
     ],
     "bw": [
@@ -1252,57 +1252,57 @@
       },
       {
         "rank": 2,
-        "fighter_id": "cb696ebfb6598724",
-        "name": "Aljamain Sterling",
-        "elo": 1129.89
-      },
-      {
-        "rank": 3,
         "fighter_id": "b50a426a33da0012",
         "name": "Sean O'Malley",
         "elo": 1117.7
       },
       {
-        "rank": 4,
+        "rank": 3,
         "fighter_id": "c03520b5c88ed6b4",
         "name": "Merab Dvalishvili",
         "elo": 1110.14
       },
       {
-        "rank": 5,
+        "rank": 4,
         "fighter_id": "bc711b6dd95c1af6",
         "name": "Mario Bautista",
         "elo": 1110.05
       },
       {
-        "rank": 6,
+        "rank": 5,
         "fighter_id": "fe2babf95de24fb1",
         "name": "Raul Rosas Jr.",
         "elo": 1093.46
       },
       {
-        "rank": 7,
+        "rank": 6,
         "fighter_id": "a09ed60aa67a3f67",
         "name": "Farid Basharat",
         "elo": 1089.56
       },
       {
-        "rank": 8,
+        "rank": 7,
         "fighter_id": "efb96bf3e9ada36f",
         "name": "Song Yadong",
         "elo": 1087.25
       },
       {
-        "rank": 9,
+        "rank": 8,
         "fighter_id": "cc1a8b4b38b92c6d",
         "name": "Montel Jackson",
         "elo": 1085.63
       },
       {
-        "rank": 10,
+        "rank": 9,
         "fighter_id": "6e743a33d56bdaa4",
         "name": "Payton Talbott",
         "elo": 1076.63
+      },
+      {
+        "rank": 10,
+        "fighter_id": "7478b7f959ba61f5",
+        "name": "Elijah Smith",
+        "elo": 1072.89
       }
     ],
     "flw": [
@@ -1332,39 +1332,39 @@
       },
       {
         "rank": 5,
-        "fighter_id": "056c493bbd76a918",
-        "name": "Henry Cejudo",
-        "elo": 1080.8
-      },
-      {
-        "rank": 6,
         "fighter_id": "4461d7e47375a895",
         "name": "Tatsuro Taira",
         "elo": 1079.81
       },
       {
-        "rank": 7,
-        "fighter_id": "aa72b0f831d0bfe5",
-        "name": "Deiveson Figueiredo",
-        "elo": 1079.7
-      },
-      {
-        "rank": 8,
+        "rank": 6,
         "fighter_id": "2f43a3e82661fa99",
         "name": "Rei Tsuruya",
         "elo": 1057.91
       },
       {
-        "rank": 9,
+        "rank": 7,
         "fighter_id": "792be9a24df82ed6",
         "name": "Brandon Moreno",
         "elo": 1056.17
       },
       {
-        "rank": 10,
+        "rank": 8,
         "fighter_id": "8d3273573b85be09",
         "name": "Asu Almabayev",
         "elo": 1052.21
+      },
+      {
+        "rank": 9,
+        "fighter_id": "b1f21ce050035d58",
+        "name": "Andre Lima",
+        "elo": 1047.81
+      },
+      {
+        "rank": 10,
+        "fighter_id": "83455a9d17f57dae",
+        "name": "Rafael Estevam",
+        "elo": 1045.86
       }
     ],
     "wsw": [
@@ -1382,51 +1382,51 @@
       },
       {
         "rank": 3,
-        "fighter_id": "47b63240018d5d86",
-        "name": "Rose Namajunas",
-        "elo": 1075.29
-      },
-      {
-        "rank": 4,
         "fighter_id": "cffb87059e645bd1",
         "name": "Denise Gomes",
         "elo": 1068.93
       },
       {
-        "rank": 5,
+        "rank": 4,
         "fighter_id": "7447e9f28508106a",
         "name": "Mackenzie Dern",
         "elo": 1068.18
       },
       {
-        "rank": 6,
+        "rank": 5,
         "fighter_id": "745fa7b605f8e2da",
         "name": "Fatima Kline",
         "elo": 1066.84
       },
       {
-        "rank": 7,
+        "rank": 6,
         "fighter_id": "545092d13c67aa49",
         "name": "Alexia Thainara",
         "elo": 1065.04
       },
       {
-        "rank": 8,
+        "rank": 7,
         "fighter_id": "38c7f72747f4f712",
         "name": "Gillian Robertson",
         "elo": 1051.49
       },
       {
-        "rank": 9,
+        "rank": 8,
         "fighter_id": "7dda2cf308f24a02",
         "name": "Virna Jandiroba",
         "elo": 1048.8
       },
       {
-        "rank": 10,
+        "rank": 9,
         "fighter_id": "bc7d1ad49fcb2d08",
         "name": "Jaqueline Amorim",
         "elo": 1047.1
+      },
+      {
+        "rank": 10,
+        "fighter_id": "8e5d953bdb9ae5e7",
+        "name": "Loopy Godinez",
+        "elo": 1039.14
       }
     ],
     "wflw": [
@@ -1542,77 +1542,29 @@
       },
       {
         "rank": 9,
-        "fighter_id": "68d4a891e5cf2029",
-        "name": "Tracy Cortez",
-        "elo": 1030.18
+        "fighter_id": "81d2c551886bd5a1",
+        "name": "Alice Pereira",
+        "elo": 1020.87
       },
       {
         "rank": 10,
-        "fighter_id": "a9e260472d321361",
-        "name": "Jasmine Jasudavicius",
-        "elo": 1022.04
+        "fighter_id": "3253b16d38ae087d",
+        "name": "Julianna Pena",
+        "elo": 1020.01
       }
     ],
     "wfw": [
       {
         "rank": 1,
-        "fighter_id": "80fa8218c99f9c58",
-        "name": "Amanda Nunes",
-        "elo": 1069.04
-      },
-      {
-        "rank": 2,
-        "fighter_id": "68d35296f566792b",
-        "name": "Josiane Nunes",
-        "elo": 1028.43
-      },
-      {
-        "rank": 3,
-        "fighter_id": "d3f5d33d61cd00c9",
-        "name": "Norma Dumont",
-        "elo": 1027.93
-      },
-      {
-        "rank": 4,
         "fighter_id": "b9706f80d005036c",
         "name": "Ketlen Vieira",
         "elo": 1015.96
       },
       {
-        "rank": 5,
-        "fighter_id": "f9ab66e67240db7b",
-        "name": "Joselyne Edwards",
-        "elo": 1014.9
-      },
-      {
-        "rank": 6,
-        "fighter_id": "351c4ec637380ad5",
-        "name": "Karol Rosa",
-        "elo": 986.82
-      },
-      {
-        "rank": 7,
-        "fighter_id": "a78a87d8c2bbb1cb",
-        "name": "Julija Stoliarenko",
-        "elo": 983.2
-      },
-      {
-        "rank": 8,
-        "fighter_id": "af9efbfd63d39734",
-        "name": "Chelsea Chandler",
-        "elo": 976.86
-      },
-      {
-        "rank": 9,
+        "rank": 2,
         "fighter_id": "9cdd2da1a9104a0b",
         "name": "Macy Chiasson",
         "elo": 975.27
-      },
-      {
-        "rank": 10,
-        "fighter_id": "06e4245d16fc5315",
-        "name": "Ailin Perez",
-        "elo": 968.8
       }
     ]
   },
