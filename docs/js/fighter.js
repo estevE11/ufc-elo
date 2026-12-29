@@ -8,7 +8,7 @@ import {
   shortWeightClass,
   shortDate,
 } from "./common.js?v=2";
-import { eloDeltaMarkup, setupEloTooltips } from "./elo-tooltip.js?v=1";
+import { eloDeltaMarkup, setupEloTooltips } from "./elo-tooltip.js?v=2";
 
 let chart = null;
 let profile = null;

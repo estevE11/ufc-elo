@@ -100,6 +100,16 @@ export function formulaMarkup(fight, rating) {
 }
 
 export function setupEloTooltips(tbody, fights, fighterId, model) {
+  // Keep the component styled even when the page or shared stylesheet is cached.
+  let stylesheet = document.getElementById("elo-tooltip-styles");
+  if (!stylesheet) {
+    stylesheet = document.createElement("link");
+    stylesheet.id = "elo-tooltip-styles";
+    stylesheet.rel = "stylesheet";
+    document.head.append(stylesheet);
+  }
+  stylesheet.href = new URL("../css/elo-tooltip.css?v=1", import.meta.url).href;
+
   const tooltip = document.createElement("div");
   tooltip.id = "elo-formula-tooltip";
   tooltip.className = "elo-formula-tooltip";
