@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from elo_engine import run_engine
-from export_static_site import FightRecorder, active_fighter_ids, build_rankings, export_site
+from export_static_site import FightRecorder, active_fighter_ids, add_activity_ranks, build_rankings, export_site
 from elo_engine import load_config
 from scrape_ufcstats import BASE_URL, FIGHTS_COLUMNS, UFCStatsScraper
 
@@ -243,6 +243,43 @@ class HistoricalRepairTests(unittest.TestCase):
             expected = json.loads((clean_site / "data" / "fighters" / f"{fighter}.json").read_text())
             self.assertEqual(actual, expected, fighter)
         self.assertEqual(json.loads((site / "data" / "meta.json").read_text())["latest_fight_date"], "2022-01-01")
+
+
+class ActivityHistoryTests(unittest.TestCase):
+    def test_expiry_and_return_change_rank_without_changing_elo(self):
+        months = ["2020-01-01", "2022-01-01", "2022-02-01", "2022-06-01"]
+        rows = pd.DataFrame([
+            {"date": pd.Timestamp(date), "fighter_id": fighter, "weight_class": "fw", "rank": rank, "elo": elo}
+            for date in months for fighter, rank, elo in [("c", 1, 1500), ("a", 2, 1400), ("b", 3, 1200)]
+        ])
+        records = [
+            {"date": date, "weight_class": division, "winner_id": fighter, "loser_id": "other"}
+            for date, division, fighter in [("2020-01-01", "fw", "c"), ("2020-01-31", "fw", "a"),
+                                          ("2020-01-31", "fw", "b"), ("2022-01-01", "fw", "b"),
+                                          ("2022-06-01", "fw", "a")]
+        ]
+        actual = add_activity_ranks(rows, records)
+        a = actual[actual.fighter_id.eq("a")].sort_values("date")
+        b = actual[actual.fighter_id.eq("b")].sort_values("date")
+        self.assertEqual(list(a.active_rank.iloc[[0, 1, 3]]), [2, 1, 1])
+        self.assertTrue(pd.isna(a.active_rank.iloc[2]))
+        self.assertEqual(list(b.active_rank), [3, 2, 1, 2])
+        self.assertEqual(list(b.elo), [1200] * 4)
+        self.assertEqual(list(b["rank"]), [3] * 4)
+
+    def test_activity_in_another_division_only_restores_p4p(self):
+        rows = pd.DataFrame([
+            {"date": pd.Timestamp("2022-06-01"), "fighter_id": "a", "weight_class": code, "rank": 1, "elo": 1200}
+            for code in ("fw", "ww", "p4p")
+        ])
+        records = [
+            {"date": date, "weight_class": code, "winner_id": "a", "loser_id": "b"}
+            for date, code in [("2020-01-01", "fw"), ("2022-06-12", "ww")]
+        ]
+        actual = add_activity_ranks(rows, records).set_index("weight_class")
+        self.assertTrue(pd.isna(actual.loc["fw", "active_rank"]))
+        self.assertEqual(actual.loc["ww", "active_rank"], 1)
+        self.assertEqual(actual.loc["p4p", "active_rank"], 1)
 
 
 class DivisionActivityTests(unittest.TestCase):

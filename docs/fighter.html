@@ -6,6 +6,7 @@
   <title>Fighter Profile — UFC Elo</title>
   <link rel="stylesheet" href="css/style.css?v=4">
   <link id="elo-tooltip-styles" rel="stylesheet" href="css/elo-tooltip.css?v=1">
+  <link rel="stylesheet" href="css/fighter-chart.css?v=1">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -34,6 +35,8 @@
         </div>
       </div>
       <div id="chart-filters" class="chart-filters"></div>
+      <label class="chart-activity-toggle"><input id="chart-activity-filter" type="checkbox" checked> Two-year activity filter</label>
+      <p id="chart-activity-note" class="chart-activity-note"></p>
       <div class="chart-container">
         <canvas id="rank-chart"></canvas>
       </div>
@@ -71,6 +74,6 @@
     </div>
   </footer>
 
-  <script type="module" src="js/fighter.js?v=4"></script>
+  <script type="module" src="js/fighter.js?v=5"></script>
 </body>
 </html>

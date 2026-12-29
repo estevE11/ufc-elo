@@ -111,6 +111,8 @@ The site includes:
 - **Main page** — top 10 per weight class and P4P, with modes for *Current* ratings (a rated fight in that division within two years; P4P accepts any division), *Historical* ratings (all fighters kept), and *Peak performance* (each fighter's highest-ever Elo)
 - **Fighter profiles** — P4P/division rank chart over time, full fight history with Elo changes. Hover or focus a change for 2 seconds to see the formula alongside the fight's actual inputs.
 
+Profile charts default to a two-year activity filter. Both lines break during inactivity; the underlying Elo values stay unchanged. Filtered ranks are recalculated each month using eligible fighters in that division (any division for P4P). Disable the filter to see the complete Elo line and all-fighter ranks. Monthly points use month-end activity, capped at the latest fight date for the final month.
+
 Preview locally with any static server (ES modules require HTTP):
 
 ```bash

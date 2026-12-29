@@ -1,0 +1,14 @@
+.chart-activity-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.82rem;
+}
+.chart-activity-toggle input { accent-color: var(--accent); }
+.chart-activity-note {
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin: 0.4rem 0 1rem;
+}

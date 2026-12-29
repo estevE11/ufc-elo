@@ -47,6 +47,7 @@ async function init() {
     ]);
     renderProfile();
     renderChartFilters();
+    document.getElementById("chart-activity-filter").addEventListener("change", renderChart);
     renderChart();
     renderFights();
     setupCompare(fighterId);
@@ -97,8 +98,23 @@ function renderChartFilters() {
   });
 }
 
+function chartPointRadius(context) {
+  const points = context.dataset.data;
+  const index = context.dataIndex;
+  return points[index] != null && points[index - 1] == null && points[index + 1] == null ? 3 : 0;
+}
+
 function renderChart() {
   const history = profile.rank_history[activeChartDivision] || [];
+  const filterControl = document.getElementById("chart-activity-filter");
+  const activityAvailable = history.every((p) => Object.hasOwn(p, "active_rank"));
+  filterControl.disabled = !activityAvailable;
+  const activityFilter = filterControl.checked && activityAvailable;
+  document.getElementById("chart-activity-note").textContent = !activityAvailable
+    ? "Activity history is updating. Showing the full history temporarily."
+    : activityFilter
+    ? "Gaps mark more than two years without a rated fight. Ranks include active fighters only; Elo is unchanged. P4P counts any division. Monthly points reflect month-end activity."
+    : "All fighters included, regardless of inactivity. Monthly Elo values are unchanged.";
   const canvas = document.getElementById("rank-chart");
   const title = document.getElementById("chart-title");
 
@@ -123,8 +139,8 @@ function renderChart() {
   }
 
   const labels = history.map((p) => p.date);
-  const ranks = history.map((p) => p.rank);
-  const elos = history.map((p) => p.elo);
+  const ranks = history.map((p) => activityFilter ? (p.active_rank ?? null) : p.rank);
+  const elos = history.map((p) => activityFilter && p.active_rank == null ? null : p.elo);
 
   chart = new Chart(canvas, {
     type: "line",
@@ -133,22 +149,24 @@ function renderChart() {
       datasets: [
         {
           label: "Rank",
+          spanGaps: false,
           data: ranks,
           borderColor: "#d20a0a",
           backgroundColor: "rgba(210, 10, 10, 0.1)",
           yAxisID: "yRank",
           tension: 0.2,
-          pointRadius: 0,
+          pointRadius: chartPointRadius,
           pointHoverRadius: 4,
           borderWidth: 2,
         },
         {
           label: "Elo",
+          spanGaps: false,
           data: elos,
           borderColor: "#666",
           yAxisID: "yElo",
           tension: 0.2,
-          pointRadius: 0,
+          pointRadius: chartPointRadius,
           pointHoverRadius: 4,
           borderWidth: 1,
           borderDash: [4, 4],

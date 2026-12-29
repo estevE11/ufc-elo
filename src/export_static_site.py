@@ -29,6 +29,7 @@ from elo_engine import (  # noqa: E402
 
 INACTIVITY_YEARS_CURRENT_MODE = 2
 TOP_N = 10
+RANK_HISTORY_VERSION = 2
 
 DIVISIONS: list[dict[str, str]] = [
     {"code": "p4p", "name": "Pound for Pound", "gender": "all"},
@@ -197,6 +198,40 @@ def active_fighter_ids(
     return {fid for fid, fight_date in last_fight_dates.items() if fight_date >= cutoff}
 
 
+def add_activity_ranks(rank_table: pd.DataFrame, fight_records: list[dict[str, Any]]) -> pd.DataFrame:
+    """Rank only eligible fighters at each monthly observation; retain all Elo values."""
+    if rank_table.empty:
+        return rank_table.assign(active_rank=pd.Series(dtype="Int64"))
+    events = pd.DataFrame([
+        {"fight_date": record["date"], "fighter_id": fighter_id, "weight_class": division}
+        for record in fight_records
+        for fighter_id in (record["winner_id"], record["loser_id"])
+        for division in (P4P_LABEL, record["weight_class"])
+    ])
+    table = rank_table.copy()
+    if events.empty:
+        return table.assign(active_rank=pd.Series(pd.NA, index=table.index, dtype="Int64"))
+    events["fight_date"] = pd.to_datetime(events["fight_date"]).astype("datetime64[ns]")
+    table["date"] = pd.to_datetime(table["date"]).astype("datetime64[ns]")
+    # MS snapshots contain the month's last Elo, so activity uses the same month-end.
+    table["as_of"] = (table["date"] + pd.offsets.MonthEnd(0)).clip(upper=events["fight_date"].max())
+    for key in ("fighter_id", "weight_class"):
+        table[key] = table[key].astype(str)
+        events[key] = events[key].astype(str)
+    table = pd.merge_asof(
+        table.sort_values("as_of"), events.sort_values("fight_date"),
+        left_on="as_of", right_on="fight_date", by=["fighter_id", "weight_class"],
+        direction="backward",
+    )
+    eligible = table["fight_date"] >= table["as_of"] - pd.DateOffset(years=INACTIVITY_YEARS_CURRENT_MODE)
+    table["active_rank"] = pd.Series(pd.NA, index=table.index, dtype="Int64")
+    table.loc[eligible, "active_rank"] = (
+        table.loc[eligible].groupby(["date", "weight_class"])["rank"]
+        .rank(method="first").astype("Int64")
+    )
+    return table.drop(columns=["as_of", "fight_date"])
+
+
 def build_rankings(
     rating_rows: pd.DataFrame,
     active_ids: set[str] | None,
@@ -306,6 +341,7 @@ def fighter_rank_history(
                 "date": row.date.strftime("%Y-%m-%d"),
                 "rank": int(row.rank),
                 "elo": float(row.elo),
+                "active_rank": int(row.active_rank) if pd.notna(row.active_rank) else None,
             }
             for row in class_rows.itertuples(index=False)
         ]
@@ -324,6 +360,7 @@ def save_export_state(state_path: Path, processed_fight_ids: set[str]) -> None:
     payload = {
         "processed_fight_ids": sorted(processed_fight_ids),
         "fight_count": len(processed_fight_ids),
+        "rank_history_version": RANK_HISTORY_VERSION,
     }
     state_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
@@ -414,6 +451,12 @@ def export_site(
     fighters_output.mkdir(parents=True, exist_ok=True)
     state_path = data_output / "export_state.json"
 
+    if incremental and state_path.exists():
+        state = json.loads(state_path.read_text(encoding="utf-8"))
+        if state.get("rank_history_version") != RANK_HISTORY_VERSION:
+            print("Refreshing all profiles for activity-filtered ranking histories.")
+            incremental = False
+
     processed_fight_ids = load_export_state(state_path) if incremental else set()
     new_fights, affected_ids = new_fights_since(fights_df, processed_fight_ids)
     if incremental and not new_fights.empty:
@@ -429,7 +472,8 @@ def export_site(
         print("No new fights; updating rankings and meta only.")
         fighters_to_export: set[str] = set()
     elif incremental:
-        fighters_to_export = affected_ids
+        # A fight can change everybody's rank, including fighters who did not compete.
+        fighters_to_export = set(fighter_names)
         print(f"Incremental export: {len(new_fights)} new fights, {len(fighters_to_export)} fighters.")
     else:
         fighters_to_export = set(fighter_names.keys())
@@ -444,10 +488,11 @@ def export_site(
 
     reference_date = snapshots["date"].max()
     latest_ratings = snapshots[snapshots["date"] == reference_date].copy()
-    rank_table = compute_rank_table(snapshots)
-    active_ids = active_fighter_ids(recorder.last_fight_dates, reference_date)
+    rank_table = add_activity_ranks(compute_rank_table(snapshots), recorder.fight_records)
+    activity_date = fights_sorted["date"].max()
+    active_ids = active_fighter_ids(recorder.last_fight_dates, activity_date)
     active_ids_by_division = {
-        code: active_fighter_ids(dates, reference_date)
+        code: active_fighter_ids(dates, activity_date)
         for code, dates in recorder.last_division_fight_dates.items()
     }
     active_ids_by_division[P4P_LABEL] = active_ids
