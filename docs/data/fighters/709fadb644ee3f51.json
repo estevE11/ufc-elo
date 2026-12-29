@@ -15,224 +15,268 @@
       {
         "date": "2025-03-01",
         "rank": 1444,
-        "elo": 965.6
+        "elo": 965.6,
+        "active_rank": 577
       },
       {
         "date": "2025-04-01",
         "rank": 1437,
-        "elo": 965.6
+        "elo": 965.6,
+        "active_rank": 569
       },
       {
         "date": "2025-05-01",
         "rank": 1469,
-        "elo": 965.6
+        "elo": 965.6,
+        "active_rank": 587
       },
       {
         "date": "2025-06-01",
         "rank": 1473,
-        "elo": 965.6
+        "elo": 965.6,
+        "active_rank": 587
       },
       {
         "date": "2025-07-01",
         "rank": 1472,
-        "elo": 965.6
+        "elo": 965.6,
+        "active_rank": 580
       },
       {
         "date": "2025-08-01",
         "rank": 2241,
-        "elo": 935.49
+        "elo": 935.49,
+        "active_rank": 712
       },
       {
         "date": "2025-09-01",
         "rank": 2251,
-        "elo": 935.49
+        "elo": 935.49,
+        "active_rank": 717
       },
       {
         "date": "2025-10-01",
         "rank": 2253,
-        "elo": 935.49
+        "elo": 935.49,
+        "active_rank": 718
       },
       {
         "date": "2025-11-01",
         "rank": 2261,
-        "elo": 935.49
+        "elo": 935.49,
+        "active_rank": 724
       },
       {
         "date": "2025-12-01",
         "rank": 2267,
-        "elo": 935.49
+        "elo": 935.49,
+        "active_rank": 730
       },
       {
         "date": "2026-01-01",
         "rank": 2264,
-        "elo": 935.49
+        "elo": 935.49,
+        "active_rank": 726
       },
       {
         "date": "2026-02-01",
         "rank": 2269,
-        "elo": 935.49
+        "elo": 935.49,
+        "active_rank": 726
       },
       {
         "date": "2026-03-01",
         "rank": 1736,
-        "elo": 954.42
+        "elo": 954.42,
+        "active_rank": 644
       },
       {
         "date": "2026-04-01",
         "rank": 1748,
-        "elo": 954.42
+        "elo": 954.42,
+        "active_rank": 656
       },
       {
         "date": "2026-05-01",
         "rank": 1778,
-        "elo": 954.42
+        "elo": 954.42,
+        "active_rank": 671
       },
       {
         "date": "2026-06-01",
         "rank": 1782,
-        "elo": 954.42
+        "elo": 954.42,
+        "active_rank": 671
       },
       {
         "date": "2026-07-01",
         "rank": 1790,
-        "elo": 954.42
+        "elo": 954.42,
+        "active_rank": 677
       },
       {
         "date": "2026-08-01",
         "rank": 1122,
-        "elo": 975.44
+        "elo": 975.44,
+        "active_rank": 535
       },
       {
         "date": "2026-09-01",
         "rank": 1129,
-        "elo": 975.44
+        "elo": 975.44,
+        "active_rank": 541
       },
       {
         "date": "2026-10-01",
         "rank": 1135,
-        "elo": 975.44
+        "elo": 975.44,
+        "active_rank": 543
       },
       {
         "date": "2026-11-01",
         "rank": 674,
-        "elo": 997.71
+        "elo": 997.71,
+        "active_rank": 386
       },
       {
         "date": "2026-12-01",
         "rank": 675,
-        "elo": 997.71
+        "elo": 997.71,
+        "active_rank": 385
       }
     ],
     "lhw": [
       {
         "date": "2025-03-01",
         "rank": 179,
-        "elo": 965.74
+        "elo": 965.74,
+        "active_rank": 41
       },
       {
         "date": "2025-04-01",
         "rank": 178,
-        "elo": 965.74
+        "elo": 965.74,
+        "active_rank": 40
       },
       {
         "date": "2025-05-01",
         "rank": 177,
-        "elo": 965.74
+        "elo": 965.74,
+        "active_rank": 39
       },
       {
         "date": "2025-06-01",
         "rank": 176,
-        "elo": 965.74
+        "elo": 965.74,
+        "active_rank": 37
       },
       {
         "date": "2025-07-01",
         "rank": 176,
-        "elo": 965.74
+        "elo": 965.74,
+        "active_rank": 37
       },
       {
         "date": "2025-08-01",
         "rank": 252,
-        "elo": 937.6
+        "elo": 937.6,
+        "active_rank": 47
       },
       {
         "date": "2025-09-01",
         "rank": 251,
-        "elo": 937.6
+        "elo": 937.6,
+        "active_rank": 47
       },
       {
         "date": "2025-10-01",
         "rank": 251,
-        "elo": 937.6
+        "elo": 937.6,
+        "active_rank": 47
       },
       {
         "date": "2025-11-01",
         "rank": 253,
-        "elo": 937.6
+        "elo": 937.6,
+        "active_rank": 49
       },
       {
         "date": "2025-12-01",
         "rank": 254,
-        "elo": 937.6
+        "elo": 937.6,
+        "active_rank": 50
       },
       {
         "date": "2026-01-01",
         "rank": 253,
-        "elo": 937.6
+        "elo": 937.6,
+        "active_rank": 49
       },
       {
         "date": "2026-02-01",
         "rank": 253,
-        "elo": 937.6
+        "elo": 937.6,
+        "active_rank": 48
       },
       {
         "date": "2026-03-01",
         "rank": 206,
-        "elo": 956.45
+        "elo": 956.45,
+        "active_rank": 44
       },
       {
         "date": "2026-04-01",
         "rank": 206,
-        "elo": 956.45
+        "elo": 956.45,
+        "active_rank": 45
       },
       {
         "date": "2026-05-01",
         "rank": 206,
-        "elo": 956.45
+        "elo": 956.45,
+        "active_rank": 45
       },
       {
         "date": "2026-06-01",
         "rank": 204,
-        "elo": 956.45
+        "elo": 956.45,
+        "active_rank": 42
       },
       {
         "date": "2026-07-01",
         "rank": 208,
-        "elo": 956.45
+        "elo": 956.45,
+        "active_rank": 46
       },
       {
         "date": "2026-08-01",
         "rank": 119,
-        "elo": 977.47
+        "elo": 977.47,
+        "active_rank": 40
       },
       {
         "date": "2026-09-01",
         "rank": 120,
-        "elo": 977.47
+        "elo": 977.47,
+        "active_rank": 41
       },
       {
         "date": "2026-10-01",
         "rank": 120,
-        "elo": 977.47
+        "elo": 977.47,
+        "active_rank": 40
       },
       {
         "date": "2026-11-01",
         "rank": 77,
-        "elo": 999.62
+        "elo": 999.62,
+        "active_rank": 30
       },
       {
         "date": "2026-12-01",
         "rank": 78,
-        "elo": 999.62
+        "elo": 999.62,
+        "active_rank": 31
       }
     ]
   },

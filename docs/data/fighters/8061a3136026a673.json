@@ -15,74 +15,88 @@
       {
         "date": "2026-06-01",
         "rank": 534,
-        "elo": 1010.14
+        "elo": 1010.14,
+        "active_rank": 331
       },
       {
         "date": "2026-07-01",
         "rank": 540,
-        "elo": 1010.14
+        "elo": 1010.14,
+        "active_rank": 336
       },
       {
         "date": "2026-08-01",
         "rank": 941,
-        "elo": 981.28
+        "elo": 981.28,
+        "active_rank": 492
       },
       {
         "date": "2026-09-01",
         "rank": 946,
-        "elo": 981.28
+        "elo": 981.28,
+        "active_rank": 496
       },
       {
         "date": "2026-10-01",
         "rank": 953,
-        "elo": 981.28
+        "elo": 981.28,
+        "active_rank": 501
       },
       {
         "date": "2026-11-01",
         "rank": 955,
-        "elo": 981.28
+        "elo": 981.28,
+        "active_rank": 498
       },
       {
         "date": "2026-12-01",
         "rank": 953,
-        "elo": 981.28
+        "elo": 981.28,
+        "active_rank": 494
       }
     ],
     "wflw": [
       {
         "date": "2026-06-01",
         "rank": 25,
-        "elo": 1010.14
+        "elo": 1010.14,
+        "active_rank": 15
       },
       {
         "date": "2026-07-01",
         "rank": 26,
-        "elo": 1010.14
+        "elo": 1010.14,
+        "active_rank": 16
       },
       {
         "date": "2026-08-01",
         "rank": 47,
-        "elo": 981.29
+        "elo": 981.29,
+        "active_rank": 24
       },
       {
         "date": "2026-09-01",
         "rank": 47,
-        "elo": 981.29
+        "elo": 981.29,
+        "active_rank": 24
       },
       {
         "date": "2026-10-01",
         "rank": 48,
-        "elo": 981.29
+        "elo": 981.29,
+        "active_rank": 26
       },
       {
         "date": "2026-11-01",
         "rank": 48,
-        "elo": 981.29
+        "elo": 981.29,
+        "active_rank": 26
       },
       {
         "date": "2026-12-01",
         "rank": 48,
-        "elo": 981.29
+        "elo": 981.29,
+        "active_rank": 26
       }
     ]
   },

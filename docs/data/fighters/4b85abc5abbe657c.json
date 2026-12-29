@@ -15,74 +15,88 @@
       {
         "date": "2026-06-01",
         "rank": 1312,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 578
       },
       {
         "date": "2026-07-01",
         "rank": 1319,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 583
       },
       {
         "date": "2026-08-01",
         "rank": 1337,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 588
       },
       {
         "date": "2026-09-01",
         "rank": 1345,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 595
       },
       {
         "date": "2026-10-01",
         "rank": 1353,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 598
       },
       {
         "date": "2026-11-01",
         "rank": 1355,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 591
       },
       {
         "date": "2026-12-01",
         "rank": 1356,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 589
       }
     ],
     "ww": [
       {
         "date": "2026-06-01",
         "rank": 325,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 82
       },
       {
         "date": "2026-07-01",
         "rank": 325,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 82
       },
       {
         "date": "2026-08-01",
         "rank": 323,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 76
       },
       {
         "date": "2026-09-01",
         "rank": 324,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 77
       },
       {
         "date": "2026-10-01",
         "rank": 326,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 78
       },
       {
         "date": "2026-11-01",
         "rank": 326,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 77
       },
       {
         "date": "2026-12-01",
         "rank": 326,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 75
       }
     ]
   },

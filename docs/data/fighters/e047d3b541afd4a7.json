@@ -15,74 +15,88 @@
       {
         "date": "2026-06-01",
         "rank": 413,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 258
       },
       {
         "date": "2026-07-01",
         "rank": 417,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 261
       },
       {
         "date": "2026-08-01",
         "rank": 425,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 268
       },
       {
         "date": "2026-09-01",
         "rank": 426,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 268
       },
       {
         "date": "2026-10-01",
         "rank": 424,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 265
       },
       {
         "date": "2026-11-01",
         "rank": 254,
-        "elo": 1037.8
+        "elo": 1037.8,
+        "active_rank": 178
       },
       {
         "date": "2026-12-01",
         "rank": 255,
-        "elo": 1037.8
+        "elo": 1037.8,
+        "active_rank": 177
       }
     ],
     "ww": [
       {
         "date": "2026-06-01",
         "rank": 81,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 41
       },
       {
         "date": "2026-07-01",
         "rank": 81,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 42
       },
       {
         "date": "2026-08-01",
         "rank": 83,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 42
       },
       {
         "date": "2026-09-01",
         "rank": 83,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 42
       },
       {
         "date": "2026-10-01",
         "rank": 81,
-        "elo": 1020.8
+        "elo": 1020.8,
+        "active_rank": 40
       },
       {
         "date": "2026-11-01",
         "rank": 46,
-        "elo": 1038.03
+        "elo": 1038.03,
+        "active_rank": 28
       },
       {
         "date": "2026-12-01",
         "rank": 45,
-        "elo": 1038.03
+        "elo": 1038.03,
+        "active_rank": 25
       }
     ]
   },

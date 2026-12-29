@@ -15,144 +15,172 @@
       {
         "date": "2025-11-01",
         "rank": 1423,
-        "elo": 967.6
+        "elo": 967.6,
+        "active_rank": 580
       },
       {
         "date": "2025-12-01",
         "rank": 1428,
-        "elo": 967.6
+        "elo": 967.6,
+        "active_rank": 586
       },
       {
         "date": "2026-01-01",
         "rank": 1429,
-        "elo": 967.6
+        "elo": 967.6,
+        "active_rank": 587
       },
       {
         "date": "2026-02-01",
         "rank": 1430,
-        "elo": 967.6
+        "elo": 967.6,
+        "active_rank": 587
       },
       {
         "date": "2026-03-01",
         "rank": 1439,
-        "elo": 967.6
+        "elo": 967.6,
+        "active_rank": 589
       },
       {
         "date": "2026-04-01",
         "rank": 1445,
-        "elo": 967.6
+        "elo": 967.6,
+        "active_rank": 593
       },
       {
         "date": "2026-05-01",
         "rank": 2397,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 758
       },
       {
         "date": "2026-06-01",
         "rank": 2407,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 759
       },
       {
         "date": "2026-07-01",
         "rank": 2418,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 766
       },
       {
         "date": "2026-08-01",
         "rank": 2440,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 771
       },
       {
         "date": "2026-09-01",
         "rank": 2453,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 779
       },
       {
         "date": "2026-10-01",
         "rank": 2460,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 778
       },
       {
         "date": "2026-11-01",
         "rank": 2467,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 770
       },
       {
         "date": "2026-12-01",
         "rank": 2472,
-        "elo": 930.47
+        "elo": 930.47,
+        "active_rank": 771
       }
     ],
     "lhw": [
       {
         "date": "2025-11-01",
         "rank": 171,
-        "elo": 967.64
+        "elo": 967.64,
+        "active_rank": 39
       },
       {
         "date": "2025-12-01",
         "rank": 171,
-        "elo": 967.64
+        "elo": 967.64,
+        "active_rank": 39
       },
       {
         "date": "2026-01-01",
         "rank": 172,
-        "elo": 967.64
+        "elo": 967.64,
+        "active_rank": 40
       },
       {
         "date": "2026-02-01",
         "rank": 172,
-        "elo": 967.64
+        "elo": 967.64,
+        "active_rank": 40
       },
       {
         "date": "2026-03-01",
         "rank": 174,
-        "elo": 967.64
+        "elo": 967.64,
+        "active_rank": 39
       },
       {
         "date": "2026-04-01",
         "rank": 174,
-        "elo": 967.64
+        "elo": 967.64,
+        "active_rank": 40
       },
       {
         "date": "2026-05-01",
         "rank": 261,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 50
       },
       {
         "date": "2026-06-01",
         "rank": 260,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 48
       },
       {
         "date": "2026-07-01",
         "rank": 265,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 53
       },
       {
         "date": "2026-08-01",
         "rank": 267,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 56
       },
       {
         "date": "2026-09-01",
         "rank": 270,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 58
       },
       {
         "date": "2026-10-01",
         "rank": 270,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 56
       },
       {
         "date": "2026-11-01",
         "rank": 271,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 55
       },
       {
         "date": "2026-12-01",
         "rank": 273,
-        "elo": 933.49
+        "elo": 933.49,
+        "active_rank": 57
       }
     ]
   },

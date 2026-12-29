@@ -15,54 +15,64 @@
       {
         "date": "2026-08-01",
         "rank": 1310,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 585
       },
       {
         "date": "2026-09-01",
         "rank": 1318,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 592
       },
       {
         "date": "2026-10-01",
         "rank": 1326,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 595
       },
       {
         "date": "2026-11-01",
         "rank": 1328,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 588
       },
       {
         "date": "2026-12-01",
         "rank": 1329,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 586
       }
     ],
     "hw": [
       {
         "date": "2026-08-01",
         "rank": 177,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 46
       },
       {
         "date": "2026-09-01",
         "rank": 178,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 47
       },
       {
         "date": "2026-10-01",
         "rank": 181,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 50
       },
       {
         "date": "2026-11-01",
         "rank": 180,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 45
       },
       {
         "date": "2026-12-01",
         "rank": 180,
-        "elo": 968.8
+        "elo": 968.8,
+        "active_rank": 45
       }
     ]
   },
