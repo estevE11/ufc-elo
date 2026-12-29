@@ -1,0 +1,72 @@
+{
+  "source_url": "https://www.ufc.com/rankings",
+  "updated_at": "2026-12-29T11:37:34.598973+00:00",
+  "titles": [
+    {
+      "fighter_id": "17e97649403ba428",
+      "division": "flw",
+      "division_name": "Flyweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "d661ce4da776fc20",
+      "division": "bw",
+      "division_name": "Bantamweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "e1248941344b3288",
+      "division": "fw",
+      "division_name": "Featherweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "9e8f6c728eb01124",
+      "division": "lw",
+      "division_name": "Lightweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "275aca31f61ba28c",
+      "division": "ww",
+      "division_name": "Welterweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "0d8011111be000b2",
+      "division": "mw",
+      "division_name": "Middleweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "9014c02eff8b3d62",
+      "division": "lhw",
+      "division_name": "Light Heavyweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "787bb1f087ccff8a",
+      "division": "hw",
+      "division_name": "Heavyweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "7447e9f28508106a",
+      "division": "wsw",
+      "division_name": "Women's Strawweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "262d32ebda89efc4",
+      "division": "wflw",
+      "division_name": "Women's Flyweight",
+      "kind": "undisputed"
+    },
+    {
+      "fighter_id": "1af1170ed937cba7",
+      "division": "wbw",
+      "division_name": "Women's Bantamweight",
+      "kind": "undisputed"
+    }
+  ]
+}
