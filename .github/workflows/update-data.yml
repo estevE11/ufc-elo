@@ -56,6 +56,9 @@ jobs:
       - name: Refresh current champions
         run: python src/update_champions.py
 
+      - name: Refresh championship reigns
+        run: python src/update_title_reigns.py
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"

@@ -138,6 +138,8 @@ The site's “Data as of” date is the latest stored fight date. Chart snapshot
 
 Ranking belt badges show current titleholders from UFC's official rankings, refreshed by the GitHub update workflow. A division shows its own belt; P4P shows every division title the fighter currently holds. Gold denotes undisputed titles and silver denotes interim titles. The tooltip names each title, including in historical/peak ranking views. To refresh locally, run `python src/update_champions.py`.
 
+The profile's rank line turns gold during historical divisional title reigns (any division for P4P), including interim titles. Reign dates come from the sourced championship lineage, including vacancies and stripping dates; monthly points use the same month-end sampling as the activity filter. The Elo values and activity gaps are unaffected. Refresh the history feed with `python src/update_title_reigns.py` after refreshing current champions.
+
 ### Weekly automated update
 
 ```bash

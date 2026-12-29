@@ -9,11 +9,13 @@ import {
   shortDate,
 } from "./common.js?v=2";
 import { eloDeltaMarkup, setupEloTooltips } from "./elo-tooltip.js?v=2";
+import { championshipMonths, TITLE_GOLD, RANK_RED } from "./title-reigns.js?v=1";
 
 let chart = null;
 let profile = null;
 let meta = null;
 let activeChartDivision = "p4p";
+let titleReigns = [];
 
 const DIVISION_LABELS = {
   p4p: "P4P",
@@ -41,10 +43,13 @@ async function init() {
   }
 
   try {
-    [meta, profile] = await Promise.all([
+    let championshipHistory;
+    [meta, profile, championshipHistory] = await Promise.all([
       fetchJSON("meta.json"),
       fetchJSON(`fighters/${fighterId}.json`),
+      fetchJSON("title_reigns.json").catch(() => ({ reigns: [] })),
     ]);
+    titleReigns = championshipHistory.reigns;
     renderProfile();
     renderChartFilters();
     document.getElementById("chart-activity-filter").addEventListener("change", renderChart);
@@ -141,6 +146,8 @@ function renderChart() {
   const labels = history.map((p) => p.date);
   const ranks = history.map((p) => activityFilter ? (p.active_rank ?? null) : p.rank);
   const elos = history.map((p) => activityFilter && p.active_rank == null ? null : p.elo);
+  const heldTitle = championshipMonths(history, titleReigns, profile.id, activeChartDivision, meta.latest_fight_date);
+  document.getElementById("chart-activity-note").textContent += " Gold marks championship reigns at monthly samples, including interim titles.";
 
   chart = new Chart(canvas, {
     type: "line",
@@ -151,7 +158,10 @@ function renderChart() {
           label: "Rank",
           spanGaps: false,
           data: ranks,
-          borderColor: "#d20a0a",
+          borderColor: RANK_RED,
+          segment: { borderColor: (ctx) => heldTitle[ctx.p0DataIndex] ? TITLE_GOLD : RANK_RED },
+          pointBackgroundColor: (ctx) => heldTitle[ctx.dataIndex] ? TITLE_GOLD : RANK_RED,
+          pointBorderColor: (ctx) => heldTitle[ctx.dataIndex] ? TITLE_GOLD : RANK_RED,
           backgroundColor: "rgba(210, 10, 10, 0.1)",
           yAxisID: "yRank",
           tension: 0.2,
@@ -183,7 +193,7 @@ function renderChart() {
           callbacks: {
             label(ctx) {
               if (ctx.dataset.label === "Rank") {
-                return `Rank: #${ctx.parsed.y}`;
+                return `Rank: #${ctx.parsed.y}${heldTitle[ctx.dataIndex] ? " · Champion" : ""}`;
               }
               return `Elo: ${ctx.parsed.y.toFixed(2)}`;
             },
