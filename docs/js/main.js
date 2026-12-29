@@ -27,7 +27,7 @@ function renderRankings() {
   const modeData = rankings[currentMode];
 
   const modeSubtitles = {
-    current: `Active fighters only (fought within ${meta.inactivity_years_current_mode} years)`,
+    current: `Fought in that division within ${meta.inactivity_years_current_mode} years · P4P: any division`,
     historical: "All fighters at their latest Elo (no inactivity filter)",
     peak: "All fighters ranked by the highest Elo they ever reached",
   };

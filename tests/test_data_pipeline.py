@@ -15,7 +15,8 @@ from bs4 import BeautifulSoup
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from elo_engine import run_engine
-from export_static_site import export_site
+from export_static_site import FightRecorder, active_fighter_ids, build_rankings, export_site
+from elo_engine import load_config
 from scrape_ufcstats import BASE_URL, FIGHTS_COLUMNS, UFCStatsScraper
 
 CONFIG = Path(__file__).resolve().parents[1] / "config" / "config.json"
@@ -242,6 +243,50 @@ class HistoricalRepairTests(unittest.TestCase):
             expected = json.loads((clean_site / "data" / "fighters" / f"{fighter}.json").read_text())
             self.assertEqual(actual, expected, fighter)
         self.assertEqual(json.loads((site / "data" / "meta.json").read_text())["latest_fight_date"], "2022-01-01")
+
+
+class DivisionActivityTests(unittest.TestCase):
+    def setUp(self):
+        self.recorder = FightRecorder(load_config(CONFIG), {"a": "A", "b": "B"})
+        for date, division, winner, loser in [
+            ("2020-01-01", "fw", "a", "b"),
+            ("2026-01-01", "ww", "b", "a"),
+        ]:
+            self.recorder.process_fight(pd.Series({
+                "date": date, "weight": division, "winner_id": winner,
+                "loser_id": loser, "result": "ud",
+            }))
+
+    def test_wins_and_losses_track_activity_in_each_division(self):
+        for fighter in ("a", "b"):
+            self.assertEqual(self.recorder.last_fight_dates[fighter], pd.Timestamp("2026-01-01"))
+            self.assertEqual(self.recorder.last_division_fight_dates["fw"][fighter], pd.Timestamp("2020-01-01"))
+            self.assertEqual(self.recorder.last_division_fight_dates["ww"][fighter], pd.Timestamp("2026-01-01"))
+
+    def test_current_filters_each_division_before_selecting_top_n(self):
+        reference = pd.Timestamp("2026-12-01")
+        eligibility = {code: active_fighter_ids(dates, reference)
+                       for code, dates in self.recorder.last_division_fight_dates.items()}
+        eligibility["fw"].add("c")
+        eligibility["p4p"] = active_fighter_ids(self.recorder.last_fight_dates, reference)
+        rows = pd.DataFrame([
+            {"fighter_id": fighter, "fighter_name": fighter.upper(), "weight_class": division, "elo_score": elo}
+            for fighter, division, elo in [("a", "fw", 1400), ("c", "fw", 1100),
+                                           ("a", "ww", 1200), ("a", "p4p", 1400)]
+        ])
+        result = build_rankings(rows, None, top_n=1, active_ids_by_division=eligibility)
+        self.assertEqual(result["fw"][0]["fighter_id"], "c")
+        self.assertEqual(result["fw"][0]["rank"], 1)
+        self.assertEqual(result["ww"][0]["fighter_id"], "a")
+        self.assertEqual(result["p4p"][0]["fighter_id"], "a")
+        self.assertEqual(build_rankings(rows, None, top_n=1)["fw"][0]["fighter_id"], "a")
+
+    def test_two_year_cutoff_is_inclusive(self):
+        active = active_fighter_ids({
+            "boundary": pd.Timestamp("2024-12-01"),
+            "too_old": pd.Timestamp("2024-11-30"),
+        }, pd.Timestamp("2026-12-01"))
+        self.assertEqual(active, {"boundary"})
 
 
 if __name__ == "__main__":

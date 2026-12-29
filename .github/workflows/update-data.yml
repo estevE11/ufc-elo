@@ -10,6 +10,10 @@ on:
           - incremental
           - full
         default: incremental
+      refresh_site_only:
+        description: "Refresh the site using existing GitHub data, without scraping or recalculating Elo"
+        type: boolean
+        default: false
 
 concurrency:
   group: ufc-data-update
@@ -37,11 +41,13 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Scrape new events
+        if: ${{ inputs.refresh_site_only != true }}
         env:
           SCRAPE_MODE: ${{ inputs.scrape_mode || 'incremental' }}
         run: python -u src/scrape_ufcstats.py --mode "$SCRAPE_MODE" --data-dir data
 
       - name: Update Elo ratings (incremental)
+        if: ${{ inputs.refresh_site_only != true }}
         run: python src/elo_engine.py --incremental
 
       - name: Export site stats (incremental)

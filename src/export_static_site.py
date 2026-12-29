@@ -62,6 +62,7 @@ class FightRecorder(EloEngine):
         super().__init__(*args, **kwargs)
         self.fight_records: list[dict[str, Any]] = []
         self.last_fight_dates: dict[str, pd.Timestamp] = {}
+        self.last_division_fight_dates: dict[str, dict[str, pd.Timestamp]] = {}
 
     def process_fight(self, fight: pd.Series) -> None:
         result = str(fight.get("result", "")).strip().lower()
@@ -119,6 +120,9 @@ class FightRecorder(EloEngine):
 
         self.last_fight_dates[winner_id] = fight_date
         self.last_fight_dates[loser_id] = fight_date
+        division_dates = self.last_division_fight_dates.setdefault(weight_class, {})
+        division_dates[winner_id] = fight_date
+        division_dates[loser_id] = fight_date
 
         self._append_snapshot(fight_date, winner_id, P4P_LABEL, winner_state.p4p)
         self._append_snapshot(fight_date, loser_id, P4P_LABEL, loser_state.p4p)
@@ -197,15 +201,20 @@ def build_rankings(
     rating_rows: pd.DataFrame,
     active_ids: set[str] | None,
     top_n: int = TOP_N,
+    *,
+    active_ids_by_division: dict[str, set[str]] | None = None,
 ) -> dict[str, list[dict[str, Any]]]:
     if active_ids is not None:
         rating_rows = rating_rows[rating_rows["fighter_id"].isin(active_ids)]
 
     rankings: dict[str, list[dict[str, Any]]] = {}
     for code in RANKING_DIVISION_CODES:
-        division_rows = rating_rows[rating_rows["weight_class"] == code].nlargest(
-            top_n, "elo_score"
-        )
+        division_rows = rating_rows[rating_rows["weight_class"] == code]
+        if active_ids_by_division is not None:
+            division_rows = division_rows[
+                division_rows["fighter_id"].isin(active_ids_by_division.get(code, set()))
+            ]
+        division_rows = division_rows.nlargest(top_n, "elo_score")
         entries: list[dict[str, Any]] = []
         for rank, row in enumerate(division_rows.itertuples(index=False), start=1):
             entries.append(
@@ -437,6 +446,11 @@ def export_site(
     latest_ratings = snapshots[snapshots["date"] == reference_date].copy()
     rank_table = compute_rank_table(snapshots)
     active_ids = active_fighter_ids(recorder.last_fight_dates, reference_date)
+    active_ids_by_division = {
+        code: active_fighter_ids(dates, reference_date)
+        for code, dates in recorder.last_division_fight_dates.items()
+    }
+    active_ids_by_division[P4P_LABEL] = active_ids
 
     meta = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -459,7 +473,9 @@ def export_site(
     rankings = {
         "reference_date": reference_date.strftime("%Y-%m-%d"),
         "historical": build_rankings(latest_ratings, active_ids=None),
-        "current": build_rankings(latest_ratings, active_ids=active_ids),
+        "current": build_rankings(
+            latest_ratings, active_ids=None, active_ids_by_division=active_ids_by_division
+        ),
         "peak": build_rankings(peak_rating_rows(snapshots), active_ids=None),
     }
     (data_output / "rankings.json").write_text(json.dumps(rankings, indent=2), encoding="utf-8")
