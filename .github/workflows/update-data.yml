@@ -2,6 +2,18 @@ name: Update UFC data and site
 
 on:
   workflow_dispatch:
+    inputs:
+      scrape_mode:
+        description: "Incremental update or full historical coverage audit"
+        type: choice
+        options:
+          - incremental
+          - full
+        default: incremental
+
+concurrency:
+  group: ufc-data-update
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -9,6 +21,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -19,8 +32,13 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Test scraper and historical repairs
+        run: python -m unittest discover -s tests -v
+
       - name: Scrape new events
-        run: python src/scrape_ufcstats.py --mode incremental --data-dir data
+        env:
+          SCRAPE_MODE: ${{ inputs.scrape_mode || 'incremental' }}
+        run: python -u src/scrape_ufcstats.py --mode "$SCRAPE_MODE" --data-dir data
 
       - name: Update Elo ratings (incremental)
         run: python src/elo_engine.py --incremental
@@ -39,3 +57,14 @@ jobs:
             git commit -m "chore: update UFC data and site stats"
             git push
           fi
+
+      - name: Upload scraper diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scraper-diagnostics
+          path: |
+            data/scraper_errors.log
+            data/scrape_state.json
+          if-no-files-found: ignore
+          retention-days: 7

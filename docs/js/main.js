@@ -15,7 +15,7 @@ async function init() {
     renderRankings();
     setupModeSwitch();
     setupSearch();
-    document.getElementById("ref-date").textContent = rankings.reference_date;
+    document.getElementById("ref-date").textContent = meta.latest_fight_date || rankings.reference_date;
   } catch (err) {
     document.getElementById("app").innerHTML =
       `<div class="error">Failed to load rankings data. Please refresh and try again.</div>`;

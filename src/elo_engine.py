@@ -394,13 +394,20 @@ def run_engine(
     fights = fights_with_ids(fights_df)
     all_fight_ids = set(fights["fight_id"])
 
-    if incremental and checkpoint_path.exists() and events_path.exists() and output_path.exists():
+    use_checkpoint = incremental and checkpoint_path.exists() and events_path.exists() and output_path.exists()
+    if use_checkpoint:
         processed_ids, fighter_states = load_checkpoint(checkpoint_path)
         new_fights = fights[~fights["fight_id"].isin(processed_ids)]
         if new_fights.empty:
             print("No new fights to process.")
             return pd.read_csv(output_path)
 
+        latest_processed_date = fights.loc[fights["fight_id"].isin(processed_ids), "date"].max()
+        if new_fights["date"].min() <= latest_processed_date:
+            print("Historical fights were backfilled; replaying the full history in date order.")
+            use_checkpoint = False
+
+    if use_checkpoint:
         engine = EloEngine(config=config, fighter_names=fighter_names)
         engine.fighters_state = fighter_states
         engine.starting_elo = float(config["STARTING_ELO"])
@@ -441,7 +448,7 @@ def run_engine(
         processed_ids.update(new_fights["fight_id"])
         print(f"Incremental Elo: {len(new_fights)} new fights, {len(affected_ids)} fighters updated.")
     else:
-        if incremental:
+        if incremental and not (checkpoint_path.exists() and events_path.exists() and output_path.exists()):
             print("Checkpoint or snapshots missing; running full Elo recompute.")
         engine = EloEngine(config=config, fighter_names=fighter_names)
         snapshots = engine.run(fights_df)

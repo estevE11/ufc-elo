@@ -407,6 +407,14 @@ def export_site(
 
     processed_fight_ids = load_export_state(state_path) if incremental else set()
     new_fights, affected_ids = new_fights_since(fights_df, processed_fight_ids)
+    if incremental and not new_fights.empty:
+        processed_dates = pd.to_datetime(
+            fights_df.loc[fights_df["fight_id"].isin(processed_fight_ids), "date"],
+            errors="coerce",
+        )
+        if new_fights["date"].min() <= processed_dates.max():
+            print("Historical fights were backfilled; refreshing every fighter profile and ranking history.")
+            incremental = False
 
     if incremental and new_fights.empty:
         print("No new fights; updating rankings and meta only.")
@@ -433,6 +441,7 @@ def export_site(
     meta = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "reference_date": reference_date.strftime("%Y-%m-%d"),
+        "latest_fight_date": fights_sorted["date"].max().strftime("%Y-%m-%d"),
         "fighter_count": len(fighter_names),
         "fight_count": len(fights_sorted),
         "top_n": TOP_N,

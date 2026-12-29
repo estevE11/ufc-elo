@@ -60,12 +60,14 @@ Run all commands from the repository root.
 ### Scrape fight data
 
 ```bash
-# Full historical backfill (~779 events, several hours)
+# Full audit of every completed event and backfill of missing bouts
 python src/scrape_ufcstats.py --mode full
 
-# Incremental update (page 1 only, stops at first known fight)
+# Fetch new/unverified events and recheck the most recent cards
 python src/scrape_ufcstats.py --mode incremental
 ```
+
+The first run also audits historical events and records each card's complete list of bout IDs in `data/scrape_state.json`. Allow roughly 20–30 minutes for this initial audit. Later incremental runs can skip verified older cards, but never stop just because one bout is already present. Failed fetches, unexpected pages, and incomplete cards fail the command and print diagnostics instead of reporting a successful update.
 
 ### Compute Elo ratings
 
@@ -120,9 +122,11 @@ After new fights are scraped, update only what changed:
 ./scripts/update_data.sh
 ```
 
-This runs an incremental scrape, updates Elo for new fights only, and rewrites fighter profiles for fighters who competed (rankings are always refreshed).
+This verifies event coverage, updates Elo, and refreshes the site. New fights after the existing history use the incremental path. Backfilled historical fights trigger a full Elo replay and refresh every fighter profile, because the restored results can affect later opponents and ranking histories.
 
-To trigger the same pipeline on GitHub: **Actions → Update UFC data and site → Run workflow**.
+To trigger the same pipeline on GitHub: **Actions → Update UFC data and site → Run workflow**. Choose `full` to audit every completed card again, or leave `incremental` selected for a normal update. Scraper failures stop the workflow before ratings are rebuilt or data is committed. Download `scraper-diagnostics` from the run for errors and verified event coverage.
+
+The site's “Data as of” date is the latest stored fight date. Chart snapshots still use the first day of each month.
 
 ### Weekly automated update
 

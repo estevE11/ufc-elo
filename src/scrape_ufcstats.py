@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import logging
 import re
 import sys
@@ -18,7 +19,7 @@ import pandas as pd
 import requests
 from bs4 import BeautifulSoup
 
-BASE_URL = "http://ufcstats.com"
+BASE_URL = "https://www.ufcstats.com"
 COMPLETED_EVENTS_URL = f"{BASE_URL}/statistics/events/completed"
 RATE_LIMIT_SECONDS = 1.5
 USER_AGENT = "Mozilla/5.0 (compatible; UFC-ELO-Scraper/1.0)"
@@ -115,6 +116,11 @@ class UFCStatsScraper:
         self.fighters_path = data_dir / "fighters.csv"
         self.fights_path = data_dir / "fights.csv"
         self.error_log_path = data_dir / "scraper_errors.log"
+        self.state_path = data_dir / "scrape_state.json"
+        self.completed_events = (
+            json.loads(self.state_path.read_text(encoding="utf-8"))
+            if self.state_path.exists() else {}
+        )
 
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT})
@@ -139,6 +145,8 @@ class UFCStatsScraper:
         handler = logging.FileHandler(self.error_log_path, encoding="utf-8")
         handler.setFormatter(logging.Formatter("%(asctime)s | %(message)s"))
         self.error_logger.addHandler(handler)
+        self.error_logger.addHandler(logging.StreamHandler(sys.stderr))
+        self.error_logger.propagate = False
 
     def _log_error(self, context: str, error: Exception) -> None:
         self.error_logger.error("%s | %s: %s", context, type(error).__name__, error)
@@ -165,24 +173,31 @@ class UFCStatsScraper:
         )
 
     def fetch(self, url: str) -> Optional[BeautifulSoup]:
-        time.sleep(RATE_LIMIT_SECONDS)
-        try:
-            response = self.session.get(url, timeout=60)
-            response.raise_for_status()
-            if self._is_challenge_page(response.text):
-                self._solve_challenge(response.text)
-                time.sleep(RATE_LIMIT_SECONDS)
+        url = urljoin(BASE_URL, url)
+        for attempt in range(3):
+            time.sleep(RATE_LIMIT_SECONDS * (attempt + 1))
+            try:
                 response = self.session.get(url, timeout=60)
                 response.raise_for_status()
-            return BeautifulSoup(response.text, "html.parser")
-        except Exception as exc:
-            self._log_error(f"fetch {url}", exc)
-            return None
+                if self._is_challenge_page(response.text):
+                    self._solve_challenge(response.text)
+                    time.sleep(RATE_LIMIT_SECONDS)
+                    response = self.session.get(url, timeout=60)
+                    response.raise_for_status()
+                if self._is_challenge_page(response.text):
+                    raise RuntimeError("UFCStats returned a browser challenge instead of data")
+                return BeautifulSoup(response.text, "html.parser")
+            except Exception as exc:
+                self._log_error(f"fetch {url} (attempt {attempt + 1}/3)", exc)
+        return None
 
     def _save_csvs(self) -> None:
         self.data_dir.mkdir(parents=True, exist_ok=True)
         self.fighters_df.to_csv(self.fighters_path, index=False)
         self.fights_df.to_csv(self.fights_path, index=False)
+        self.state_path.write_text(
+            json.dumps(self.completed_events, indent=2, sort_keys=True), encoding="utf-8"
+        )
 
     def _add_fighter(self, fighter_id: str, name: str) -> None:
         if not fighter_id or fighter_id in self.known_fighter_ids:
@@ -216,29 +231,34 @@ class UFCStatsScraper:
     def _fetch_bout_head(self, fight_url: str) -> str:
         soup = self.fetch(fight_url)
         if not soup:
-            return ""
+            raise RuntimeError(f"Could not fetch title bout {fight_url}")
         head = soup.select_one(".b-fight-details__fight-head")
-        return sanitize(head.get_text(" ", strip=True)) if head else ""
+        if not head:
+            raise RuntimeError(f"Missing title bout heading: {fight_url}")
+        return sanitize(head.get_text(" ", strip=True))
+
+    @staticmethod
+    def _fight_link(row) -> str:
+        link = row.get("data-link") or row.get("data-href")
+        if not link:
+            anchor = row.select_one('a[href*="fight-details/"]')
+            link = anchor.get("href") if anchor else ""
+        return urljoin(BASE_URL, link) if link else ""
 
     def _parse_fight_row(
         self,
         row,
         event_date: str,
-        stop_on_existing: bool,
     ) -> str:
         """
         Parse a single bout row. Returns:
-        - 'stop' if incremental mode hit an existing fight
         - 'ok' on success
         - 'error' on failure
         """
-        fight_link = row.get("data-link") or ""
+        fight_link = self._fight_link(row)
         fight_id = extract_id(fight_link, "fight-details")
         if not fight_id:
             return "error"
-
-        if stop_on_existing and fight_id in self.known_fight_ids:
-            return "stop"
 
         if fight_id in self.known_fight_ids:
             return "ok"
@@ -303,65 +323,86 @@ class UFCStatsScraper:
         self._add_fight(fight_record)
         return "ok"
 
-    def _parse_event(self, event_url: str, stop_on_existing: bool) -> str:
+    def _parse_event(self, event_url: str) -> None:
         soup = self.fetch(event_url)
         if not soup:
-            return "error"
+            raise RuntimeError(f"Could not fetch event {event_url}")
 
         event_date = self._parse_event_date(soup)
         if not event_date:
-            self._log_error(f"event date {event_url}", ValueError("missing event date"))
-            return "error"
+            raise ValueError(f"Missing event date: {event_url}")
 
-        for row in soup.select("tr.b-fight-details__table-row[data-link]"):
-            status = self._parse_fight_row(row, event_date, stop_on_existing)
-            if status == "stop":
-                return "stop"
-        return "ok"
+        rows = soup.select("table.b-fight-details__table tbody tr")
+        if not rows:
+            raise ValueError(f"No fight rows found: {event_url}")
+        fight_ids = [extract_id(self._fight_link(row), "fight-details") for row in rows]
+        if any(not fight_id for fight_id in fight_ids) or len(set(fight_ids)) != len(rows):
+            raise ValueError(f"Missing or duplicate fight links: {event_url}")
+        for row in rows:
+            if self._parse_fight_row(row, event_date) != "ok":
+                raise ValueError(f"Could not parse every fight: {event_url}")
+        if not set(fight_ids).issubset(self.known_fight_ids):
+            raise ValueError(f"Event still has missing fights: {event_url}")
+        event_id = extract_id(event_url, "event-details")
+        self.completed_events[event_id] = {"date": event_date, "fight_ids": fight_ids}
 
-    def _collect_event_urls(self, full_scrape: bool) -> list[str]:
-        index_url = f"{COMPLETED_EVENTS_URL}?page=all" if full_scrape else COMPLETED_EVENTS_URL
+    def _collect_event_urls(self) -> list[str]:
+        index_url = f"{COMPLETED_EVENTS_URL}?page=all"
         soup = self.fetch(index_url)
         if not soup:
-            return []
+            raise RuntimeError(f"Could not fetch completed event index: {index_url}")
 
         urls: list[str] = []
         for row in soup.select("table.b-statistics__table-events tr.b-statistics__table-row"):
             link = row.select_one('a[href*="event-details"]')
             if link and link.get("href"):
-                urls.append(link["href"])
+                url = urljoin(BASE_URL, link["href"])
+                if url not in urls:
+                    urls.append(url)
+        if not urls:
+            raise ValueError("No events found in the completed event index; refusing a stale update")
         return urls
 
     def run(self, mode: str) -> None:
         full_scrape = mode == "full"
-        stop_on_existing = not full_scrape
-
-        event_urls = self._collect_event_urls(full_scrape=full_scrape)
-        if not event_urls:
-            print("No events found.", file=sys.stderr)
-            return
+        event_urls = self._collect_event_urls()
 
         print(f"Processing {len(event_urls)} events ({mode} mode)...")
+        if not self.completed_events:
+            print("No verified event history yet; auditing every completed event for gaps.")
+        failures = []
+        initial_count = len(self.fights_df)
+        checked = 0
 
         for index, event_url in enumerate(event_urls, start=1):
+            previous = self.completed_events.get(extract_id(event_url, "event-details"), {})
+            expected = set(previous.get("fight_ids", []))
+            # Recheck recent cards; only skip older cards verified bout-by-bout.
+            if not full_scrape and index > 3 and expected and expected.issubset(self.known_fight_ids):
+                continue
             try:
-                status = self._parse_event(event_url, stop_on_existing=stop_on_existing)
+                self._parse_event(event_url)
+                checked += 1
                 self._save_csvs()
                 print(
                     f"[{index}/{len(event_urls)}] {event_url.split('/')[-1]} "
                     f"— fighters: {len(self.fighters_df)}, fights: {len(self.fights_df)}"
                 )
-                if status == "stop":
-                    print("Incremental update complete: reached existing fight.")
-                    break
             except Exception as exc:
                 self._log_error(f"event {event_url}", exc)
-                continue
+                failures.append(event_url)
 
         self._save_csvs()
+        if failures:
+            raise RuntimeError(
+                f"{len(failures)} events could not be verified; refusing to publish incomplete data. "
+                f"See {self.error_log_path}"
+            )
         print(
-            f"Done. Saved {len(self.fighters_df)} fighters and {len(self.fights_df)} fights "
-            f"to {self.data_dir}"
+            f"Done. Verified {len(event_urls)} events ({checked} fetched), "
+            f"added {len(self.fights_df) - initial_count} fights. "
+            f"Latest stored fight: {self.fights_df['date'].max()}. "
+            f"Saved {len(self.fighters_df)} fighters and {len(self.fights_df)} fights to {self.data_dir}"
         )
 
 
@@ -373,7 +414,7 @@ def parse_args() -> argparse.Namespace:
         "--mode",
         choices=["full", "incremental"],
         default="incremental",
-        help="full: scrape all completed events; incremental: page 1 only, stop at known fights",
+        help="full: audit every completed event; incremental: fetch new/unverified events and recheck recent cards",
     )
     parser.add_argument(
         "--data-dir",
